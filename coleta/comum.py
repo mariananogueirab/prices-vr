@@ -28,8 +28,12 @@ TERMOS = {
     "Bebidas": ["refrigerante", "cerveja", "suco", "água mineral"],
     "Limpeza": ["sabão em pó", "sabão líquido", "detergente", "amaciante", "água sanitária", "desinfetante",
                 "multiuso", "esponja", "papel higiênico", "saco de lixo"],
-    "Higiene": ["creme dental", "sabonete", "shampoo"],
+    "Higiene": ["creme dental", "sabonete", "shampoo", "condicionador", "desodorante", "escova de dente",
+                "fio dental", "absorvente", "fralda", "protetor solar"],
     "Pet": ["ração cachorro", "ração gato"],
+    # Só as farmácias buscam estes termos (supermercado online quase não vende remédio)
+    "Farmácia": ["dipirona", "paracetamol", "ibuprofeno", "nimesulida", "dorflex", "neosaldina", "loratadina",
+                 "losartana", "omeprazol", "vitamina c", "soro fisiológico", "curativo", "álcool 70"],
 }
 
 # Ração "sabor frango/carne" aparece na busca de açougue: vai para Pet pelo nome.

@@ -30,7 +30,7 @@ from comum import TERMOS, chave_produto, ean_valido, extrair_quantidade, pausa, 
 
 DADOS = RAIZ / "dados"
 WEB_DATA = RAIZ / "web" / "data"
-LOJAS = ["atacadao", "hortifruti", "bramil", "royal", "spani"]
+LOJAS = ["atacadao", "hortifruti", "bramil", "royal", "spani", "pacheco", "venancio"]
 # Reserva caso a coleta não traga o endereço (a coleta lê o endereço do próprio site da loja)
 ENDERECOS = {
     "atacadao": "Rodovia dos Metalúrgicos, 1085, São Geraldo",
@@ -66,9 +66,9 @@ def ler(caminho: Path, padrao=None):
 
 # ---------------------------------------------------------------- coleta por loja
 def criar(slug: str):
-    if slug in ("atacadao", "hortifruti"):
-        from vtex import Vtex, LOJAS as CFG
-        return Vtex(slug), CFG[slug]
+    from vtex import Vtex, LOJAS as VTEX
+    if slug in VTEX:
+        return Vtex(slug), VTEX[slug]
     from vipcommerce import VipCommerce, LOJAS as CFG
     return VipCommerce(slug), CFG[slug]
 
@@ -76,6 +76,10 @@ def criar(slug: str):
 def coletar_loja(slug: str, termos: dict[str, list[str]]) -> str:
     t0 = time.time()
     scraper, cfg = criar(slug)
+    # cada loja busca só as seções que vende (farmácias: remédios e higiene; mercados: tudo menos remédio)
+    secoes = cfg.get("secoes") or [s for s in SECOES if s != "Farmácia"]
+    if "Busca" not in termos:
+        termos = {s: t for s, t in termos.items() if s in secoes}
     itens, erros = {}, []
     try:
         for secao, lista in termos.items():
@@ -162,6 +166,8 @@ def montar():
                 rot, qb, ub = "kg", Decimal(1000), "g"
             ch = chave_produto(nome, ean, qb, ub)
             secao = secao_do_produto(nome, secao)
+            if secao == "Farmácia":   # "1g" de remédio é a dose, não o tamanho: sem preço por kg/L
+                rot, qb, ub = "", 0, ""
             g = grupos.setdefault(ch, {"nome": nome, "rot": rot or "", "ub": ub or "", "qb": float(qb or 0),
                                        "sec": SECOES.index(secao) if secao in SECOES else 0,
                                        "img": None, "of": {}})

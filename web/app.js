@@ -15,10 +15,12 @@ const SECOES_UI = {
   "Açougue": ["🥩", "#fde8e4"], "Peixaria": ["🐟", "#e3effd"], "Hortifruti": ["🥬", "#e5f5e3"],
   "Mercearia": ["🍚", "#fbf1dc"], "Laticínios": ["🧀", "#fdf6d8"], "Bebidas": ["🥤", "#e8eafd"],
   "Limpeza": ["🧴", "#e1f4f6"], "Higiene": ["🪥", "#f1e6fa"], "Pet": ["🐾", "#f3ece4"],
+  "Farmácia": ["💊", "#fde6ee"],
 };
 const ORDEM_SECOES = Object.keys(SECOES_UI);
 const TIPO_LOJA = { atacadao: "Atacarejo", spani: "Atacarejo", bramil: "Supermercado", royal: "Supermercado",
-  hortifruti: "Hortifruti Natural da Terra · frutas, carnes e peixes" };
+  hortifruti: "Hortifruti Natural da Terra · frutas, carnes e peixes",
+  pacheco: "Farmácia · preço do site, igual em todas as lojas de VR", venancio: "Farmácia · preço do site, igual em todas as lojas de VR" };
 const mapa = l => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${l.nome} ${l.endereco}, Volta Redonda RJ`)}`;
 let SECOES_NOMES = [];   // ordem do JSON: p.sec é o índice nela
 

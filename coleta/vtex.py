@@ -1,7 +1,9 @@
-"""Lojas VTEX (Atacadão, Hortifruti) pela API pública de busca, com o preço da loja de Volta Redonda.
+"""Lojas VTEX (Atacadão, Hortifruti e farmácias) pela API pública de busca, com o preço da loja de Volta Redonda.
 
 A loja é descoberta pela API pública de pontos de retirada (perto de VR) e passada à busca
 como região (`regionId` = base64 de "SW#<vendedor>"), igual ao que o site faz ao escolher a loja.
+Nas farmácias o preço é o mesmo do site para todas as lojas (a região não muda o preço e esconde
+o estoque), então a busca vai sem região e a loja de VR serve só para o endereço.
 """
 from __future__ import annotations
 
@@ -19,6 +21,11 @@ LOJAS = {
                      prefixo="atacadaobr", cidade="Volta Redonda"),
     "hortifruti": dict(nome="Hortifruti", site="https://www.hortifruti.com.br", cor="#3a9d3a",
                        prefixo="hortifruti", cidade=None),   # pontos de retirada da Hortifruti não trazem cidade confiável
+    "pacheco": dict(nome="Drogarias Pacheco", site="https://www.drogariaspacheco.com.br", cor="#1d4f9c",
+                    prefixo="drogariaspacheco", cidade="Volta Redonda", regiao=False, secoes=["Farmácia", "Higiene"], paginas=4),
+    # Drogaria São Paulo ficou de fora: é do mesmo grupo da Pacheco e em VR as "lojas" dela são as da Pacheco.
+    "venancio": dict(nome="Drogaria Venancio", site="https://www.drogariavenancio.com.br", cor="#e8730c",
+                     prefixo="drogariavenancio", cidade="Volta Redonda", regiao=False, secoes=["Farmácia", "Higiene"], paginas=4),
 }
 
 
@@ -27,7 +34,8 @@ class Vtex:
         self.slug = slug
         self.cfg = LOJAS[slug]
         self.base = self.cfg["site"]
-        self.max_paginas, self.por_pagina = max_paginas, por_pagina
+        # farmácias: 4 páginas (200 itens) por termo bastam; "shampoo" sozinho teria milhares
+        self.max_paginas, self.por_pagina = self.cfg.get("paginas", max_paginas), por_pagina
         self.s = requests.Session()
         self.s.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
         self.endereco = None
@@ -53,9 +61,11 @@ class Vtex:
 
     def buscar(self, termo: str):
         for pag in range(1, self.max_paginas + 1):
-            r = self.s.get(f"{self.base}/api/io/_v/api/intelligent-search/product_search/", params={
-                "query": termo, "regionId": self.region, "count": self.por_pagina, "page": pag,
-                "locale": "pt-BR", "hideUnavailableItems": "true"}, timeout=30)
+            params = {"query": termo, "count": self.por_pagina, "page": pag,
+                      "locale": "pt-BR", "hideUnavailableItems": "true"}
+            if self.cfg.get("regiao", True):
+                params["regionId"] = self.region
+            r = self.s.get(f"{self.base}/api/io/_v/api/intelligent-search/product_search/", params=params, timeout=30)
             r.raise_for_status()
             prods = r.json().get("products", [])
             for p in prods:
