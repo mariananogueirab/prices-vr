@@ -58,5 +58,3 @@ Custo: zero (Actions e Pages são gratuitos em repositório público).
 - `dados/` — última coleta de cada loja (fica no repositório; serve de reserva se uma loja falhar)
 - `web/` — o site (`index.html`, `app.css`, `app.js`, `data/`)
 
-As pastas `api/`, `db/`, `scrapers/` e os arquivos `docker-compose.yml`, `atualizar.py`, `coleta*.log`
-são da versão antiga (Postgres + FastAPI) e não são mais usados — podem ser apagados.
