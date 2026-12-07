@@ -3,86 +3,124 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1f7a4d">
+<meta name="theme-color" content="#0f7a55" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1311" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Compare preços de supermercados, açougue, peixaria, hortifruti e combustíveis em Volta Redonda.">
 <title>Preços VR</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
-<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f7a55'/><path d='M8 10h2.5l2 9h9l2-6.5H12' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/><circle cx='14' cy='23' r='1.6' fill='white'/><circle cx='21' cy='23' r='1.6' fill='white'/></svg>">
+<link rel="stylesheet" href="app.css?v=2">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></symbol>
+  <symbol id="i-bomba" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M4 10h10"/><path d="M14 8h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V8l-3-3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+</svg>
+
 <header class="topo">
-  <h1>Preços VR</h1>
-  <span id="atualizado" class="mudo"></span>
+  <div class="topo-in">
+    <div class="marca">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 10h2.5l2 9h9l2-6.5H12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="23" r="1.7" fill="currentColor"/><circle cx="21" cy="23" r="1.7" fill="currentColor"/></svg></span>
+      <div>
+        <h1>Preços VR</h1>
+        <p id="atualizado">Volta Redonda</p>
+      </div>
+    </div>
+    <form id="form-busca" class="busca" role="search">
+      <svg class="ic"><use href="#i-busca"/></svg>
+      <input id="q" type="search" placeholder="Arroz 5kg, picanha, tilápia…" autocomplete="off" enterkeyhint="search" aria-label="Buscar produto">
+      <button type="button" id="limpar-q" class="limpar" aria-label="Limpar busca" hidden><svg><use href="#i-x"/></svg></button>
+    </form>
+  </div>
 </header>
 
 <main>
   <!-- BUSCAR -->
   <section id="tela-buscar" class="tela">
-    <form id="form-busca" class="busca" role="search">
-      <input id="q" type="search" placeholder="Buscar: arroz 5kg, picanha, tilápia…" autocomplete="off" enterkeyhint="search" aria-label="Buscar produto">
-      <button type="button" id="limpar-q" class="limpar" aria-label="Limpar busca" hidden>×</button>
-    </form>
-    <div id="secoes" class="chips rolagem" aria-label="Seções"></div>
-    <div id="sugestoes" class="chips rolagem sugestoes"></div>
-
-    <div id="filtros" class="filtros">
-      <div id="chips-lojas" class="chips rolagem" aria-label="Lojas"></div>
-      <select id="ordem" aria-label="Ordenar">
-        <option value="relevancia">Relevância</option>
-        <option value="preco">Menor preço</option>
-        <option value="kg">Menor preço por kg/L</option>
-        <option value="economia">Maior diferença</option>
-      </select>
+    <div id="loja-info"></div>
+    <div id="filtros" class="filtros" hidden>
+      <div id="chips-filtro" class="chips rolagem"></div>
+      <div id="sugestoes" class="chips rolagem sugestoes"></div>
+      <div class="resumo-linha">
+        <p id="resumo"></p>
+        <select id="ordem" aria-label="Ordenar">
+          <option value="relevancia">Relevância</option>
+          <option value="preco">Menor preço</option>
+          <option value="kg">Preço por kg/L</option>
+          <option value="economia">Maior diferença</option>
+        </select>
+      </div>
     </div>
-
-    <p id="resumo" class="mudo resumo"></p>
     <ul id="resultados" class="lista-produtos"></ul>
     <button id="mais" class="botao sec largo" hidden>Mostrar mais</button>
 
     <div id="inicio">
-      <div class="card">
-        <h2>Qual loja sai mais barata?</h2>
-        <p class="mudo pequeno">Preço médio de cada loja comparado à média, nos produtos vendidos em 2 ou mais lojas. Menos de 100 = mais barata. Toque numa loja para ver tudo dela.</p>
-        <ol id="ranking" class="ranking"></ol>
-      </div>
-      <p class="mudo pequeno centro" id="fontes"></p>
+      <h2 class="titulo-secao">Categorias</h2>
+      <div id="categorias" class="categorias"></div>
+
+      <h2 class="titulo-secao">Lojas pesquisadas <span>da mais barata para a mais cara</span></h2>
+      <div id="lojas" class="card lojas"></div>
+
+      <h2 class="titulo-secao">Maiores diferenças de preço <span>mesmo produto, lojas diferentes</span></h2>
+      <ul id="destaques" class="lista-produtos"></ul>
+
+      <p class="rodape" id="fontes"></p>
     </div>
   </section>
 
   <!-- LISTA -->
   <section id="tela-lista" class="tela" hidden>
-    <div class="card">
-      <h2>Minha lista</h2>
-      <p id="lista-vazia" class="mudo">Toque em <b>+ Lista</b> num produto para montar sua lista de compras e ver onde ela sai mais barata.</p>
-      <ul id="lista-itens" class="lista-itens"></ul>
-      <button id="limpar-lista" class="botao sec" hidden>Limpar lista</button>
+    <h2 class="titulo-tela">Minha lista</h2>
+    <div id="lista-vazia" class="vazio">
+      <div class="vazio-ic"><svg><use href="#i-lista"/></svg></div>
+      <p><b>Sua lista está vazia</b></p>
+      <p class="mudo">Abra um produto e toque em <b>Adicionar à lista</b>. Aqui você vê o total em cada loja e onde sai mais barato.</p>
     </div>
     <div id="lista-resultado"></div>
+    <div id="lista-box" class="card" hidden>
+      <div class="card-topo"><h3>Itens</h3><button id="limpar-lista" class="link-botao">Limpar</button></div>
+      <ul id="lista-itens" class="lista-itens"></ul>
+    </div>
   </section>
 
   <!-- COMBUSTÍVEL -->
   <section id="tela-combustivel" class="tela" hidden>
+    <h2 class="titulo-tela">Combustível</h2>
     <div id="chips-comb" class="chips rolagem" aria-label="Combustível"></div>
     <div id="comb-resumo"></div>
     <div class="card">
-      <h2>Evolução na cidade</h2>
+      <div class="card-topo"><h3>Evolução na cidade</h3>
+        <span class="legenda"><i class="traco menor"></i>menor <i class="traco media"></i>média</span></div>
       <div id="comb-grafico" class="grafico"></div>
-      <p class="mudo pequeno legenda"><span class="traco menor"></span>menor <span class="traco media"></span>média</p>
     </div>
     <div class="card">
-      <h2 id="comb-titulo">Postos</h2>
+      <h3 id="comb-titulo">Postos</h3>
       <ol id="comb-postos" class="postos"></ol>
     </div>
-    <p class="mudo pequeno">Fonte: Levantamento de Preços da ANP (semanal). É uma amostra — nem todo posto da cidade aparece, e o preço pode ter mudado desde a coleta.</p>
+    <p class="rodape">Fonte: Levantamento de Preços da ANP (semanal). É uma amostra — nem todo posto da cidade aparece, e o preço pode ter mudado desde a coleta.</p>
   </section>
 </main>
 
+<dialog id="folha" class="folha" aria-labelledby="folha-nome">
+  <div class="folha-alca" aria-hidden="true"></div>
+  <button class="folha-fechar" id="fechar-folha" aria-label="Fechar"><svg><use href="#i-x"/></svg></button>
+  <div id="folha-conteudo"></div>
+</dialog>
+
 <nav class="abas" aria-label="Navegação">
-  <button class="aba ativa" data-tela="buscar"><span class="ic">🔍</span>Buscar</button>
-  <button class="aba" data-tela="lista"><span class="ic">🧾</span>Lista <b id="n-lista" class="badge" hidden>0</b></button>
-  <button class="aba" data-tela="combustivel"><span class="ic">⛽</span>Combustível</button>
+  <button class="aba ativa" data-tela="buscar"><svg><use href="#i-busca"/></svg>Buscar</button>
+  <button class="aba" data-tela="lista"><svg><use href="#i-lista"/></svg>Lista<b id="n-lista" class="badge" hidden>0</b></button>
+  <button class="aba" data-tela="combustivel"><svg><use href="#i-bomba"/></svg>Combustível</button>
 </nav>
 
-<script src="app.js"></script>
+<div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+
+<script src="app.js?v=2"></script>
 </body>
 </html>

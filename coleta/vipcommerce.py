@@ -47,11 +47,20 @@ class VipCommerce:
         self._b = _abrir_navegador(self._pw)
         self.pg = self._b.new_page(locale="pt-BR")
         self._capturas: list[dict] = []
+        self.endereco = None
         self.pg.on("response", self._on_resp)
         self.pg.goto(self.site, wait_until="networkidle", timeout=90000)
         self.pg.evaluate(f"localStorage.setItem('cdSelecionado', '{self.cfg['cd']}')")
 
     def _on_resp(self, r):
+        if "centros_distribuicoes/retiradas" in r.url and r.status == 200 and not self.endereco:
+            try:   # lista de lojas que o site carrega: pega o endereço da loja de VR
+                for cd in (r.json().get("data") or []):
+                    if str(cd.get("id")) == self.cfg["cd"] and isinstance(cd.get("endereco"), dict):
+                        e = cd["endereco"]
+                        self.endereco = ", ".join(x for x in (e.get("logradouro"), e.get("numero"), e.get("bairro")) if x)
+            except Exception:
+                pass
         if "/buscas/produtos/termo/" in r.url and r.status == 200:
             m = re.search(r"centro_distribuicao/(\d+)/", r.url)
             if m and m.group(1) == self.cfg["cd"]:

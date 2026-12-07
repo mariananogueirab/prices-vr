@@ -31,6 +31,14 @@ from comum import TERMOS, chave_produto, ean_valido, extrair_quantidade, pausa, 
 DADOS = RAIZ / "dados"
 WEB_DATA = RAIZ / "web" / "data"
 LOJAS = ["atacadao", "hortifruti", "bramil", "royal", "spani"]
+# Reserva caso a coleta não traga o endereço (a coleta lê o endereço do próprio site da loja)
+ENDERECOS = {
+    "atacadao": "Rodovia dos Metalúrgicos, 1085, São Geraldo",
+    "hortifruti": "Avenida Paulo de Frontin, 874, Aterrado",
+    "bramil": "Rua Bartolomeu Bueno da Ribeira, 250, Santo Agostinho",
+    "royal": "Avenida Antônio de Almeida, 1477, Retiro",
+    "spani": "Rodovia dos Metalúrgicos, 1033, São Geraldo",
+}
 SECOES = list(TERMOS)
 
 
@@ -98,7 +106,8 @@ def coletar_loja(slug: str, termos: dict[str, list[str]]) -> str:
     if not itens or (n_ant and len(itens) < 0.4 * n_ant):
         return f"{slug}: só {len(itens)} itens (antes {n_ant}) — mantive a coleta anterior; {len(erros)} erro(s)"
     salvar(arq, {"id": slug, "nome": cfg["nome"], "cor": cfg["cor"], "site": cfg["site"],
-                 "loja": scraper.loja_ref, "atualizado": agora(), "itens": list(itens.values())})
+                 "loja": scraper.loja_ref, "endereco": getattr(scraper, "endereco", None) or anterior.get("endereco"),
+                 "atualizado": agora(), "itens": list(itens.values())})
     return f"{slug}: {len(itens)} produtos em {time.time() - t0:.0f}s, {len(erros)} erro(s)"
 
 
@@ -141,7 +150,8 @@ def montar():
         pu =_prefixo([it[5] for it in loja["itens"]])
         pi = _prefixo([it[6] for it in loja["itens"]])
         meta_lojas.append({"id": loja["id"], "nome": loja["nome"], "cor": loja["cor"], "site": loja["site"],
-                           "loja": loja["loja"], "atualizado": loja["atualizado"], "n": len(loja["itens"]),
+                           "loja": loja["loja"], "endereco": loja.get("endereco") or ENDERECOS.get(loja["id"]),
+                           "atualizado": loja["atualizado"], "n": len(loja["itens"]),
                            "url": pu, "img": pi})
         for sku, nome, preco, preco_de, ean, url, img, unid, secao in loja["itens"]:
             img = img[len(pi):]

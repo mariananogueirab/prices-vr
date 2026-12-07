@@ -30,6 +30,7 @@ class Vtex:
         self.max_paginas, self.por_pagina = max_paginas, por_pagina
         self.s = requests.Session()
         self.s.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
+        self.endereco = None
         self.vendedor, self.loja_ref = self._loja_vr()
         self.region = base64.b64encode(f"SW#{self.vendedor}".encode()).decode()
 
@@ -45,6 +46,8 @@ class Vtex:
                 continue
             vendedor = pp["id"].split("_")[0]
             if vendedor.startswith(self.cfg["prefixo"]):
+                a = pp.get("address") or {}
+                self.endereco = ", ".join(x for x in (a.get("street"), a.get("number"), a.get("neighborhood")) if x)
                 return vendedor, pp.get("friendlyName") or cidade
         raise RuntimeError(f"{self.slug}: loja de Volta Redonda não encontrada")
 
