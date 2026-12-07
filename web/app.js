@@ -183,9 +183,6 @@ function renderInicio() {
     `<a href="${esc(l.site)}" target="_blank" rel="noopener">${esc(l.nome)}</a>`).join(" · ") +
     ".<br>Confira na loja antes de comprar: o preço pode ter mudado.";
 }
-// aviso de primeira visita: aparece até a pessoa tocar em "Entendi"
-$("#aviso-inicial").hidden = recuperar("aviso-precos-ok", false);
-$("#aviso-ok").addEventListener("click", () => { guardar("aviso-precos-ok", true); $("#aviso-inicial").hidden = true; });
 $("#categorias").addEventListener("click", e => {
   const b = e.target.closest(".cat");
   if (b) { st.sec = b.dataset.sec; buscar(); scrollTo(0, 0); }
