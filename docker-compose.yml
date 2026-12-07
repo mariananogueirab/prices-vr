@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:17
+    container_name: precos-vr-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: precos
+      POSTGRES_PASSWORD: precos
+      POSTGRES_DB: precos_vr
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./db/combustiveis.sql:/docker-entrypoint-initdb.d/02-combustiveis.sql:ro
+volumes:
+  pgdata:

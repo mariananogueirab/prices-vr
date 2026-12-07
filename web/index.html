@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preços VR — supermercados e combustíveis</title>
+<link rel="stylesheet" href="/static/app.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="topo">
+  <div class="marca">
+    <span class="logo">🛒</span>
+    <div>
+      <h1>Preços VR</h1>
+      <p>Supermercados e combustíveis em Volta Redonda</p>
+    </div>
+  </div>
+  <nav class="secoes" aria-label="Área">
+    <button class="secao ativa" data-secao="mercado">🛒 Supermercados</button>
+    <button class="secao" data-secao="combustivel">⛽ Combustíveis</button>
+  </nav>
+  <nav class="abas" id="abas-mercado" role="tablist">
+    <button class="aba ativa" data-aba="buscar">Buscar</button>
+    <button class="aba" data-aba="cesta">Minha cesta <span id="cesta-count" class="badge">0</span></button>
+    <button class="aba" data-aba="painel">Painel</button>
+  </nav>
+</header>
+
+<main>
+  <!-- BUSCAR -->
+  <section id="aba-buscar" class="painel-aba">
+    <form id="form-busca" class="busca">
+      <input id="q" type="search" placeholder="Busque um produto: arroz 5kg, café, leite integral…" autocomplete="off" autofocus>
+      <button type="submit">Buscar</button>
+    </form>
+    <div class="sugestoes" id="sugestoes"></div>
+    <div class="filtros">
+      <div id="chips-mercados" class="chips"></div>
+      <div class="controles">
+        <label><input type="checkbox" id="so-comparaveis"> Só produtos em 2+ mercados</label>
+        <select id="ordem">
+          <option value="relevancia">Relevância</option>
+          <option value="menor_preco">Menor preço</option>
+          <option value="preco_kg">Menor preço por kg/L</option>
+          <option value="economia">Maior economia</option>
+        </select>
+      </div>
+    </div>
+    <p id="resumo-busca" class="resumo"></p>
+    <div id="resultados" class="grade"></div>
+  </section>
+
+  <!-- CESTA -->
+  <section id="aba-cesta" class="painel-aba oculto">
+    <div class="cesta-layout">
+      <div class="card">
+        <h2>Itens da cesta</h2>
+        <ul id="cesta-itens" class="lista-cesta"></ul>
+        <button id="limpar-cesta" class="sec">Limpar cesta</button>
+      </div>
+      <div class="card">
+        <h2>Onde a cesta sai mais barata</h2>
+        <div id="cesta-resultado"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAINEL -->
+  <section id="aba-painel" class="painel-aba oculto">
+    <div id="kpis" class="kpis"></div>
+    <div class="painel-grid">
+      <div class="card">
+        <h2>Índice de preço por mercado</h2>
+        <p class="nota">Média do preço de cada mercado em relação à média geral, nos produtos vendidos em 2+ mercados. 100 = média; abaixo de 100 = mais barato.</p>
+        <div class="grafico"><canvas id="graf-indice"></canvas></div>
+      </div>
+      <div class="card">
+        <h2>Mercados monitorados</h2>
+        <div id="tabela-mercados"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Maiores diferenças de preço</h2>
+      <div id="maiores-dif"></div>
+    </div>
+  </section>
+
+  <!-- COMBUSTÍVEIS -->
+  <section id="aba-combustivel" class="painel-aba oculto">
+    <div class="comb-topo">
+      <div>
+        <h2 style="margin:0">Preço dos combustíveis por posto</h2>
+        <p class="nota" id="comb-semana" style="margin:.2rem 0 0"></p>
+      </div>
+      <div id="chips-produtos" class="chips"></div>
+    </div>
+    <div id="comb-kpis" class="kpis"></div>
+    <div class="painel-grid">
+      <div class="card">
+        <h2 id="comb-titulo-ranking">Ranking de postos</h2>
+        <div id="comb-ranking"></div>
+      </div>
+      <div class="card">
+        <h2>Evolução semanal na cidade</h2>
+        <p class="nota">Menor, média e maior preço entre os postos pesquisados pela ANP em cada semana.</p>
+        <div class="grafico"><canvas id="graf-comb"></canvas></div>
+      </div>
+    </div>
+    <p class="nota">Fonte: Levantamento de Preços de Combustíveis da ANP (semanal). A ANP pesquisa uma amostra de postos — nem todos os postos da cidade aparecem, e os preços podem ter mudado desde a data da coleta.</p>
+  </section>
+</main>
+
+<dialog id="modal">
+  <div class="modal-corpo">
+    <button class="fechar" id="fechar-modal" aria-label="Fechar">×</button>
+    <div id="modal-conteudo"></div>
+    <div class="grafico"><canvas id="graf-hist"></canvas></div>
+  </div>
+</dialog>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
