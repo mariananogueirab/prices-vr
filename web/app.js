@@ -49,7 +49,11 @@ const st = {
 };
 
 // ---------------------------------------------------------------- navegação
-document.querySelectorAll(".aba").forEach(b => b.addEventListener("click", () => abrir(b.dataset.tela)));
+document.querySelectorAll(".aba").forEach(b => b.addEventListener("click", () => {
+  abrir(b.dataset.tela);
+  // conta quais abas o pessoal usa (evento anônimo no GoatCounter)
+  try { window.goatcounter?.count?.({ path: `aba-${b.dataset.tela}`, title: b.textContent.trim(), event: true }); } catch {}
+}));
 function abrir(tela) {
   const busca = tela in MODOS;
   document.querySelectorAll(".aba").forEach(b => b.classList.toggle("ativa", b.dataset.tela === tela));
