@@ -84,6 +84,9 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px; }
 
 .rolagem { overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 2px 16px 8px; scroll-padding: 0 16px; }
 .rolagem::-webkit-scrollbar { display: none; }
+/* esmaece a borda direita enquanto houver mais botões para o lado */
+.chips.rolagem.tem-mais { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 56px), transparent);
+  mask-image: linear-gradient(90deg, #000 calc(100% - 56px), transparent); }
 
 /* ------------------------------------------------ lojas */
 .lojas { padding: 4px 14px; margin: 0; }
@@ -114,13 +117,15 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px; }
 .chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 13px;
   border-radius: 999px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; white-space: nowrap; font-size: .88rem; }
 .chip.sel { border-color: var(--text); background: var(--text); color: var(--bg); font-weight: 600; }
+.chip.filtro-sec { border-color: var(--brand); background: var(--brand); color: var(--brand-ink); font-weight: 600; }
+.chip.filtro-sec svg { width: 15px; height: 15px; margin: 0 -4px 0 2px; stroke-width: 2.6; }
 .chip .avatar.p { margin-left: -6px; }
 .chip svg { width: 16px; height: 16px; margin-right: -4px; }
 .sugestoes .chip { height: 32px; font-size: .82rem; background: transparent; }
 .sugestoes:empty { display: none; }
-.resumo-linha { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 2px 0 10px; }
-#resumo { font-size: .82rem; color: var(--muted); }
-#ordem { height: 34px; padding: 0 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); font-size: .82rem; max-width: 46%; }
+.resumo-linha { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 0 10px; }
+#resumo { font-size: .8rem; color: var(--muted); min-width: 0; }
+#ordem { flex: 0 0 auto; height: 34px; padding: 0 6px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); font-size: .8rem; }
 
 /* ------------------------------------------------ produtos */
 .lista-produtos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
@@ -130,11 +135,12 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px; }
 .produto:focus-visible { outline: 2px solid var(--brand); }
 .thumb { width: 68px; height: 68px; border-radius: 12px; object-fit: contain; background: #fff; padding: 4px; }
 .thumb.vazio { display: grid; place-items: center; font-size: 1.8rem; background: var(--surface-2); }
-.p-info { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
-.p-nome { font-size: .92rem; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.p-loja { display: flex; align-items: center; gap: 6px; font-size: .78rem; color: var(--muted); flex-wrap: wrap; }
+.p-info { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.p-nome { font-size: .92rem; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  overflow-wrap: anywhere; }
+.p-loja { display: flex; align-items: center; gap: 6px; font-size: .78rem; color: var(--muted); flex-wrap: wrap; row-gap: 2px; }
 .p-kg { font-size: .74rem; color: var(--muted); }
-.p-preco { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 3px; }
+.p-preco { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; align-self: start; padding-top: 2px; }
 .preco { font-weight: 800; font-size: 1.12rem; white-space: nowrap; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
 .preco-de { font-size: .74rem; color: var(--muted); text-decoration: line-through; font-variant-numeric: tabular-nums; }
 .selo { font-size: .7rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
@@ -265,6 +271,20 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px; }
   background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 12px; font-size: .88rem; font-weight: 600;
   opacity: 0; pointer-events: none; transition: .2s; z-index: 40; white-space: nowrap; }
 .aviso.on { opacity: 1; transform: translate(-50%, 0); }
+
+/* ------------------------------------------------ telas estreitas (até 360px) */
+@media (max-width: 360px) {
+  main { padding: 0 12px; }
+  .topo { padding-left: 12px; padding-right: 12px; }
+  .rolagem, .filtros { margin: 0 -12px; padding-left: 12px; padding-right: 12px; }
+  .filtros .rolagem { margin: 0 -12px; }
+  .produto { grid-template-columns: 54px 1fr auto; gap: 10px; padding: 10px; }
+  .thumb { width: 54px; height: 54px; }
+  .preco { font-size: 1rem; }
+  .categorias { gap: 8px; }
+  .cat .emo { width: 40px; height: 40px; font-size: 1.35rem; }
+  .oferta { gap: 8px; }
+}
 
 /* ------------------------------------------------ telas maiores */
 @media (min-width: 640px) {

@@ -156,7 +156,9 @@ def montar():
         for sku, nome, preco, preco_de, ean, url, img, unid, secao in loja["itens"]:
             img = img[len(pi):]
             rot, qb, ub = extrair_quantidade(nome)
-            if unid == "kg":                  # vendido a peso: preço já é por kg
+            # vendido a peso: preço já é por kg. Só vale se o nome não traz o tamanho
+            # (o Royal marca "kg" até em "Agua Coco 300ml")
+            if unid == "kg" and not qb:
                 rot, qb, ub = "kg", Decimal(1000), "g"
             ch = chave_produto(nome, ean, qb, ub)
             secao = secao_do_produto(nome, secao)

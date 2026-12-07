@@ -148,14 +148,15 @@ $("#lojas").addEventListener("click", e => {
 
 // ---------------------------------------------------------------- filtros
 function renderFiltros() {
-  const sec = st.sec ? `<button class="chip sel" data-tira="sec">${SECOES_UI[st.sec]?.[0] || ""} ${esc(st.sec)} ${icone("x")}</button>` : "";
+  const sec = st.sec ? `<button class="chip filtro-sec" data-tira="sec" aria-label="Tirar filtro ${esc(st.sec)}">${SECOES_UI[st.sec]?.[0] || ""} ${esc(st.sec)} ${icone("x")}</button>` : "";
+  // loja escolhida vem logo depois de "Todas", para ficar visível sem rolar a fileira
+  const ordem = [...st.lojas].sort((a, b) => (b.id === st.loja) - (a.id === st.loja));
   $("#chips-filtro").innerHTML = sec +
-    `<button class="chip ${st.loja ? "" : "sel"}" data-loja="">Todas as lojas</button>` +
-    st.lojas.map(l => `<button class="chip ${st.loja === l.id ? "sel" : ""}" data-loja="${l.id}">${avatar(l, true)}${esc(l.nome)}</button>`).join("");
+    `<button class="chip ${st.loja ? "" : "sel"}" data-loja="">Todas</button>` +
+    ordem.map(l => `<button class="chip ${st.loja === l.id ? "sel" : ""}" data-loja="${l.id}">${avatar(l, true)}${esc(l.nome)}</button>`).join("");
+  $("#chips-filtro").scrollLeft = 0;
   $("#sugestoes").innerHTML = st.sec && !$("#q").value.trim()
     ? st.secoes[st.sec].map(t => `<button class="chip">${esc(t)}</button>`).join("") : "";
-  const sel = $("#chips-filtro .chip.sel[data-loja]");
-  if (sel && st.loja) $("#chips-filtro").scrollLeft = sel.offsetLeft - 16 - (st.sec ? 0 : 0);
 }
 $("#chips-filtro").addEventListener("click", e => {
   const b = e.target.closest(".chip");
@@ -237,7 +238,7 @@ function buscar() {
   let resumo = `${n} produto${achados.length === 1 ? "" : "s"}`;
   if (li >= 0) {
     const caro = achados.filter(a => a.ofs[0][1] < a.principal[1] - 0.005).length;
-    if (caro) resumo += ` · ${caro} mais barato${caro === 1 ? "" : "s"} em outra loja`;
+    if (caro) resumo += ` · ${caro} mais barato${caro === 1 ? "" : "s"} fora`;
   } else {
     const comp = achados.filter(a => a.ofs.length > 1).length;
     if (comp) resumo += ` · ${comp} em 2+ lojas`;
@@ -279,11 +280,11 @@ function itemHTML(a, idx) {
       <span class="p-nome">${esc(p.nome)}</span>
       <span class="p-loja">${avatar(l, true)}${esc(l.nome)}</span>
       ${kg ? `<span class="p-kg num">${brl(kg)}/${unKg(p)}</span>` : ""}
+      ${selo}
     </span>
     <span class="p-preco">
       <span class="preco">${brl(o[1])}</span>
       ${o[2] ? `<span class="preco-de">${brl(o[2])}</span>` : ""}
-      ${selo}
     </span>
   </button></li>`;
 }
@@ -508,5 +509,22 @@ function grafico(h, fmt) {
     <text x="${W - pr - 8}" y="${Math.min(y(ult.menor) + 16, H - pb - 3)}" text-anchor="end" style="fill:var(--good);font-weight:700">${fmt(ult.menor)}</text>
   </svg>`;
 }
+
+// ---------------------------------------------------------------- fileiras que rolam para o lado
+// marca quando ainda há botões escondidos à direita (o CSS esmaece a borda) e
+// deixa a roda do mouse rolar a fileira no computador
+function marcarRolagem(el) {
+  el.classList.toggle("tem-mais", el.scrollWidth - el.clientWidth - el.scrollLeft > 4);
+}
+document.querySelectorAll(".chips.rolagem").forEach(el => {
+  el.addEventListener("scroll", () => marcarRolagem(el), { passive: true });
+  el.addEventListener("wheel", e => {
+    if (el.scrollWidth <= el.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    el.scrollLeft += e.deltaY;
+    e.preventDefault();
+  }, { passive: false });
+  new MutationObserver(() => marcarRolagem(el)).observe(el, { childList: true });
+  new ResizeObserver(() => marcarRolagem(el)).observe(el);
+});
 
 carregar();
