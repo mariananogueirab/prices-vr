@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Preços VR">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="app.css?v=7">
+<link rel="stylesheet" href="app.css?v=8">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -68,6 +68,11 @@
     <button id="mais" class="botao sec largo" hidden>Mostrar mais</button>
 
     <div id="inicio">
+      <div id="aviso-inicial" class="aviso-inicial" hidden>
+        <p><b>Antes de usar:</b> o Preços VR não é uma loja e não vende nada. Os preços vêm dos sites das lojas, uma vez por dia, e servem só para comparar. Na loja eles podem ser diferentes; vale sempre o preço da loja.</p>
+        <button id="aviso-ok" class="botao">Entendi</button>
+      </div>
+      <div id="aviso-remedio" class="dica remedio" hidden>⚕️ <span>A automedicação pode ser prejudicial à saúde. <b>Consulte um médico ou farmacêutico</b> antes de tomar qualquer remédio.</span></div>
       <h2 class="titulo-secao">Categorias</h2>
       <div id="categorias" class="categorias"></div>
 
@@ -78,6 +83,12 @@
       <ul id="destaques" class="lista-produtos"></ul>
 
       <p class="rodape" id="fontes"></p>
+      <details class="sobre">
+        <summary>Sobre os preços</summary>
+        <p>O <b>Preços VR</b> não é uma loja, não vende nada e não tem ligação com as lojas mostradas. É um projeto pessoal e gratuito.</p>
+        <p>Os preços são copiados automaticamente dos sites das lojas uma vez por dia, só para comparação. Podem estar desatualizados, ter erro de leitura ou ser diferentes na loja física, e promoções podem ter acabado. <b>O preço que vale é o que a loja cobrar na hora da compra.</b></p>
+        <p>Antes de sair de casa, confira no site da loja pelo link de cada produto.</p>
+      </details>
     </div>
   </section>
 
@@ -94,6 +105,12 @@
       <div class="card-topo"><h3>Itens</h3><button id="limpar-lista" class="link-botao">Limpar</button></div>
       <ul id="lista-itens" class="lista-itens"></ul>
     </div>
+    <details class="sobre">
+        <summary>Sobre os preços</summary>
+        <p>O <b>Preços VR</b> não é uma loja, não vende nada e não tem ligação com as lojas mostradas. É um projeto pessoal e gratuito.</p>
+        <p>Os preços são copiados automaticamente dos sites das lojas uma vez por dia, só para comparação. Podem estar desatualizados, ter erro de leitura ou ser diferentes na loja física, e promoções podem ter acabado. <b>O preço que vale é o que a loja cobrar na hora da compra.</b></p>
+        <p>Antes de sair de casa, confira no site da loja pelo link de cada produto.</p>
+      </details>
   </section>
 
   <!-- COMBUSTÍVEL -->
@@ -129,6 +146,6 @@
 
 <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

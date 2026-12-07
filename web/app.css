@@ -163,6 +163,21 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px; }
 @media (prefers-color-scheme: dark) { .card { border: 1px solid var(--line); } }
 .card h3 { font-size: .98rem; }
 .card-topo { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.aviso-inicial { background: var(--surface); border: 1.5px solid var(--brand); border-radius: var(--radius); padding: 14px 16px 4px;
+  margin: 16px 0 4px; font-size: .88rem; line-height: 1.5; }
+.aviso-inicial .botao { width: 100%; margin: 12px 0; min-height: 42px; }
+.dica.remedio { background: var(--brand-soft); }
+.dica.remedio b { color: var(--good); }
+.nota-preco { font-size: .78rem; color: var(--muted); line-height: 1.5; margin: 10px 2px 0; }
+.nota-preco svg { width: 13px; height: 13px; vertical-align: -2px; fill: none; stroke: currentColor; stroke-width: 2; }
+.estimativa { font-size: .74rem; opacity: .85; margin-top: 2px; }
+.sobre { margin: 18px 4px 0; font-size: .82rem; color: var(--muted); line-height: 1.55; }
+.sobre summary { cursor: pointer; text-align: center; font-weight: 600; padding: 8px; list-style: none; }
+.sobre summary::-webkit-details-marker { display: none; }
+.sobre summary::after { content: " ▾"; }
+.sobre[open] summary::after { content: " ▴"; }
+.sobre p { margin: 6px 0; }
+.sobre b { color: var(--text); }
 .rodape { font-size: .78rem; color: var(--muted); text-align: center; margin: 24px 8px 0; line-height: 1.6; }
 
 /* ------------------------------------------------ folha (detalhe do produto) */

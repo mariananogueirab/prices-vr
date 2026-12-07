@@ -21,6 +21,7 @@ const ORDEM_SECOES = Object.keys(SECOES_UI);
 const TIPO_LOJA = { atacadao: "Atacarejo", spani: "Atacarejo", bramil: "Supermercado", royal: "Supermercado",
   hortifruti: "Hortifruti Natural da Terra · frutas, carnes e peixes",
   pacheco: "Farmácia · preço do site, igual em todas as lojas de VR", venancio: "Farmácia · preço do site, igual em todas as lojas de VR" };
+const hora = iso => iso ? new Date(iso).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }) : "";
 const mapa = l => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${l.nome} ${l.endereco}, Volta Redonda RJ`)}`;
 let SECOES_NOMES = [];   // ordem do JSON: p.sec é o índice nela
 
@@ -124,6 +125,7 @@ function aplicarModo() {
   st.ranking = Object.entries(ind).map(([i, v]) => ({ loja: +i, indice: 100 * v.reduce((a, b) => a + b, 0) / v.length }))
     .sort((a, b) => a.indice - b.indice);
   $("#q").placeholder = m.busca;
+  $("#aviso-remedio").hidden = st.modo !== "farmacias";
   $("#titulo-lojas").firstChild.textContent = m.lojas + " ";
 }
 
@@ -177,10 +179,13 @@ function renderInicio() {
   st.destaques = dest.slice(0, 8);
   $("#destaques").innerHTML = st.destaques.map((a, k) => itemHTML(a, "d" + k)).join("");
 
-  $("#fontes").innerHTML = "Preços dos sites das lojas de Volta Redonda: " + [...st.doModo].map(loja).map(l =>
+  $("#fontes").innerHTML = "Preços copiados dos sites: " + [...st.doModo].map(loja).map(l =>
     `<a href="${esc(l.site)}" target="_blank" rel="noopener">${esc(l.nome)}</a>`).join(" · ") +
-    ".<br>Confira na loja antes de comprar — o preço pode ter mudado.";
+    ".<br>Confira na loja antes de comprar: o preço pode ter mudado.";
 }
+// aviso de primeira visita: aparece até a pessoa tocar em "Entendi"
+$("#aviso-inicial").hidden = recuperar("aviso-precos-ok", false);
+$("#aviso-ok").addEventListener("click", () => { guardar("aviso-precos-ok", true); $("#aviso-inicial").hidden = true; });
 $("#categorias").addEventListener("click", e => {
   const b = e.target.closest(".cat");
   if (b) { st.sec = b.dataset.sec; buscar(); scrollTo(0, 0); }
@@ -353,6 +358,8 @@ function abrirFolha(p) {
   folha.showModal();
   folha.scrollTop = 0;
 }
+// coleta mais antiga entre as lojas desse produto (a data mostrada nunca é mais nova do que o dado)
+const coleta = ofs => ofs.map(o => loja(o[0]).atualizado).sort()[0];
 function renderFolha() {
   const p = produtoAberto;
   const ofs = p.ofs, menor = ofs[0][1], maior = ofs[ofs.length - 1][1];
@@ -378,6 +385,9 @@ function renderFolha() {
           <a class="ir" href="${esc(urlOferta(o))}" target="_blank" rel="noopener" aria-label="Ver no site do ${esc(l.nome)}">${icone("link")}</a>
         </li>`;
       }).join("")}</ul>
+      <p class="nota-preco">Preços copiados dos sites das lojas em ${dataBR(coleta(ofs))} às ${hora(coleta(ofs))}.
+        Podem ter mudado: vale o preço da loja na hora da compra. Toque em ${icone("link")} para conferir no site.</p>
+      ${secaoDe(p) === "Farmácia" ? `<div class="dica remedio">⚕️ <span>A automedicação pode ser prejudicial à saúde. <b>Consulte um médico ou farmacêutico.</b></span></div>` : ""}
       <button class="botao largo ${naLista ? "sec" : ""}" id="botao-lista">
         ${naLista ? `${icone("ok")} Na lista — tirar` : `${icone("mais")} Adicionar à lista`}</button>
     </div>`;
@@ -441,6 +451,7 @@ function renderLista() {
     <div class="heroi">
       <div class="r">Comprando cada item onde é mais barato</div>
       <div class="grande">${brl(otimo)}</div>
+      <div class="r estimativa">Estimativa com os preços dos sites. Na loja pode sair diferente.</div>
       <div class="onde">${Object.entries(onde).map(([n, q]) => `<span>${esc(n)}: ${q} ite${q > 1 ? "ns" : "m"}</span>`).join("")}</div>
       ${completo && completo.total - otimo >= 0.01 ? `<div class="dica-loja">Tudo numa loja só: <b>${esc(completo.l.nome)}</b>, ${brl(completo.total)} (${brl(completo.total - otimo)} a mais).</div>`
         : completo ? `<div class="dica-loja">Dá para comprar tudo no <b>${esc(completo.l.nome)}</b> por esse preço.</div>` : ""}
