@@ -4,7 +4,7 @@
 "cor":"#7a4fb3",
 "site":"https://www.royalsupermercados.com.br/",
 "loja":"Volta Redonda – Retiro",
-"atualizado":"2026-12-07T08:45-03:00",
+"atualizado":"2026-12-07T09:24-03:00",
 "itens":[
 [
 "485",
@@ -3419,7 +3419,7 @@
 [
 "271",
 "Chester Perdigao Kg Azeite Erv",
-107.94,
+98.94,
 0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/271/chester-perdigao-kg-azeite-erv",
@@ -6141,6 +6141,17 @@
 "7898230716722",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6421/cerv-baden-350ml-trigo-peach",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/deced389-3df8-4473-94fe-51eca1f23d0a.jpg",
+"",
+"Mercearia"
+],
+[
+"23635",
+"Planta Trigo P11",
+6.99,
+0,
+"",
+"https://www.royalsupermercados.com.br/produtos/detalhe/23635/planta-trigo-p11",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/68239aaf-f734-4849-922e-e01e0af82ed9.jpg",
 "",
 "Mercearia"
 ],
@@ -18201,6 +18212,17 @@
 "Açougue"
 ],
 [
+"17945",
+"Planta Costela De Adao P24",
+45.9,
+0,
+"",
+"https://www.royalsupermercados.com.br/produtos/detalhe/17945/planta-costela-de-adao-p24",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f0409455-597e-4698-8766-82863a3847fe.jpg",
+"",
+"Açougue"
+],
+[
 "6925",
 "Hamb. Maturatta 180g Costela",
 8.59,
@@ -20397,17 +20419,6 @@
 "7896105800118",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3596/anel-cebola-mc-cain-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2175db97-4294-4e95-bb00-7240cbf31b38.jpg",
-"",
-"Hortifruti"
-],
-[
-"4733",
-"Seleta Legumes Seara Nature 30",
-7.89,
-0,
-"7894904204496",
-"https://www.royalsupermercados.com.br/produtos/detalhe/4733/seleta-legumes-seara-nature-30",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fddd5308-82e4-499d-8550-85d87fb549ea.jpg",
 "",
 "Hortifruti"
 ],
@@ -29639,6 +29650,226 @@
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/31094926-ec3d-41b9-9da1-cd818e2711d6.jpg",
 "",
 "Higiene"
+],
+[
+"6324",
+"Racao Pedigree 900g Filhote R.",
+21.89,
+0,
+"7896029083482",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6324/racao-pedigree-900g-filhote-r",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f48dc6c1-16d1-4b2b-b417-97b3a2591acd.jpg",
+"",
+"Pet"
+],
+[
+"7666",
+"Racao Pedigree 280g Junior Car",
+15.59,
+0,
+"7896029079522",
+"https://www.royalsupermercados.com.br/produtos/detalhe/7666/racao-pedigree-280g-junior-car",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7104cda3-65fa-4540-9545-d4ad94cf0d5d.jpg",
+"",
+"Pet"
+],
+[
+"7275",
+"Racao Whiskas 900g Gatos Castr",
+23.9,
+0,
+"7896029092439",
+"https://www.royalsupermercados.com.br/produtos/detalhe/7275/racao-whiskas-900g-gatos-castr",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d4f17e78-698d-40ea-9ad5-f77319995398.jpg",
+"",
+"Pet"
+],
+[
+"6323",
+"Racao Pedigree 2,7kg Racas Peq",
+54.9,
+0,
+"7896029082287",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6323/racao-pedigree-27kg-racas-peq",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fdd01edf-1b59-4f0a-9612-7d23e2b341a5.jpg",
+"",
+"Pet"
+],
+[
+"6321",
+"Racao Whiskas 900g Filhotes",
+23.9,
+0,
+"7896029092415",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6321/racao-whiskas-900g-filhotes",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/52ba2543-2cfa-4aa6-b391-dfbad7c69c73.jpg",
+"",
+"Pet"
+],
+[
+"6318",
+"Racao Pedigree 900g Racas Pequ",
+21.89,
+0,
+"7896029082447",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6318/racao-pedigree-900g-racas-pequ",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/de1f0dc7-c8cb-439d-b140-ecdc52cd6dc6.jpg",
+"",
+"Pet"
+],
+[
+"22132",
+"Racao Pedigree 100g Sache R. P",
+3.99,
+0,
+"7896029022269",
+"https://www.royalsupermercados.com.br/produtos/detalhe/22132/racao-pedigree-100g-sache-r-p",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/89c0ffe0-8b75-48f5-8c70-12f8ccec0ae1.jpg",
+"",
+"Pet"
+],
+[
+"35646",
+"Racao Dog Chow 900g Carn. Fran",
+21.89,
+0,
+"7891000434796",
+"https://www.royalsupermercados.com.br/produtos/detalhe/35646/racao-dog-chow-900g-carn-fran",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e19e99d3-dc9e-4761-821f-99cdbf3d7466.jpg",
+"",
+"Pet"
+],
+[
+"35635",
+"Racao Dog Chow 900g Carn. Fran",
+21.89,
+0,
+"7891000434802",
+"https://www.royalsupermercados.com.br/produtos/detalhe/35635/racao-dog-chow-900g-carn-fran",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f4fea0d5-c112-4fe6-ac9d-58cf36a04209.jpg",
+"",
+"Pet"
+],
+[
+"35618",
+"Racao Dog Chow 7+ 900g Carn. F",
+22.9,
+0,
+"7891000434819",
+"https://www.royalsupermercados.com.br/produtos/detalhe/35618/racao-dog-chow-7-900g-carn-f",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dcc46685-827c-4f52-9f5f-a89c703a6b8d.jpg",
+"",
+"Pet"
+],
+[
+"24149",
+"Racao Pedigree 20kg Racas Medi",
+337.9,
+0,
+"7896029006641",
+"https://www.royalsupermercados.com.br/produtos/detalhe/24149/racao-pedigree-20kg-racas-medi",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ab1e1a19-f573-46b5-b28f-341fc8784e41.jpg",
+"",
+"Pet"
+],
+[
+"24114",
+"Racao Pedigree 20kg Racas Pequ",
+337.9,
+0,
+"7896029069141",
+"https://www.royalsupermercados.com.br/produtos/detalhe/24114/racao-pedigree-20kg-racas-pequ",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/987e0cdd-465a-46fe-b544-da2709581b0a.jpg",
+"",
+"Pet"
+],
+[
+"22759",
+"Racao Pedigree 100g Sache Juni",
+3.99,
+0,
+"7896029022252",
+"https://www.royalsupermercados.com.br/produtos/detalhe/22759/racao-pedigree-100g-sache-juni",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/676bf1ec-3740-4160-bf1b-c4195482301f.jpg",
+"",
+"Pet"
+],
+[
+"22036",
+"Racao Whiskas 10.1kg Gatos Cas",
+227.9,
+0,
+"7896029071472",
+"https://www.royalsupermercados.com.br/produtos/detalhe/22036/racao-whiskas-101kg-gatos-cas",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d051ea11-2714-464e-b60e-5d071f247121.jpg",
+"",
+"Pet"
+],
+[
+"3377",
+"Racao Pedigree 100g Sache Adul",
+3.99,
+0,
+"7896029018958",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3377/racao-pedigree-100g-sache-adul",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ab7a5e57-b48a-418f-adbf-89edad432db9.jpg",
+"",
+"Pet"
+],
+[
+"2174",
+"Racao Pedigree Dentastix 45gr",
+13.69,
+0,
+"7896029052327",
+"https://www.royalsupermercados.com.br/produtos/detalhe/2174/racao-pedigree-dentastix-45gr",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/453f5e6c-2eac-46da-b63a-bfd4b1598111.jpg",
+"",
+"Pet"
+],
+[
+"3378",
+"Racao Pedigree 100g Sache Adul",
+3.99,
+0,
+"7896029014981",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3378/racao-pedigree-100g-sache-adul",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/72243bc9-a8a9-4277-bc37-0de6d6206abd.jpg",
+"",
+"Pet"
+],
+[
+"5139",
+"Racao Pedigree 900g Essencial",
+21.89,
+0,
+"7896029087336",
+"https://www.royalsupermercados.com.br/produtos/detalhe/5139/racao-pedigree-900g-essencial",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/056e122b-c48d-488e-89a5-fb7f6822e5a5.jpg",
+"",
+"Pet"
+],
+[
+"4356",
+"Racao Pedigree 15kg Essencial",
+190.99,
+0,
+"7896029065440",
+"https://www.royalsupermercados.com.br/produtos/detalhe/4356/racao-pedigree-15kg-essencial",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cc469c15-7000-4865-b68e-c0ae3c4f6b2b.jpg",
+"",
+"Pet"
+],
+[
+"1531",
+"Racao Pedigree 100g Sache Cordeiro",
+3.99,
+0,
+"7896029022276",
+"https://www.royalsupermercados.com.br/produtos/detalhe/1531/racao-pedigree-100g-sache-cordeiro",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ed97ff34-0b38-49b8-be32-6d1007cdb227.jpg",
+"",
+"Pet"
 ]
 ]
 }
