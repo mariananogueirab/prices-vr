@@ -529,9 +529,12 @@ function renderComb() {
   let dica = "";
   const gas = prods.find(x => x.produto === "GASOLINA COMUM"), eta = prods.find(x => x.produto === "ETANOL");
   if ((p.produto === "ETANOL" || p.produto === "GASOLINA COMUM") && gas && eta) {
-    const r = eta.historico.at(-1).media / gas.historico.at(-1).media * 100;
-    dica = `<div class="dica">⛽ <span>Etanol está a <b>${r.toFixed(0)}%</b> do preço da gasolina. ${r < 70
-      ? "<b>Compensa o etanol</b> (abaixo de 70%)." : "<b>Compensa a gasolina</b> (etanol acima de 70%)."}</span></div>`;
+    // etanol rende ~30% menos: só compensa custando até 70% da gasolina
+    const pe = eta.historico.at(-1).media, pg = gas.historico.at(-1).media, r = pe / pg * 100;
+    const preco = v => "R$ " + v.toFixed(2).replace(".", ",");
+    dica = `<div class="dica">⛽ <span><b>Hoje vale mais a pena abastecer com ${r <= 70 ? "etanol" : "gasolina"}.</b>
+      O etanol (${preco(pe)}) custa ${r.toFixed(0)}% do preço da gasolina (${preco(pg)}).
+      Como o etanol rende menos, ele só compensa quando custa até 70% da gasolina${r <= 70 ? ", e está abaixo disso" : ""}.</span></div>`;
   }
   $("#comb-resumo").innerHTML = `
     <div class="kpi-principal">
