@@ -26,7 +26,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "coleta"))
 
-from comum import TERMOS, chave_produto, ean_valido, extrair_quantidade, pausa  # noqa: E402
+from comum import TERMOS, chave_produto, ean_valido, extrair_quantidade, pausa, secao_do_produto  # noqa: E402
 
 DADOS = RAIZ / "dados"
 WEB_DATA = RAIZ / "web" / "data"
@@ -149,6 +149,7 @@ def montar():
             if unid == "kg":                  # vendido a peso: preço já é por kg
                 rot, qb, ub = "kg", Decimal(1000), "g"
             ch = chave_produto(nome, ean, qb, ub)
+            secao = secao_do_produto(nome, secao)
             g = grupos.setdefault(ch, {"nome": nome, "rot": rot or "", "ub": ub or "", "qb": float(qb or 0),
                                        "sec": SECOES.index(secao) if secao in SECOES else 0,
                                        "img": None, "of": {}})

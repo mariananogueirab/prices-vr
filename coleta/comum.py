@@ -29,7 +29,16 @@ TERMOS = {
     "Limpeza": ["sabão em pó", "sabão líquido", "detergente", "amaciante", "água sanitária", "desinfetante",
                 "multiuso", "esponja", "papel higiênico", "saco de lixo"],
     "Higiene": ["creme dental", "sabonete", "shampoo"],
+    "Pet": ["ração cachorro", "ração gato"],
 }
+
+# Ração "sabor frango/carne" aparece na busca de açougue: vai para Pet pelo nome.
+_PET = re.compile(r"\b(caes|cachorros?|gatos?|pet|racao|petiscos?|filhotes?|caninos?|felinos?|pedigree|whiskas|"
+                  r"friskies|golden|premier|dog|cat)\b")
+
+
+def secao_do_produto(nome: str, secao: str) -> str:
+    return "Pet" if _PET.search(sem_acento(nome.lower())) else secao
 
 
 @dataclass

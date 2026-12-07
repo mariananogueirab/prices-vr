@@ -23,12 +23,12 @@
       <button type="button" id="limpar-q" class="limpar" aria-label="Limpar busca" hidden>×</button>
     </form>
     <div id="secoes" class="chips rolagem" aria-label="Seções"></div>
-    <div id="sugestoes" class="chips sugestoes"></div>
+    <div id="sugestoes" class="chips rolagem sugestoes"></div>
 
-    <div id="filtros" class="filtros" hidden>
+    <div id="filtros" class="filtros">
       <div id="chips-lojas" class="chips rolagem" aria-label="Lojas"></div>
       <select id="ordem" aria-label="Ordenar">
-        <option value="relevancia">Mais lojas primeiro</option>
+        <option value="relevancia">Relevância</option>
         <option value="preco">Menor preço</option>
         <option value="kg">Menor preço por kg/L</option>
         <option value="economia">Maior diferença</option>
@@ -42,7 +42,7 @@
     <div id="inicio">
       <div class="card">
         <h2>Qual loja sai mais barata?</h2>
-        <p class="mudo pequeno">Preço médio de cada loja comparado à média, nos produtos vendidos em 2 ou mais lojas. Menos de 100 = mais barata.</p>
+        <p class="mudo pequeno">Preço médio de cada loja comparado à média, nos produtos vendidos em 2 ou mais lojas. Menos de 100 = mais barata. Toque numa loja para ver tudo dela.</p>
         <ol id="ranking" class="ranking"></ol>
       </div>
       <p class="mudo pequeno centro" id="fontes"></p>

@@ -11,12 +11,13 @@ const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } 
 const recuperar = (k, p) => { try { return JSON.parse(localStorage.getItem(k)) ?? p; } catch { return p; } };
 
 const ICONES = { "Açougue": "🥩", "Peixaria": "🐟", "Hortifruti": "🥬", "Mercearia": "🍚", "Laticínios": "🧀",
-  "Bebidas": "🥤", "Limpeza": "🧴", "Higiene": "🪥" };
-const ORDEM_SECOES = ["Açougue", "Peixaria", "Hortifruti", "Mercearia", "Laticínios", "Bebidas", "Limpeza", "Higiene"];
+  "Bebidas": "🥤", "Limpeza": "🧴", "Higiene": "🪥", "Pet": "🐾" };
+let SECOES_NOMES = [];
+const ORDEM_SECOES = ["Açougue", "Peixaria", "Hortifruti", "Mercearia", "Laticínios", "Bebidas", "Limpeza", "Higiene", "Pet"];
 
 const st = {
   lojas: [], produtos: [], secoes: {}, ranking: [],
-  off: new Set(recuperar("lojas-off", [])),
+  loja: new URLSearchParams(location.search).get("loja"),   // loja escolhida (null = todas)
   lista: recuperar("lista-vr", []),
   achados: [], mostrando: 0, aberto: null,
   comb: null, combProduto: "GASOLINA COMUM",
@@ -40,6 +41,7 @@ async function carregar() {
     const d = await r.json();
     st.lojas = d.lojas;
     st.secoes = d.secoes;
+    SECOES_NOMES = Object.keys(d.secoes);   // p.sec é o índice nesta ordem
     st.ranking = d.ranking;
     st.produtos = d.produtos.map((p, i) => ({
       i, nome: p[0], rot: p[1], ub: p[2], qb: p[3], sec: p[4], img: p[5], ofs: p[6],
@@ -52,8 +54,12 @@ async function carregar() {
     renderSecoes();
     renderRanking();
     atualizarBadge();
-    const q = new URLSearchParams(location.search).get("q");
-    if (q) { $("#q").value = q; buscar(); }
+    if (!st.lojas.some(l => l.id === st.loja)) st.loja = null;
+    $("#q").value = new URLSearchParams(location.search).get("q") || "";
+    renderLojas();
+    const sel = $("#chips-lojas .chip.sel");
+    if (sel) $("#chips-lojas").scrollLeft = sel.offsetLeft - 16;
+    buscar();
   } catch (e) {
     $("#resultados").innerHTML = `<li class="carregando">Não consegui carregar os preços. Tente recarregar a página.</li>`;
   }
@@ -62,23 +68,32 @@ async function carregar() {
 const loja = i => st.lojas[i];
 const urlOferta = o => loja(o[0]).url + o[3];
 const imgProduto = p => p.img ? loja(p.img[0]).img + p.img[1] : null;
-const ativas = p => p.ofs.filter(o => !st.off.has(loja(o[0]).id));
+const ativas = p => p.ofs;
 const porKg = (p, preco) => (p.qb > 0 && (p.ub === "g" || p.ub === "ml")) ? preco / p.qb * 1000 : null;
+const idxLoja = id => st.lojas.findIndex(l => l.id === id);
 
-// ---------------------------------------------------------------- filtros
+// ---------------------------------------------------------------- filtro de loja (uma de cada vez)
 function renderLojas() {
-  $("#chips-lojas").innerHTML = st.lojas.map((l, i) => `
-    <button class="chip ${st.off.has(l.id) ? "off" : ""}" data-id="${l.id}" title="${esc(l.loja)}">
+  $("#chips-lojas").innerHTML = `<button class="chip ${st.loja ? "" : "sel"}" data-id="">Todas</button>` +
+    st.lojas.map(l => `
+    <button class="chip ${st.loja === l.id ? "sel" : ""}" data-id="${l.id}" title="${esc(l.loja)}">
       <span class="ponto" style="background:${l.cor}"></span>${esc(l.nome)}</button>`).join("");
+}
+function escolherLoja(id) {
+  st.loja = id || null;
+  renderLojas();
+  const sel = $("#chips-lojas .chip.sel");
+  if (sel) $("#chips-lojas").scrollLeft = sel.offsetLeft - 16;
+  buscar();
+  scrollTo(0, 0);
 }
 $("#chips-lojas").addEventListener("click", e => {
   const b = e.target.closest(".chip");
-  if (!b) return;
-  st.off.has(b.dataset.id) ? st.off.delete(b.dataset.id) : st.off.add(b.dataset.id);
-  if (st.off.size >= st.lojas.length) st.off.delete(b.dataset.id);   // ao menos uma loja ligada
-  guardar("lojas-off", [...st.off]);
-  renderLojas();
-  buscar();
+  if (b) escolherLoja(b.dataset.id === st.loja ? "" : b.dataset.id);
+});
+$("#ranking").addEventListener("click", e => {
+  const li = e.target.closest("li[data-id]");
+  if (li) escolherLoja(li.dataset.id);
 });
 
 function renderSecoes() {
@@ -90,9 +105,11 @@ $("#secoes").addEventListener("click", e => {
   if (!b) return;
   const ja = b.classList.contains("sel");
   document.querySelectorAll("#secoes .chip").forEach(c => c.classList.remove("sel"));
-  if (ja) { $("#sugestoes").innerHTML = ""; return; }
-  b.classList.add("sel");
-  $("#sugestoes").innerHTML = st.secoes[b.dataset.sec].map(t => `<button class="chip">${esc(t)}</button>`).join("");
+  // seção escolhida filtra os produtos e mostra atalhos de busca dela
+  st.sec = ja ? null : b.dataset.sec;
+  b.classList.toggle("sel", !ja);
+  $("#sugestoes").innerHTML = ja ? "" : st.secoes[b.dataset.sec].map(t => `<button class="chip">${esc(t)}</button>`).join("");
+  buscar();
 });
 $("#sugestoes").addEventListener("click", e => {
   const b = e.target.closest(".chip");
@@ -110,24 +127,36 @@ $("#mais").addEventListener("click", () => renderResultados(true));
 function buscar() {
   const termo = $("#q").value.trim();
   $("#limpar-q").hidden = !termo;
-  const temBusca = termo.length >= 2;
+  const temBusca = termo.length >= 2 || !!st.loja || !!st.sec;
+  const secIdx = st.sec ? SECOES_NOMES.indexOf(st.sec) : -1;
   $("#inicio").hidden = temBusca;
-  $("#filtros").hidden = !temBusca;
-  history.replaceState(null, "", temBusca ? `?q=${encodeURIComponent(termo)}` : location.pathname);
+  $("#ordem").hidden = !temBusca;
+  const url = new URLSearchParams();
+  if (termo) url.set("q", termo);
+  if (st.loja) url.set("loja", st.loja);
+  history.replaceState(null, "", url.size ? `?${url}` : location.pathname);
   if (!temBusca) { st.achados = []; $("#resultados").innerHTML = ""; $("#resumo").textContent = ""; $("#mais").hidden = true; return; }
 
-  const toks = norm(termo).split(/\s+/).filter(Boolean);
+  const toks = termo.length >= 2 ? norm(termo).split(/\s+/).filter(Boolean) : [];
+  const li = st.loja ? idxLoja(st.loja) : -1;
   const ordem = $("#ordem").value;
   const achados = [];
   for (const p of st.produtos) {
+    if (secIdx >= 0 && p.sec !== secIdx) continue;
     if (!toks.every(t => p.txt.includes(t))) continue;
     const ofs = ativas(p);
-    if (!ofs.length) continue;
-    const menor = ofs[0][1], maior = ofs[ofs.length - 1][1];
-    achados.push({ p, ofs, menor, kg: porKg(p, menor), dif: maior - menor, comeca: p.txt.startsWith(toks[0]) ? 0 : 1 });
+    // com loja escolhida: só produtos dela, mostrando o preço dela
+    const principal = li >= 0 ? ofs.find(o => o[0] === li) : ofs[0];
+    if (!principal) continue;
+    const menor = principal[1], maior = ofs[ofs.length - 1][1];
+    achados.push({ p, ofs, principal, menor, kg: porKg(p, menor), dif: maior - ofs[0][1],
+                   comeca: toks.length && p.txt.startsWith(toks[0]) ? 0 : 1 });
   }
   const ord = {
-    relevancia: (a, b) => (b.ofs.length > 1) - (a.ofs.length > 1) || a.comeca - b.comeca || b.ofs.length - a.ofs.length || a.menor - b.menor,
+    relevancia: toks.length
+      ? (a, b) => (b.ofs.length > 1) - (a.ofs.length > 1) || a.comeca - b.comeca || b.ofs.length - a.ofs.length || a.menor - b.menor
+      // sem termo (navegando uma loja/seção): por seção, mercearia primeiro, depois nome
+      : (a, b) => a.p.sec - b.p.sec || a.p.txt.localeCompare(b.p.txt),
     preco: (a, b) => a.menor - b.menor,
     kg: (a, b) => (a.kg == null) - (b.kg == null) || (a.kg ?? 0) - (b.kg ?? 0),
     economia: (a, b) => b.dif - a.dif,
@@ -136,8 +165,12 @@ function buscar() {
   st.achados = achados;
   st.aberto = null;
   const comp = achados.filter(a => a.ofs.length > 1).length;
+  const nomeLoja = (st.sec ? ` em ${st.sec}` : "") + (li >= 0 ? ` no ${loja(li).nome}` : "");
+  const maisBaratoOutra = li >= 0 ? achados.filter(a => a.ofs[0][1] < a.principal[1] - 0.005).length : 0;
   $("#resumo").textContent = achados.length
-    ? `${achados.length} produto${achados.length > 1 ? "s" : ""}${comp ? ` · ${comp} em 2+ lojas` : ""}`
+    ? `${achados.length.toLocaleString("pt-BR")} produto${achados.length > 1 ? "s" : ""}${nomeLoja}` +
+      (li >= 0 ? (comp ? ` · ${maisBaratoOutra} mais barato${maisBaratoOutra === 1 ? "" : "s"} em outra loja` : "")
+               : (comp ? ` · ${comp} em 2+ lojas` : ""))
     : "Nada encontrado. Tente outra palavra (ex.: só “arroz”).";
   renderResultados(false);
 }
@@ -155,13 +188,16 @@ function renderResultados(mais) {
 
 function itemHTML(a, idx) {
   const { p, ofs } = a;
-  const melhor = ofs[0];
+  const melhor = a.principal;
   const img = imgProduto(p);
   const kg = a.kg ? `<span>${brl(a.kg)}/${p.ub === "ml" ? "L" : "kg"}</span>` : "";
-  const outras = ofs.length > 1 ? `<span class="tag">${ofs.length} lojas</span>` : "";
+  const outraMaisBarata = ofs[0] !== melhor && ofs[0][1] < melhor[1] - 0.005;
+  const outras = outraMaisBarata
+    ? `<span class="tag caro">${esc(loja(ofs[0][0]).nome)}: ${brl(ofs[0][1])}</span>`
+    : ofs.length > 1 ? `<span class="tag">${st.loja ? "mais barato" : `${ofs.length} lojas`}</span>` : "";
   return `<li class="produto" data-idx="${idx}">
     <button class="linha" aria-expanded="false">
-      ${img ? `<img class="thumb" loading="lazy" src="${esc(img)}" alt="">` : `<span class="thumb vazio">${ICONES[ORDEM_SECOES[p.sec]] || "🛒"}</span>`}
+      ${img ? `<img class="thumb" loading="lazy" src="${esc(img)}" alt="">` : `<span class="thumb vazio">${ICONES[SECOES_NOMES[p.sec]] || "🛒"}</span>`}
       <span>
         <span class="nome">${esc(p.nome)}</span>
         <span class="sub"><span class="ponto" style="background:${loja(melhor[0]).cor}"></span>${esc(loja(melhor[0]).nome)} ${outras} ${kg}</span>
@@ -209,9 +245,9 @@ function renderRanking() {
   $("#ranking").innerHTML = st.ranking.map((r, k) => {
     const l = loja(r.loja);
     const w = 20 + 80 * (r.indice - min) / (max - min || 1);
-    return `<li><span class="pos">${k + 1}</span>
+    return `<li data-id="${l.id}" role="button" tabindex="0" title="Ver tudo do ${esc(l.nome)}"><span class="pos">${k + 1}</span>
       <span class="barra">${esc(l.nome)} <span class="mudo pequeno">· ${r.comuns} produtos</span><i style="width:${w}%;background:${l.cor}"></i></span>
-      <span class="num">${r.indice.toFixed(1)}</span></li>`;
+      <span class="num">${r.indice.toFixed(1)}</span><span class="mudo">›</span></li>`;
   }).join("");
   $("#fontes").innerHTML = "Lojas de Volta Redonda: " + st.lojas.map(l =>
     `<a href="${esc(l.site)}" target="_blank" rel="noopener">${esc(l.nome)}</a> (${dataBR(l.atualizado)})`).join(" · ");
@@ -246,7 +282,7 @@ function renderLista() {
   const itens = st.lista.map(x => st.porId?.get(x.id)).filter(Boolean);
   if (!itens.length) { res.innerHTML = ""; return; }
   // total em cada loja + combinação ótima (cada item onde é mais barato)
-  const totais = st.lojas.map((l, i) => ({ l, total: 0, tem: 0, falta: [] })).filter(t => !st.off.has(t.l.id));
+  const totais = st.lojas.map(l => ({ l, total: 0, tem: 0, falta: [] }));
   let otimo = 0;
   const onde = {};
   for (const p of itens) {

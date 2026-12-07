@@ -53,7 +53,8 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px; }
 .chips { display: flex; gap: 8px; padding: 4px 0; }
 .chips.rolagem { overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 4px 16px; }
 .chips.rolagem::-webkit-scrollbar { display: none; }
-.sugestoes { flex-wrap: wrap; }
+.sugestoes:empty { display: none; }
+.sugestoes .chip { min-height: 32px; font-size: .85rem; background: var(--bg); }
 .chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 14px;
   border-radius: 999px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; white-space: nowrap; font-size: .9rem; }
 .chip.sel { border-color: var(--brand); background: var(--brand-soft); color: var(--brand); font-weight: 600; }
@@ -103,7 +104,9 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px; }
 .ranking li, .postos li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .ranking li:last-child, .postos li:last-child { border-bottom: 0; }
 .ranking .pos, .postos .pos { width: 1.6em; color: var(--muted); font-weight: 600; text-align: center; }
+.ranking li { cursor: pointer; }
 .ranking .barra { flex: 1; }
+.tag.caro { background: none; color: var(--bad); border: 1px solid currentColor; font-weight: 500; }
 .ranking .barra i { display: block; height: 6px; border-radius: 3px; margin-top: 5px; }
 .ranking .num { font-weight: 700; }
 
