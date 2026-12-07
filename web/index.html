@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Preços VR">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="app.css?v=6">
+<link rel="stylesheet" href="app.css?v=7">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -25,6 +25,8 @@
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
   <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-carrinho" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.5h10.3L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></symbol>
+  <symbol id="i-farmacia" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
   <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
 </svg>
 
@@ -69,7 +71,7 @@
       <h2 class="titulo-secao">Categorias</h2>
       <div id="categorias" class="categorias"></div>
 
-      <h2 class="titulo-secao">Lojas pesquisadas <span>da mais barata para a mais cara</span></h2>
+      <h2 class="titulo-secao" id="titulo-lojas">Lojas pesquisadas <span>da mais barata para a mais cara</span></h2>
       <div id="lojas" class="card lojas"></div>
 
       <h2 class="titulo-secao">Maiores diferenças de preço <span>mesmo produto, lojas diferentes</span></h2>
@@ -119,13 +121,14 @@
 </dialog>
 
 <nav class="abas" aria-label="Navegação">
-  <button class="aba ativa" data-tela="buscar"><svg><use href="#i-busca"/></svg>Buscar</button>
-  <button class="aba" data-tela="lista"><svg><use href="#i-lista"/></svg>Lista<b id="n-lista" class="badge" hidden>0</b></button>
+  <button class="aba ativa" data-tela="mercados"><svg><use href="#i-carrinho"/></svg>Mercados</button>
+  <button class="aba" data-tela="farmacias"><svg><use href="#i-farmacia"/></svg>Farmácias</button>
   <button class="aba" data-tela="combustivel"><svg><use href="#i-bomba"/></svg>Combustível</button>
+  <button class="aba" data-tela="lista"><svg><use href="#i-lista"/></svg>Lista<b id="n-lista" class="badge" hidden>0</b></button>
 </nav>
 
 <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

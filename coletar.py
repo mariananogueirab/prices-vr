@@ -40,6 +40,7 @@ ENDERECOS = {
     "spani": "Rodovia dos Metalúrgicos, 1033, São Geraldo",
 }
 SECOES = list(TERMOS)
+FARMACIAS = {"pacheco", "venancio"}   # aparecem na aba Farmácias do site; o resto na aba Mercados
 
 
 def agora() -> str:
@@ -155,6 +156,7 @@ def montar():
         pi = _prefixo([it[6] for it in loja["itens"]])
         meta_lojas.append({"id": loja["id"], "nome": loja["nome"], "cor": loja["cor"], "site": loja["site"],
                            "loja": loja["loja"], "endereco": loja.get("endereco") or ENDERECOS.get(loja["id"]),
+                           "tipo": "farmacia" if loja["id"] in FARMACIAS else "mercado",
                            "atualizado": loja["atualizado"], "n": len(loja["itens"]),
                            "url": pu, "img": pi})
         for sku, nome, preco, preco_de, ean, url, img, unid, secao in loja["itens"]:

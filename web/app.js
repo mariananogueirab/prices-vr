@@ -24,8 +24,18 @@ const TIPO_LOJA = { atacadao: "Atacarejo", spani: "Atacarejo", bramil: "Supermer
 const mapa = l => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${l.nome} ${l.endereco}, Volta Redonda RJ`)}`;
 let SECOES_NOMES = [];   // ordem do JSON: p.sec é o índice nela
 
+// Duas abas usam a mesma tela de busca: cada uma só enxerga as lojas do seu tipo
+const MODOS = {
+  mercados: { tipo: "mercado", busca: "Arroz 5kg, picanha, tilápia…", lojas: "Lojas pesquisadas",
+              secoes: ORDEM_SECOES.filter(s => s !== "Farmácia") },
+  // farmácia só busca remédio e higiene (os poucos itens de outras seções aparecem na busca)
+  farmacias: { tipo: "farmacia", busca: "Dipirona, shampoo, protetor solar…", lojas: "Farmácias pesquisadas",
+               secoes: ["Farmácia", "Higiene"] },
+};
+const params = new URLSearchParams(location.search);
 const st = {
-  lojas: [], produtos: [], secoes: {}, ranking: [],
+  modo: params.get("ver") === "farmacias" ? "farmacias" : "mercados",
+  lojas: [], todos: [], produtos: [], secoes: {}, ranking: [], doModo: new Set(),
   loja: new URLSearchParams(location.search).get("loja"),
   sec: new URLSearchParams(location.search).get("secao"),
   lista: recuperar("lista-vr", []),
@@ -36,9 +46,16 @@ const st = {
 // ---------------------------------------------------------------- navegação
 document.querySelectorAll(".aba").forEach(b => b.addEventListener("click", () => abrir(b.dataset.tela)));
 function abrir(tela) {
+  const busca = tela in MODOS;
   document.querySelectorAll(".aba").forEach(b => b.classList.toggle("ativa", b.dataset.tela === tela));
-  document.querySelectorAll(".tela").forEach(s => s.hidden = s.id !== `tela-${tela}`);
-  $(".busca").hidden = tela !== "buscar";
+  document.querySelectorAll(".tela").forEach(s => s.hidden = s.id !== `tela-${busca ? "buscar" : tela}`);
+  $(".busca").hidden = !busca;
+  if (busca && tela !== st.modo) {   // trocou Mercados <-> Farmácias: começa do zero
+    st.modo = tela;
+    st.loja = st.sec = null;
+    $("#q").value = "";
+    if (st.todos.length) { aplicarModo(); renderInicio(); buscar(); }
+  }
   medirTopo();
   if (tela === "lista") renderLista();
   if (tela === "combustivel") carregarComb();
@@ -66,16 +83,19 @@ async function carregar() {
     const d = await (await fetch("data/mercados.json", { cache: "no-cache" })).json();
     st.lojas = d.lojas;
     st.secoes = d.secoes;
-    st.ranking = d.ranking;
     SECOES_NOMES = Object.keys(d.secoes);
-    st.produtos = d.produtos.map(p => ({
+    st.todos = d.produtos.map(p => ({
       nome: p[0], rot: p[1], ub: p[2], qb: p[3], sec: p[4], img: p[5], ofs: p[6],
       txt: norm(p[0]), id: p[0] + "|" + p[1],
     }));
-    st.porId = new Map(st.produtos.map(p => [p.id, p]));
+    st.porId = new Map(st.todos.map(p => [p.id, p]));
     $("#atualizado").textContent = `Volta Redonda · atualizado ${dataBR(d.atualizado)}`;
-    if (!st.lojas.some(l => l.id === st.loja)) st.loja = null;
+    const lj = st.lojas.find(l => l.id === st.loja);
+    if (!lj) st.loja = null;
+    else st.modo = lj.tipo === "farmacia" ? "farmacias" : "mercados";   // link com ?loja= abre na aba certa
     if (!SECOES_NOMES.includes(st.sec)) st.sec = null;
+    aplicarModo();
+    abrir(st.modo);
     renderInicio();
     atualizarBadge();
     $("#q").value = new URLSearchParams(location.search).get("q") || "";
@@ -83,6 +103,28 @@ async function carregar() {
   } catch (e) {
     $("#destaques").innerHTML = `<li class="nada">Não consegui carregar os preços. Tente recarregar a página.</li>`;
   }
+}
+
+// produtos do modo atual, só com as ofertas das lojas do modo; ranking calculado sobre eles
+function aplicarModo() {
+  const m = MODOS[st.modo];
+  st.doModo = new Set(st.lojas.map((l, i) => (l.tipo || "mercado") === m.tipo ? i : -1).filter(i => i >= 0));
+  st.produtos = [];
+  for (const p of st.todos) {
+    const ofs = p.ofs.filter(o => st.doModo.has(o[0]));
+    if (ofs.length) st.produtos.push(ofs.length === p.ofs.length ? p : { ...p, ofs });
+  }
+  // índice: preço médio de cada loja em relação à média, nos produtos vendidos em 2+ lojas
+  const ind = {};
+  for (const p of st.produtos) {
+    if (p.ofs.length < 2) continue;
+    const media = p.ofs.reduce((s, o) => s + o[1], 0) / p.ofs.length;
+    for (const o of p.ofs) (ind[o[0]] ||= []).push(o[1] / media);
+  }
+  st.ranking = Object.entries(ind).map(([i, v]) => ({ loja: +i, indice: 100 * v.reduce((a, b) => a + b, 0) / v.length }))
+    .sort((a, b) => a.indice - b.indice);
+  $("#q").placeholder = m.busca;
+  $("#titulo-lojas").firstChild.textContent = m.lojas + " ";
 }
 
 const loja = i => st.lojas[i];
@@ -104,12 +146,12 @@ function renderInicio() {
   // categorias
   const contagem = {};
   for (const p of st.produtos) contagem[secaoDe(p)] = (contagem[secaoDe(p)] || 0) + 1;
-  $("#categorias").innerHTML = ORDEM_SECOES.filter(s => contagem[s]).map(s => `
+  $("#categorias").innerHTML = MODOS[st.modo].secoes.filter(s => contagem[s]).map(s => `
     <button class="cat" data-sec="${s}"><span class="emo" style="background:${SECOES_UI[s][1]}">${SECOES_UI[s][0]}</span>
       ${s}<small>${contagem[s].toLocaleString("pt-BR")}</small></button>`).join("");
 
   // lojas na ordem do ranking (mais barata primeiro), com endereço
-  const ordem = [...st.ranking.map(r => r.loja), ...st.lojas.map((_, i) => i).filter(i => !st.ranking.some(r => r.loja === i))];
+  const ordem = [...st.ranking.map(r => r.loja), ...[...st.doModo].filter(i => !st.ranking.some(r => r.loja === i))];
   $("#lojas").innerHTML = ordem.map((i, k) => {
     const l = loja(i), r = st.ranking.find(r => r.loja === i);
     return `<div class="loja-linha">
@@ -135,7 +177,7 @@ function renderInicio() {
   st.destaques = dest.slice(0, 8);
   $("#destaques").innerHTML = st.destaques.map((a, k) => itemHTML(a, "d" + k)).join("");
 
-  $("#fontes").innerHTML = "Preços dos sites das lojas de Volta Redonda: " + st.lojas.map(l =>
+  $("#fontes").innerHTML = "Preços dos sites das lojas de Volta Redonda: " + [...st.doModo].map(loja).map(l =>
     `<a href="${esc(l.site)}" target="_blank" rel="noopener">${esc(l.nome)}</a>`).join(" · ") +
     ".<br>Confira na loja antes de comprar — o preço pode ter mudado.";
 }
@@ -152,7 +194,7 @@ $("#lojas").addEventListener("click", e => {
 function renderFiltros() {
   const sec = st.sec ? `<button class="chip filtro-sec" data-tira="sec" aria-label="Tirar filtro ${esc(st.sec)}">${SECOES_UI[st.sec]?.[0] || ""} ${esc(st.sec)} ${icone("x")}</button>` : "";
   // loja escolhida vem logo depois de "Todas", para ficar visível sem rolar a fileira
-  const ordem = [...st.lojas].sort((a, b) => (b.id === st.loja) - (a.id === st.loja));
+  const ordem = [...st.doModo].map(loja).sort((a, b) => (b.id === st.loja) - (a.id === st.loja));
   $("#chips-filtro").innerHTML = sec +
     `<button class="chip ${st.loja ? "" : "sel"}" data-loja="">Todas</button>` +
     ordem.map(l => `<button class="chip ${st.loja === l.id ? "sel" : ""}" data-loja="${l.id}">${avatar(l, true)}${esc(l.nome)}</button>`).join("");
@@ -175,7 +217,7 @@ $("#sugestoes").addEventListener("click", e => {
 // ---------------------------------------------------------------- busca
 let timer;
 $("#q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(buscar, 180); });
-$("#q").addEventListener("focus", () => { if ($("#tela-buscar").hidden) abrir("buscar"); });
+$("#q").addEventListener("focus", () => { if ($("#tela-buscar").hidden) abrir(st.modo); });
 $("#form-busca").addEventListener("submit", e => { e.preventDefault(); buscar(); $("#q").blur(); });
 $("#limpar-q").addEventListener("click", () => {
   $("#q").value = "";
@@ -192,6 +234,7 @@ function buscar() {
   $("#inicio").hidden = temBusca;
   $("#filtros").hidden = !temBusca;
   const url = new URLSearchParams();
+  if (st.modo === "farmacias") url.set("ver", "farmacias");
   if (termo) url.set("q", termo);
   if (st.sec) url.set("secao", st.sec);
   if (st.loja) url.set("loja", st.loja);
@@ -404,7 +447,7 @@ function renderLista() {
     </div>
     <div class="card">
       <h3>Total em cada loja</h3>
-      ${totais.map(t => `<div class="total-loja">${avatar(t.l)}
+      ${totais.filter(t => t.tem).map(t => `<div class="total-loja">${avatar(t.l)}
         <span><div class="nome-loja">${esc(t.l.nome)}</div>
           ${t.tem < itens.length ? `<div class="falta">tem ${t.tem} de ${itens.length} itens</div>` : `<div class="mudo" style="font-size:.75rem">tem todos os itens</div>`}</span>
         <span class="v">${t.tem ? brl(t.total) : "—"}</span></div>`).join("")}
