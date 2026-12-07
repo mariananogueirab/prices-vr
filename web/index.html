@@ -2,123 +2,87 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Preços VR — supermercados e combustíveis</title>
-<link rel="stylesheet" href="/static/app.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f7a4d">
+<meta name="description" content="Compare preços de supermercados, açougue, peixaria, hortifruti e combustíveis em Volta Redonda.">
+<title>Preços VR</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
 <header class="topo">
-  <div class="marca">
-    <span class="logo">🛒</span>
-    <div>
-      <h1>Preços VR</h1>
-      <p>Supermercados e combustíveis em Volta Redonda</p>
-    </div>
-  </div>
-  <nav class="secoes" aria-label="Área">
-    <button class="secao ativa" data-secao="mercado">🛒 Supermercados</button>
-    <button class="secao" data-secao="combustivel">⛽ Combustíveis</button>
-  </nav>
-  <nav class="abas" id="abas-mercado" role="tablist">
-    <button class="aba ativa" data-aba="buscar">Buscar</button>
-    <button class="aba" data-aba="cesta">Minha cesta <span id="cesta-count" class="badge">0</span></button>
-    <button class="aba" data-aba="painel">Painel</button>
-  </nav>
+  <h1>Preços VR</h1>
+  <span id="atualizado" class="mudo"></span>
 </header>
 
 <main>
   <!-- BUSCAR -->
-  <section id="aba-buscar" class="painel-aba">
-    <form id="form-busca" class="busca">
-      <input id="q" type="search" placeholder="Busque um produto: arroz 5kg, café, leite integral…" autocomplete="off" autofocus>
-      <button type="submit">Buscar</button>
+  <section id="tela-buscar" class="tela">
+    <form id="form-busca" class="busca" role="search">
+      <input id="q" type="search" placeholder="Buscar: arroz 5kg, picanha, tilápia…" autocomplete="off" enterkeyhint="search" aria-label="Buscar produto">
+      <button type="button" id="limpar-q" class="limpar" aria-label="Limpar busca" hidden>×</button>
     </form>
-    <div class="sugestoes" id="sugestoes"></div>
-    <div class="filtros">
-      <div id="chips-mercados" class="chips"></div>
-      <div class="controles">
-        <label><input type="checkbox" id="so-comparaveis"> Só produtos em 2+ mercados</label>
-        <select id="ordem">
-          <option value="relevancia">Relevância</option>
-          <option value="menor_preco">Menor preço</option>
-          <option value="preco_kg">Menor preço por kg/L</option>
-          <option value="economia">Maior economia</option>
-        </select>
-      </div>
-    </div>
-    <p id="resumo-busca" class="resumo"></p>
-    <div id="resultados" class="grade"></div>
-  </section>
+    <div id="secoes" class="chips rolagem" aria-label="Seções"></div>
+    <div id="sugestoes" class="chips sugestoes"></div>
 
-  <!-- CESTA -->
-  <section id="aba-cesta" class="painel-aba oculto">
-    <div class="cesta-layout">
+    <div id="filtros" class="filtros" hidden>
+      <div id="chips-lojas" class="chips rolagem" aria-label="Lojas"></div>
+      <select id="ordem" aria-label="Ordenar">
+        <option value="relevancia">Mais lojas primeiro</option>
+        <option value="preco">Menor preço</option>
+        <option value="kg">Menor preço por kg/L</option>
+        <option value="economia">Maior diferença</option>
+      </select>
+    </div>
+
+    <p id="resumo" class="mudo resumo"></p>
+    <ul id="resultados" class="lista-produtos"></ul>
+    <button id="mais" class="botao sec largo" hidden>Mostrar mais</button>
+
+    <div id="inicio">
       <div class="card">
-        <h2>Itens da cesta</h2>
-        <ul id="cesta-itens" class="lista-cesta"></ul>
-        <button id="limpar-cesta" class="sec">Limpar cesta</button>
+        <h2>Qual loja sai mais barata?</h2>
+        <p class="mudo pequeno">Preço médio de cada loja comparado à média, nos produtos vendidos em 2 ou mais lojas. Menos de 100 = mais barata.</p>
+        <ol id="ranking" class="ranking"></ol>
       </div>
-      <div class="card">
-        <h2>Onde a cesta sai mais barata</h2>
-        <div id="cesta-resultado"></div>
-      </div>
+      <p class="mudo pequeno centro" id="fontes"></p>
     </div>
   </section>
 
-  <!-- PAINEL -->
-  <section id="aba-painel" class="painel-aba oculto">
-    <div id="kpis" class="kpis"></div>
-    <div class="painel-grid">
-      <div class="card">
-        <h2>Índice de preço por mercado</h2>
-        <p class="nota">Média do preço de cada mercado em relação à média geral, nos produtos vendidos em 2+ mercados. 100 = média; abaixo de 100 = mais barato.</p>
-        <div class="grafico"><canvas id="graf-indice"></canvas></div>
-      </div>
-      <div class="card">
-        <h2>Mercados monitorados</h2>
-        <div id="tabela-mercados"></div>
-      </div>
+  <!-- LISTA -->
+  <section id="tela-lista" class="tela" hidden>
+    <div class="card">
+      <h2>Minha lista</h2>
+      <p id="lista-vazia" class="mudo">Toque em <b>+ Lista</b> num produto para montar sua lista de compras e ver onde ela sai mais barata.</p>
+      <ul id="lista-itens" class="lista-itens"></ul>
+      <button id="limpar-lista" class="botao sec" hidden>Limpar lista</button>
+    </div>
+    <div id="lista-resultado"></div>
+  </section>
+
+  <!-- COMBUSTÍVEL -->
+  <section id="tela-combustivel" class="tela" hidden>
+    <div id="chips-comb" class="chips rolagem" aria-label="Combustível"></div>
+    <div id="comb-resumo"></div>
+    <div class="card">
+      <h2>Evolução na cidade</h2>
+      <div id="comb-grafico" class="grafico"></div>
+      <p class="mudo pequeno legenda"><span class="traco menor"></span>menor <span class="traco media"></span>média</p>
     </div>
     <div class="card">
-      <h2>Maiores diferenças de preço</h2>
-      <div id="maiores-dif"></div>
+      <h2 id="comb-titulo">Postos</h2>
+      <ol id="comb-postos" class="postos"></ol>
     </div>
-  </section>
-
-  <!-- COMBUSTÍVEIS -->
-  <section id="aba-combustivel" class="painel-aba oculto">
-    <div class="comb-topo">
-      <div>
-        <h2 style="margin:0">Preço dos combustíveis por posto</h2>
-        <p class="nota" id="comb-semana" style="margin:.2rem 0 0"></p>
-      </div>
-      <div id="chips-produtos" class="chips"></div>
-    </div>
-    <div id="comb-kpis" class="kpis"></div>
-    <div class="painel-grid">
-      <div class="card">
-        <h2 id="comb-titulo-ranking">Ranking de postos</h2>
-        <div id="comb-ranking"></div>
-      </div>
-      <div class="card">
-        <h2>Evolução semanal na cidade</h2>
-        <p class="nota">Menor, média e maior preço entre os postos pesquisados pela ANP em cada semana.</p>
-        <div class="grafico"><canvas id="graf-comb"></canvas></div>
-      </div>
-    </div>
-    <p class="nota">Fonte: Levantamento de Preços de Combustíveis da ANP (semanal). A ANP pesquisa uma amostra de postos — nem todos os postos da cidade aparecem, e os preços podem ter mudado desde a data da coleta.</p>
+    <p class="mudo pequeno">Fonte: Levantamento de Preços da ANP (semanal). É uma amostra — nem todo posto da cidade aparece, e o preço pode ter mudado desde a coleta.</p>
   </section>
 </main>
 
-<dialog id="modal">
-  <div class="modal-corpo">
-    <button class="fechar" id="fechar-modal" aria-label="Fechar">×</button>
-    <div id="modal-conteudo"></div>
-    <div class="grafico"><canvas id="graf-hist"></canvas></div>
-  </div>
-</dialog>
+<nav class="abas" aria-label="Navegação">
+  <button class="aba ativa" data-tela="buscar"><span class="ic">🔍</span>Buscar</button>
+  <button class="aba" data-tela="lista"><span class="ic">🧾</span>Lista <b id="n-lista" class="badge" hidden>0</b></button>
+  <button class="aba" data-tela="combustivel"><span class="ic">⛽</span>Combustível</button>
+</nav>
 
-<script src="/static/app.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

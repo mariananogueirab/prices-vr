@@ -1,0 +1,65 @@
+# Coleta os preços todo dia de madrugada e publica o site no GitHub Pages (grátis em repositório público).
+name: Atualizar preços e publicar
+
+on:
+  schedule:
+    - cron: "0 8 * * *"      # 05:00 em Brasília
+  workflow_dispatch:          # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths: ["web/**"]         # mudou só a interface: publica sem coletar de novo
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Preparar Python
+        if: github.event_name != 'push'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        if: github.event_name != 'push'
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Coletar preços
+        if: github.event_name != 'push'
+        env:
+          PW_CHANNEL: ""            # Chromium do Playwright (no Windows local usa o Edge)
+          PYTHONIOENCODING: utf-8
+        run: python coletar.py
+
+      - name: Guardar dados no repositório
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados web/data
+          git diff --cached --quiet || git commit -m "Preços de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - id: deploy
+        uses: actions/deploy-pages@v4

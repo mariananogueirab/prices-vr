@@ -1,71 +1,62 @@
-# Preços VR — supermercados e combustíveis em Volta Redonda
+# Preços VR — mercados, açougue, peixaria, hortifruti e combustíveis em Volta Redonda
 
-Duas áreas na mesma UI:
+Site estático (HTML/CSS/JS, mobile first, sem servidor nem banco). Um script coleta os preços
+uma vez por dia e grava arquivos JSON que o site lê.
 
-- **Supermercados** — coleta preços dos sites de supermercados com loja em Volta Redonda (busca, cesta, painel).
-- **Combustíveis** — preços por posto do Levantamento de Preços da ANP (ranking, evolução semanal, etanol × gasolina).
+- **Buscar** — busca em todas as lojas, agrupa o mesmo produto (pelo código de barras ou nome + tamanho)
+  e mostra o mais barato, preço por kg/L e link para a loja. Atalhos por seção: Açougue, Peixaria, Hortifruti…
+- **Lista** — monte a lista de compras e veja o total em cada loja e a combinação mais barata.
+- **Combustível** — postos do mais barato ao mais caro, evolução semanal e etanol × gasolina (dados da ANP).
 
 ## Fontes
 
-| Mercado | Site | Plataforma | Loja usada |
+| Loja | Site | Como é lido | Loja usada |
 |---|---|---|---|
-| Atacadão | atacadao.com.br | VTEX (API pública de busca) | região do CEP 27260-000 |
-| Bramil | bramilemcasa.com.br | VipCommerce | loja VR (cd 24) |
-| Royal Supermercados | royalsupermercados.com.br | VipCommerce | loja VR – Retiro (cd 1) |
-| Spani Atacadista | spanionline.com.br | VipCommerce | loja VR (cd 6) |
+| Atacadão | atacadao.com.br | API pública VTEX (busca + pontos de retirada) | Volta Redonda – São Geraldo (vendedor `atacadaobr815`) |
+| Hortifruti | hortifruti.com.br | API pública VTEX | Volta Redonda – Aterrado |
+| Bramil | bramilemcasa.com.br | VipCommerce, via navegador headless | VR (cd 24) |
+| Royal | royalsupermercados.com.br | VipCommerce, via navegador headless | VR – Retiro (cd 1) |
+| Spani | spanionline.com.br | VipCommerce, via navegador headless | VR (cd 6) |
+| Combustíveis | ANP – Levantamento de Preços | planilhas semanais | postos de VR na amostra da ANP |
 
-Fora (por enquanto): Rede Supermarket (lojas de VR só vendem via iFood, que bloqueia robôs),
-Assaí (só encarte em imagem), Carrefour (bloqueio Cloudflare), Prezunic/Guanabara/Mundial (sem loja em VR).
+A loja de VR das lojas VTEX é descoberta sozinha (ponto de retirada mais próximo de VR), então se o
+Atacadão trocar o código da loja a coleta continua funcionando.
 
-Os sites VipCommerce são lidos abrindo a página de busca num navegador headless (Edge
-instalado) com a loja de VR selecionada, e capturando o JSON que a própria página recebe.
+**Açougues e peixarias:** não achei nenhum açougue ou peixaria de Volta Redonda com loja online ou API —
+eles vendem por WhatsApp ou iFood (que bloqueia robôs). Por isso carnes e peixes vêm das seções de
+açougue/peixaria dos mercados acima (picanha, alcatra, tilápia, salmão, camarão…).
 
-## Combustíveis (ANP)
+Também ficaram de fora: Rede Supermarket (VR só no iFood), Assaí (só encarte em imagem),
+Carrefour/Prezunic (bloqueio Cloudflare), Guanabara/Mundial (sem loja em VR).
 
-A ANP publica toda semana uma planilha com o preço de cada posto pesquisado
-([página oficial](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas)).
-`scrapers/anp.py` baixa as planilhas, filtra Volta Redonda e grava em `postos` / `combustivel_precos`.
-É uma **amostra** (~20 postos em VR, coleta semanal) — nem todos os postos aparecem.
-
-```bash
-python scrapers/anp.py                 # últimas 2 semanas (planilhas já importadas são puladas)
-python scrapers/anp.py --semanas 26    # carga histórica
-```
-
-## Atualização dos dados
-
-Os dados **não** são buscados quando a página abre nem a cada busca: a UI só lê o banco.
-A coleta roda por fora, com um comando:
+## Rodar no computador
 
 ```bash
-python atualizar.py            # ANP + supermercados (~15 min); log em logs/
-python atualizar.py --so-anp   # só combustíveis (~10 s)
-```
-
-Recomendado: 1x por dia de madrugada (Agendador de Tarefas do Windows ou cron).
-
-## Como rodar
-
-```bash
-docker compose up -d                  # Postgres 17 em localhost:5433 (precos/precos, banco precos_vr)
 pip install -r requirements.txt
-cd scrapers && python run.py          # coleta todos os mercados com a lista de termos padrão
-cd .. && python -m uvicorn api.main:app --port 8010   # UI em http://localhost:8010
+python -m playwright install chromium     # no Windows ele usa o Edge instalado, se existir
+python coletar.py                         # coleta tudo (~25 min) e gera web/data/
+python coletar.py --lojas atacadao --termos "arroz,picanha"   # teste rápido
+python -m http.server 8010 --directory web                    # site em http://localhost:8010
 ```
 
-Opções da coleta: `python run.py --mercados atacadao,spani --termos "arroz,café" --paginas 2`.
-Cada execução grava uma nova linha de preço por produto, formando o histórico.
+Se uma loja falhar (ou vier com menos de 40% dos itens da coleta anterior), a coleta anterior dela é mantida.
 
-## Como a comparação funciona
+## Publicar de graça (GitHub Pages + GitHub Actions)
 
-- Produtos de mercados diferentes são agrupados pelo **EAN** (código de barras). Sem EAN válido,
-  usa nome normalizado + tamanho da embalagem.
-- O tamanho é extraído do nome (5kg, 1L, 12x350ml…) para calcular **preço por kg/L**.
-- Preço de oferta aberta a qualquer visitante é usado como preço; o preço cheio fica em `preco_de`.
+1. Crie um repositório **público** no GitHub e envie este projeto (`git push`).
+2. No repositório: **Settings → Pages → Source: GitHub Actions**.
+3. Pronto: o workflow `.github/workflows/atualizar.yml` roda todo dia às 05:00 (Brasília), coleta os
+   preços, guarda em `dados/` e publica o site em `https://<usuário>.github.io/<repositório>/`.
+   Para rodar na hora: aba **Actions → Atualizar preços e publicar → Run workflow**.
+
+Custo: zero (Actions e Pages são gratuitos em repositório público).
 
 ## Estrutura
 
-- `db/schema.sql` — tabelas `mercados`, `coletas`, `produtos`, `precos` e a view `v_preco_atual`
-- `scrapers/` — `atacadao.py`, `vipcommerce.py`, `common.py` (normalização + gravação), `run.py`
-- `api/main.py` — FastAPI: `/api/busca`, `/api/produto`, `/api/cesta`, `/api/painel`, `/api/mercados`
-- `web/` — UI (HTML/CSS/JS puro + Chart.js)
+- `coletar.py` — roda a coleta e monta `web/data/mercados.json` e `web/data/combustiveis.json`
+- `coleta/` — `vtex.py` (Atacadão, Hortifruti), `vipcommerce.py` (Bramil, Royal, Spani), `anp.py`, `comum.py`
+- `dados/` — última coleta de cada loja (fica no repositório; serve de reserva se uma loja falhar)
+- `web/` — o site (`index.html`, `app.css`, `app.js`, `data/`)
+
+As pastas `api/`, `db/`, `scrapers/` e os arquivos `docker-compose.yml`, `atualizar.py`, `coleta*.log`
+são da versão antiga (Postgres + FastAPI) e não são mais usados — podem ser apagados.

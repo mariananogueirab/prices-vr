@@ -4,7 +4,7 @@
     {
       "name": "precos-vr",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "uvicorn", "api.main:app", "--port", "8010", "--reload"],
+      "runtimeArgs": ["-m", "http.server", "8010", "--directory", "web"],
       "port": 8010
     }
   ]
