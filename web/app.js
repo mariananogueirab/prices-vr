@@ -14,7 +14,8 @@ const icone = (id, cls = "") => `<svg class="${cls}"><use href="#i-${id}"/></svg
 const SECOES_UI = {
   "Açougue": ["🥩", "#fde8e4"], "Peixaria": ["🐟", "#e3effd"], "Hortifruti": ["🥬", "#e5f5e3"],
   "Mercearia": ["🍚", "#fbf1dc"], "Laticínios": ["🧀", "#fdf6d8"], "Bebidas": ["🥤", "#e8eafd"],
-  "Limpeza": ["🧴", "#e1f4f6"], "Higiene": ["🪥", "#f1e6fa"], "Pet": ["🐾", "#f3ece4"],
+  "Limpeza": ["🧴", "#e1f4f6"], "Higiene": ["🪥", "#f1e6fa"], "Baby": ["🍼", "#e6f1fb"],
+  "Pet": ["🐾", "#f3ece4"],
   "Farmácia": ["💊", "#fde6ee"],
 };
 const ORDEM_SECOES = Object.keys(SECOES_UI);
@@ -28,14 +29,17 @@ let SECOES_NOMES = [];   // ordem do JSON: p.sec é o índice nela
 // Duas abas usam a mesma tela de busca: cada uma só enxerga as lojas do seu tipo
 const MODOS = {
   mercados: { tipo: "mercado", busca: "Arroz 5kg, picanha, tilápia…", lojas: "Lojas pesquisadas",
-              secoes: ORDEM_SECOES.filter(s => s !== "Farmácia") },
+              secoes: ORDEM_SECOES.filter(s => s !== "Farmácia" && s !== "Baby") },
   // farmácia só busca remédio e higiene (os poucos itens de outras seções aparecem na busca)
   farmacias: { tipo: "farmacia", busca: "Dipirona, shampoo, protetor solar…", lojas: "Farmácias pesquisadas",
                secoes: ["Farmácia", "Higiene"] },
+  // Baby junta mercados e farmácias, para comparar a mesma fralda nos dois
+  baby: { tipo: null, so: "Baby", busca: "Fralda, lenço umedecido, papinha…", lojas: "Lojas com itens de bebê",
+          secoes: [] },
 };
 const params = new URLSearchParams(location.search);
 const st = {
-  modo: params.get("ver") === "farmacias" ? "farmacias" : "mercados",
+  modo: ["farmacias", "baby"].includes(params.get("ver")) ? params.get("ver") : "mercados",
   lojas: [], todos: [], produtos: [], secoes: {}, ranking: [], doModo: new Set(),
   loja: new URLSearchParams(location.search).get("loja"),
   sec: new URLSearchParams(location.search).get("secao"),
@@ -93,7 +97,7 @@ async function carregar() {
     $("#atualizado").textContent = `Volta Redonda · atualizado ${dataBR(d.atualizado)}`;
     const lj = st.lojas.find(l => l.id === st.loja);
     if (!lj) st.loja = null;
-    else st.modo = lj.tipo === "farmacia" ? "farmacias" : "mercados";   // link com ?loja= abre na aba certa
+    else if (st.modo !== "baby") st.modo = lj.tipo === "farmacia" ? "farmacias" : "mercados";   // link com ?loja= abre na aba certa
     if (!SECOES_NOMES.includes(st.sec)) st.sec = null;
     aplicarModo();
     abrir(st.modo);
@@ -109,12 +113,15 @@ async function carregar() {
 // produtos do modo atual, só com as ofertas das lojas do modo; ranking calculado sobre eles
 function aplicarModo() {
   const m = MODOS[st.modo];
-  st.doModo = new Set(st.lojas.map((l, i) => (l.tipo || "mercado") === m.tipo ? i : -1).filter(i => i >= 0));
+  st.doModo = new Set(st.lojas.map((l, i) => !m.tipo || (l.tipo || "mercado") === m.tipo ? i : -1).filter(i => i >= 0));
+  const so = m.so ? SECOES_NOMES.indexOf(m.so) : -1;
   st.produtos = [];
   for (const p of st.todos) {
+    if (so >= 0 && p.sec !== so) continue;
     const ofs = p.ofs.filter(o => st.doModo.has(o[0]));
     if (ofs.length) st.produtos.push(ofs.length === p.ofs.length ? p : { ...p, ofs });
   }
+  if (m.so) st.doModo = new Set(st.produtos.flatMap(p => p.ofs.map(o => o[0])));   // só lojas que têm o item
   // índice: preço médio de cada loja em relação à média, nos produtos vendidos em 2+ lojas
   const ind = {};
   for (const p of st.produtos) {
@@ -148,7 +155,12 @@ function renderInicio() {
   // categorias
   const contagem = {};
   for (const p of st.produtos) contagem[secaoDe(p)] = (contagem[secaoDe(p)] || 0) + 1;
-  $("#categorias").innerHTML = MODOS[st.modo].secoes.filter(s => contagem[s]).map(s => `
+  const so = MODOS[st.modo].so;
+  $("#titulo-cat").textContent = so ? "O que você procura?" : "Categorias";
+  $("#categorias").classList.toggle("atalhos", !!so);
+  $("#categorias").innerHTML = so
+    ? (st.secoes[so] || []).map(t => `<button class="chip" data-q="${esc(t)}">${esc(t)}</button>`).join("")
+    : MODOS[st.modo].secoes.filter(s => contagem[s]).map(s => `
     <button class="cat" data-sec="${s}"><span class="emo" style="background:${SECOES_UI[s][1]}">${SECOES_UI[s][0]}</span>
       ${s}<small>${contagem[s].toLocaleString("pt-BR")}</small></button>`).join("");
 
@@ -184,6 +196,8 @@ function renderInicio() {
     ".<br>Confira na loja antes de comprar: o preço pode ter mudado.";
 }
 $("#categorias").addEventListener("click", e => {
+  const q = e.target.closest("[data-q]");
+  if (q) { $("#q").value = q.dataset.q; buscar(); scrollTo(0, 0); return; }
   const b = e.target.closest(".cat");
   if (b) { st.sec = b.dataset.sec; buscar(); scrollTo(0, 0); }
 });
@@ -201,8 +215,9 @@ function renderFiltros() {
     `<button class="chip ${st.loja ? "" : "sel"}" data-loja="">Todas</button>` +
     ordem.map(l => `<button class="chip ${st.loja === l.id ? "sel" : ""}" data-loja="${l.id}">${avatar(l, true)}${esc(l.nome)}</button>`).join("");
   $("#chips-filtro").scrollLeft = 0;
-  $("#sugestoes").innerHTML = st.sec && !$("#q").value.trim()
-    ? st.secoes[st.sec].map(t => `<button class="chip">${esc(t)}</button>`).join("") : "";
+  const sug = st.sec || MODOS[st.modo].so;
+  $("#sugestoes").innerHTML = sug && !$("#q").value.trim()
+    ? st.secoes[sug].map(t => `<button class="chip">${esc(t)}</button>`).join("") : "";
 }
 $("#chips-filtro").addEventListener("click", e => {
   const b = e.target.closest(".chip");
@@ -236,7 +251,7 @@ function buscar() {
   $("#inicio").hidden = temBusca;
   $("#filtros").hidden = !temBusca;
   const url = new URLSearchParams();
-  if (st.modo === "farmacias") url.set("ver", "farmacias");
+  if (st.modo !== "mercados") url.set("ver", st.modo);
   if (termo) url.set("q", termo);
   if (st.sec) url.set("secao", st.sec);
   if (st.loja) url.set("loja", st.loja);

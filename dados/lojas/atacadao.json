@@ -4,7 +4,8 @@
 "cor":"#e07a1f",
 "site":"https://www.atacadao.com.br",
 "loja":"Atacadão - Volta Redonda SÃO GERALDO",
-"atualizado":"2026-12-07T09:16-03:00",
+"endereco":"Rodovia dos Metalúrgicos, 1085, São Geraldo",
+"atualizado":"2026-12-07T13:06-03:00",
 "itens":[
 [
 "15022",
@@ -18,17 +19,6 @@
 "Mercearia"
 ],
 [
-"15159",
-"Arroz Urbano Integral - Tipo 1 1kg",
-5.39,
-0,
-"7896038308057",
-"https://www.atacadao.com.br/arroz-urbano-integral---tipo-1-pacote-com-1kg-32090/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2242432-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "63204",
 "Arroz Kicaldo Agulhinha Tipo 1 5kg",
 22.9,
@@ -36,6 +26,17 @@
 "7896116910103",
 "https://www.atacadao.com.br/arroz-kicaldo-agulhinha-tipo-1-13561/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2236483-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"15159",
+"Arroz Urbano Integral - Tipo 1 1kg",
+5.39,
+0,
+"7896038308057",
+"https://www.atacadao.com.br/arroz-urbano-integral---tipo-1-pacote-com-1kg-32090/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2242432-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -106,17 +107,6 @@
 "Mercearia"
 ],
 [
-"14519",
-"Arroz Palmares Original Tipo 2 5kg",
-20.4,
-0,
-"7897066792054",
-"https://www.atacadao.com.br/arroz-palmares-original-tipo-2-pacote-com-5kg-82139/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2283530-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "15047",
 "Arroz Tio João Preto 500g",
 20.9,
@@ -124,6 +114,17 @@
 "7893500044475",
 "https://www.atacadao.com.br/arroz-tio-joao-preto-65645/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2257868-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"14519",
+"Arroz Palmares Original Tipo 2 5kg",
+20.4,
+0,
+"7897066792054",
+"https://www.atacadao.com.br/arroz-palmares-original-tipo-2-pacote-com-5kg-82139/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2283530-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -194,17 +195,6 @@
 "Mercearia"
 ],
 [
-"7274",
-"Farinha de Arroz Urbano 1kg",
-7.99,
-0,
-"7896038350056",
-"https://www.atacadao.com.br/farinha-de-arroz-urbano-56331/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2251339-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "56536",
 "Frango Cremoso Perdigão Congelado Arroz com Brócolis 300g",
 12.99,
@@ -212,6 +202,17 @@
 "7891515625535",
 "https://www.atacadao.com.br/frango-cremoso-perdigao-congelado-arroz-com-brocolis-3697/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2229268-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"7274",
+"Farinha de Arroz Urbano 1kg",
+7.99,
+0,
+"7896038350056",
+"https://www.atacadao.com.br/farinha-de-arroz-urbano-56331/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2251339-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -260,17 +261,6 @@
 "Mercearia"
 ],
 [
-"9778",
-"Feijão Carioca Da Casa Tipo 1 1kg",
-8.49,
-0,
-"7896116900128",
-"https://www.atacadao.com.br/feijao-carioca-da-casa-tipo-1-pacote-com-1kg-32749/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2242603-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "10641",
 "Feijão Preto Kicaldo Tipo 1 1kg",
 8.29,
@@ -278,6 +268,17 @@
 "7896116900647",
 "https://www.atacadao.com.br/feijao-preto-kicaldo-tipo-1-pacote-com-1kg-13733/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2236606-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"9778",
+"Feijão Carioca Da Casa Tipo 1 1kg",
+8.49,
+0,
+"7896116900128",
+"https://www.atacadao.com.br/feijao-carioca-da-casa-tipo-1-pacote-com-1kg-32749/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2242603-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -392,17 +393,6 @@
 "Mercearia"
 ],
 [
-"10381",
-"Feijão Fradinho Urbano 1kg",
-8.19,
-0,
-"7896038300228",
-"https://www.atacadao.com.br/feijao-fradinho-urbano-70413/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2262336-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "39651",
 "Feijão Carioca Nolar 1kg",
 4.49,
@@ -471,7 +461,7 @@
 [
 "1517",
 "Açúcar Caravelas Refinado 1kg",
-3.89,
+3.19,
 0,
 "7896894900013",
 "https://www.atacadao.com.br/acucar-caravelas-refinado-25668/p",
@@ -1580,17 +1570,6 @@
 "Mercearia"
 ],
 [
-"63629",
-"Iogurte Zero Danone Polpa Morango 510g",
-10.99,
-0,
-"7891025125792",
-"https://www.atacadao.com.br/iogurte-zero-danone-polpa-morango-17489/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2239160-120-120/g.jpg.png",
-"",
-"Mercearia"
-],
-[
 "25308",
 "Isotônico Zero Gatorade Laranja 350ml",
 3.69,
@@ -1609,6 +1588,17 @@
 "7896691105185",
 "https://www.atacadao.com.br/iogurte-grego-carolina-acai-e-banana-11281/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2234851-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"63629",
+"Iogurte Zero Danone Polpa Morango 510g",
+10.99,
+0,
+"7891025125792",
+"https://www.atacadao.com.br/iogurte-zero-danone-polpa-morango-17489/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239160-120-120/g.jpg.png",
 "",
 "Mercearia"
 ],
@@ -1679,17 +1669,6 @@
 "Mercearia"
 ],
 [
-"63764",
-"Antisséptico Bucal Listerine Kids Menta Zero 250ml",
-13.98,
-0,
-"7891010259419",
-"https://www.atacadao.com.br/antisseptico-bucal-listerine-kids-menta-zero-17721/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2239355-120-120/g.jpg.png",
-"",
-"Mercearia"
-],
-[
 "39069",
 "Iogurte Pense Zero Batavo Ameixa 170g",
 3.89,
@@ -1697,6 +1676,17 @@
 "7891097104633",
 "https://www.atacadao.com.br/iogurte-pense-zero-batavo-ameixa-88407/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2289575-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"63764",
+"Antisséptico Bucal Listerine Kids Menta Zero 250ml",
+13.98,
+0,
+"7891010259419",
+"https://www.atacadao.com.br/antisseptico-bucal-listerine-kids-menta-zero-17721/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239355-120-120/g.jpg.png",
 "",
 "Mercearia"
 ],
@@ -1822,17 +1812,6 @@
 "Mercearia"
 ],
 [
-"64471",
-"Iogurte Pense Zero Batavo Maracujá 170g",
-3.89,
-0,
-"7891097108891",
-"https://www.atacadao.com.br/iogurte-pense-zero-batavo-maracuja-18664/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2239911-120-120/g.jpg.png",
-"",
-"Mercearia"
-],
-[
 "39723",
 "Queijo Ralado Kiformaggio Zero Lactose 40g",
 4.99,
@@ -1840,6 +1819,17 @@
 "7898064271985",
 "https://www.atacadao.com.br/queijo-ralado-kiformaggio-zero-lactose-89360/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2292200-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"64471",
+"Iogurte Pense Zero Batavo Maracujá 170g",
+3.89,
+0,
+"7891097108891",
+"https://www.atacadao.com.br/iogurte-pense-zero-batavo-maracuja-18664/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239911-120-120/g.jpg.png",
 "",
 "Mercearia"
 ],
@@ -2405,17 +2395,6 @@
 "Mercearia"
 ],
 [
-"1781",
-"Café em Cápsulas 3 Corações Supremo 10x8g",
-18.98,
-0,
-"7896005805008",
-"https://www.atacadao.com.br/cafe-em-capsulas-3-coracoes-supremo-53382/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2249751-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "883",
 "Café 3 Corações Extra Forte 250g",
 11.9,
@@ -2423,6 +2402,17 @@
 "7896005801512",
 "https://www.atacadao.com.br/cafe-3-coracoes-extra-forte-23369/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2240890-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"1781",
+"Café em Cápsulas 3 Corações Supremo 10x8g",
+18.98,
+0,
+"7896005805008",
+"https://www.atacadao.com.br/cafe-em-capsulas-3-coracoes-supremo-53382/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2249751-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -2482,17 +2472,6 @@
 "Mercearia"
 ],
 [
-"57242",
-"Café Premium 3 Corações Estrada Real Vácuo 500g",
-30.9,
-0,
-"7896045102402",
-"https://www.atacadao.com.br/cafe-premium-3-coracoes-estrada-real-vacuo-5122/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2230422-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "1785",
 "Café em Cápsulas 3 Corações Vibrante 10x8g",
 18.98,
@@ -2500,6 +2479,17 @@
 "7896005805015",
 "https://www.atacadao.com.br/cafe-em-capsulas-3-coracoes-vibrante-48892/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2247646-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"57242",
+"Café Premium 3 Corações Estrada Real Vácuo 500g",
+30.9,
+0,
+"7896045102402",
+"https://www.atacadao.com.br/cafe-premium-3-coracoes-estrada-real-vacuo-5122/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230422-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -2548,17 +2538,6 @@
 "Mercearia"
 ],
 [
-"56944",
-"Café em Cápsulas 3 Corações Máximo Intensidade 10x5,6g",
-17.98,
-0,
-"7896045113880",
-"https://www.atacadao.com.br/cafe-em-capsulas-3-coracoes-maximo-intensidade-4493/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2229875-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "1760",
 "Café em Cápsulas 3 Corações Filtrado 10x7,5g",
 18.98,
@@ -2566,6 +2545,17 @@
 "7896005805114",
 "https://www.atacadao.com.br/cafe-em-capsulas-3-coracoes-filtrado-75278/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2278097-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"56944",
+"Café em Cápsulas 3 Corações Máximo Intensidade 10x5,6g",
+17.98,
+0,
+"7896045113880",
+"https://www.atacadao.com.br/cafe-em-capsulas-3-coracoes-maximo-intensidade-4493/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2229875-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -3879,28 +3869,6 @@
 "Mercearia"
 ],
 [
-"1090",
-"Macarrão com Ovos Adria Pena 500g",
-4.79,
-0,
-"7896205788217",
-"https://www.atacadao.com.br/macarrao-com-ovos-adria-pena-5732/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2230919-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
-"1203",
-"Macarrão com Ovos Dona Benta Penne 500g",
-4.99,
-0,
-"7896005281710",
-"https://www.atacadao.com.br/macarrao-com-ovos-dona-benta-penne-pacote-com-500g-48849/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2247633-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "3297",
 "Macarrão Instantâneo Nissin Lámen Carne 85g",
 2.89,
@@ -3919,6 +3887,28 @@
 "7891079001028",
 "https://www.atacadao.com.br/macarrao-instantaneo-nissin-turma-da-monica-tomate-pacote-com-85g-17713/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2239348-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"1090",
+"Macarrão com Ovos Adria Pena 500g",
+4.79,
+0,
+"7896205788217",
+"https://www.atacadao.com.br/macarrao-com-ovos-adria-pena-5732/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230919-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"1203",
+"Macarrão com Ovos Dona Benta Penne 500g",
+4.99,
+0,
+"7896005281710",
+"https://www.atacadao.com.br/macarrao-com-ovos-dona-benta-penne-pacote-com-500g-48849/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2247633-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -4605,6 +4595,17 @@
 "Mercearia"
 ],
 [
+"12865",
+"Molho de Tomate Ekma Tradicional 1,7kg",
+12.9,
+0,
+"7896455003283",
+"https://www.atacadao.com.br/molho-de-tomate-ekma-tradicional-pouch-com-1-7kg-84787/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286202-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
 "13677",
 "Molho de Tomate Tarantella Tradicional 300g",
 2.39,
@@ -4627,6 +4628,17 @@
 "Mercearia"
 ],
 [
+"12855",
+"Molho de Tomate Ekma Pizza 1,7kg",
+12.9,
+0,
+"7896455003276",
+"https://www.atacadao.com.br/molho-de-tomate-ekma-pizza-pouch-com-1-7kg-84789/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286208-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
 "13206",
 "Molho de Tomate Pomarola Chef Passata 700g",
 22.5,
@@ -4645,17 +4657,6 @@
 "7896292302228",
 "https://www.atacadao.com.br/molho-de-tomate-bulnez-tradicional-14175/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2236895-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
-"12865",
-"Molho de Tomate Ekma Tradicional 1,7kg",
-12.9,
-0,
-"7896455003283",
-"https://www.atacadao.com.br/molho-de-tomate-ekma-tradicional-pouch-com-1-7kg-84787/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2286202-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -4689,17 +4690,6 @@
 "7896036001509",
 "https://www.atacadao.com.br/molho-de-tomate-pomarola-tradicional-98039/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2301396-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
-"12855",
-"Molho de Tomate Ekma Pizza 1,7kg",
-12.9,
-0,
-"7896455003276",
-"https://www.atacadao.com.br/molho-de-tomate-ekma-pizza-pouch-com-1-7kg-84789/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2286208-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -5804,17 +5794,6 @@
 "Mercearia"
 ],
 [
-"24812",
-"Biscoito Choco Biscuit Bauducco Meio Amargo 80g",
-6.99,
-0,
-"7891962056678",
-"https://www.atacadao.com.br/biscoito-choco-biscuit-bauducco-meio-amargo-83165/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2284595-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "29370",
 "Biscoito Recheado Trakinas Meio a Meio Chocolate ao Leite e Branco 126g",
 3.49,
@@ -5822,6 +5801,17 @@
 "7622210592668",
 "https://www.atacadao.com.br/biscoito-recheado-trakinas-meio-a-meio-chocolate-86942/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2307393-120-120/g.jpg.png",
+"",
+"Mercearia"
+],
+[
+"24812",
+"Biscoito Choco Biscuit Bauducco Meio Amargo 80g",
+6.99,
+0,
+"7891962056678",
+"https://www.atacadao.com.br/biscoito-choco-biscuit-bauducco-meio-amargo-83165/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2284595-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -5947,6 +5937,17 @@
 "Mercearia"
 ],
 [
+"27090",
+"Biscoito Maxi Bauducco Chocolate 25g",
+1.29,
+0,
+"7891962007366",
+"https://www.atacadao.com.br/biscoito-maxi-bauducco-chocolate-15810/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2238041-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
 "40583",
 "Biscoito Rosquinha Mabel Banana e Canela 300g",
 3.79,
@@ -5965,17 +5966,6 @@
 "7896003741674",
 "https://www.atacadao.com.br/biscoito-bulnez-maisena-13894/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2236734-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
-"27090",
-"Biscoito Maxi Bauducco Chocolate 25g",
-1.29,
-0,
-"7891962007366",
-"https://www.atacadao.com.br/biscoito-maxi-bauducco-chocolate-15810/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2238041-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -6002,17 +5992,6 @@
 "Mercearia"
 ],
 [
-"27126",
-"Biscoito Montevérgine Tub-In Avelã 48g",
-2.25,
-0,
-"7896079846228",
-"https://www.atacadao.com.br/biscoito-montevergine-tub-in-avela-46510/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2246780-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "56482",
 "Biscoito Bauducco Banana com Canela 354g",
 9.79,
@@ -6020,6 +5999,17 @@
 "7891962076348",
 "https://www.atacadao.com.br/biscoito-bauducco-banana-com-canela-3589/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2229194-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"27126",
+"Biscoito Montevérgine Tub-In Avelã 48g",
+2.25,
+0,
+"7896079846228",
+"https://www.atacadao.com.br/biscoito-montevergine-tub-in-avela-46510/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2246780-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -6134,17 +6124,6 @@
 "Mercearia"
 ],
 [
-"30769",
-"Biscoito Salgado Tuc’s Churrasco 100g",
-2.39,
-0,
-"7896061302251",
-"https://www.atacadao.com.br/biscoito-salgado-tuc’s-churrasco-44345/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2245893-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "42410",
 "Biscoito Recheado Piraquê Chocolate 160g",
 2.97,
@@ -6152,6 +6131,17 @@
 "7896024760357",
 "https://www.atacadao.com.br/biscoito-recheado-piraque-chocolate-92602/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2295050-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"30769",
+"Biscoito Salgado Tuc’s Churrasco 100g",
+2.39,
+0,
+"7896061302251",
+"https://www.atacadao.com.br/biscoito-salgado-tuc’s-churrasco-44345/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2245893-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -6387,17 +6377,6 @@
 "Mercearia"
 ],
 [
-"27058",
-"Biscoito Marilan Teens Bauny 30g",
-1.79,
-0,
-"7896003737455",
-"https://www.atacadao.com.br/biscoito-marilan-teens-bauny-67499/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2259524-120-120/g.jpg.png",
-"",
-"Mercearia"
-],
-[
 "38715",
 "Biscoito Recheado Oreo Milkshake de Morango 90g",
 4.39,
@@ -6405,6 +6384,17 @@
 "7622300989408",
 "https://www.atacadao.com.br/biscoito-recheado-oreo-milkshake-de-morango-78115/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2307221-120-120/g.jpg.png",
+"",
+"Mercearia"
+],
+[
+"27058",
+"Biscoito Marilan Teens Bauny 30g",
+1.79,
+0,
+"7896003737455",
+"https://www.atacadao.com.br/biscoito-marilan-teens-bauny-67499/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2259524-120-120/g.jpg.png",
 "",
 "Mercearia"
 ],
@@ -6640,17 +6630,6 @@
 "Mercearia"
 ],
 [
-"27683",
-"Biscoito Piraquê Cream Cracker 184g",
-3.99,
-0,
-"7896024761682",
-"https://www.atacadao.com.br/biscoito-piraque-cream-cracker-86940/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2288306-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "61180",
 "Biscoito Marilan Cream Cracker 300g",
 4.89,
@@ -6669,6 +6648,28 @@
 "7891000304594",
 "https://www.atacadao.com.br/biscoito-nestle-nesfit-morango-e-cereais-69591/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2261564-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"27683",
+"Biscoito Piraquê Cream Cracker 184g",
+3.99,
+0,
+"7896024761682",
+"https://www.atacadao.com.br/biscoito-piraque-cream-cracker-86940/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2288306-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"31257",
+"Biscoito Tortinhas Marilan Limão 140g",
+3.79,
+0,
+"7896003738834",
+"https://www.atacadao.com.br/biscoito-tortinhas-marilan-limao-pacote-com-140g-72644/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2275615-120-120/g.jpg.png",
 "",
 "Mercearia"
 ],
@@ -6695,13 +6696,13 @@
 "Mercearia"
 ],
 [
-"31257",
-"Biscoito Tortinhas Marilan Limão 140g",
-3.79,
+"41847",
+"Biscoito Recheado Piraquê Brigadeiro 160g",
+2.97,
 0,
-"7896003738834",
-"https://www.atacadao.com.br/biscoito-tortinhas-marilan-limao-pacote-com-140g-72644/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2275615-120-120/g.jpg.png",
+"7896024760432",
+"https://www.atacadao.com.br/biscoito-recheado-piraque-brigadeiro-92601/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2295052-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -6728,17 +6729,6 @@
 "Mercearia"
 ],
 [
-"41847",
-"Biscoito Recheado Piraquê Brigadeiro 160g",
-2.97,
-0,
-"7896024760432",
-"https://www.atacadao.com.br/biscoito-recheado-piraque-brigadeiro-92601/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2295052-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "42413",
 "Biscoito Recheado Piraquê Pretty 160g",
 2.97,
@@ -6750,17 +6740,6 @@
 "Mercearia"
 ],
 [
-"64159",
-"Biscoito Recheado Nestlé Passatempo Prestígio 90g",
-2.49,
-0,
-"7891000469552",
-"https://www.atacadao.com.br/biscoito-recheado-nestle-passatempo-prestigio-17212/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2238974-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "26710",
 "Biscoito Itamaraty Stick Look Morango 55g",
 2.99,
@@ -6768,6 +6747,17 @@
 "7891340303332",
 "https://www.atacadao.com.br/biscoito-itamaraty-stick-look-morango-19298/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2240294-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"64159",
+"Biscoito Recheado Nestlé Passatempo Prestígio 90g",
+2.49,
+0,
+"7891000469552",
+"https://www.atacadao.com.br/biscoito-recheado-nestle-passatempo-prestigio-17212/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2238974-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -6860,17 +6850,6 @@
 "Mercearia"
 ],
 [
-"32697",
-"Biscoito Wafer Piraquê Brigadeiro 100g",
-2.49,
-0,
-"7896024760661",
-"https://www.atacadao.com.br/biscoito-wafer-piraque-brigadeiro-unidade-com-100g-77757/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2280501-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "27794",
 "Biscoito Piraquê Tradicional 100g",
 2.98,
@@ -6878,6 +6857,17 @@
 "7896024720115",
 "https://www.atacadao.com.br/biscoito-piraque-tradicional-pacote-com-100g-39034/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2244473-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"32697",
+"Biscoito Wafer Piraquê Brigadeiro 100g",
+2.49,
+0,
+"7896024760661",
+"https://www.atacadao.com.br/biscoito-wafer-piraque-brigadeiro-unidade-com-100g-77757/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2280501-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -7025,17 +7015,6 @@
 "Mercearia"
 ],
 [
-"28775",
-"Biscoito Recheado Panco Morango 140g",
-2.19,
-0,
-"7891203063250",
-"https://www.atacadao.com.br/biscoito-recheado-panco-morango-87272/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2288619-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "63164",
 "Biscoito Cookies Piraquê Caramelizado 80g",
 3.49,
@@ -7043,6 +7022,17 @@
 "7896024762122",
 "https://www.atacadao.com.br/biscoito-cookies-piraque-caramelizado-17042/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2238893-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"28775",
+"Biscoito Recheado Panco Morango 140g",
+2.19,
+0,
+"7891203063250",
+"https://www.atacadao.com.br/biscoito-recheado-panco-morango-87272/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2288619-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -7135,17 +7125,6 @@
 "Mercearia"
 ],
 [
-"64586",
-"Biscoito Marilan Salgatost 200g",
-4.89,
-0,
-"7896003741612",
-"https://www.atacadao.com.br/biscoito-marilan-salgatost-18189/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2239678-120-120/g.jpg.png",
-"",
-"Mercearia"
-],
-[
 "45182",
 "Biscoito Gameleira Coquinho 300g",
 4.49,
@@ -7153,6 +7132,17 @@
 "7896805100259",
 "https://www.atacadao.com.br/biscoito-gameleira-coquinho-95635/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2297906-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"64586",
+"Biscoito Marilan Salgatost 200g",
+4.89,
+0,
+"7896003741612",
+"https://www.atacadao.com.br/biscoito-marilan-salgatost-18189/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239678-120-120/g.jpg.png",
 "",
 "Mercearia"
 ],
@@ -7344,17 +7334,6 @@
 "Mercearia"
 ],
 [
-"63161",
-"Biscoito Piraquê Leite Maltado Coco 132g",
-3.39,
-0,
-"7896024761460",
-"https://www.atacadao.com.br/biscoito-piraque-leite-maltado-coco-17049/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2238891-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "64583",
 "Biscoito Recheado Marilan Chocolate 66g",
 1.59,
@@ -7362,6 +7341,17 @@
 "7896003741261",
 "https://www.atacadao.com.br/biscoito-recheado-marilan-chocolate-18183/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2239671-120-120/g.jpg.png",
+"",
+"Mercearia"
+],
+[
+"63161",
+"Biscoito Piraquê Leite Maltado Coco 132g",
+3.39,
+0,
+"7896024761460",
+"https://www.atacadao.com.br/biscoito-piraque-leite-maltado-coco-17049/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2238891-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -7905,17 +7895,6 @@
 "Mercearia"
 ],
 [
-"4055",
-"Maionese Heinz Alho Tostado com Ervas 215g",
-9.9,
-0,
-"7896102502077",
-"https://www.atacadao.com.br/maionese-heinz-alho-tostado-com-ervas-83154/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2284582-120-120/g.jpg.png",
-"",
-"Mercearia"
-],
-[
 "43319",
 "Maionese Hellmann's Alho 335g",
 13.9,
@@ -7923,6 +7902,17 @@
 "7891150096462",
 "https://www.atacadao.com.br/maionese-hellmann-s-alho-92857/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2295291-120-120/g.jpg.png",
+"",
+"Mercearia"
+],
+[
+"4055",
+"Maionese Heinz Alho Tostado com Ervas 215g",
+9.9,
+0,
+"7896102502077",
+"https://www.atacadao.com.br/maionese-heinz-alho-tostado-com-ervas-83154/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2284582-120-120/g.jpg.png",
 "",
 "Mercearia"
 ],
@@ -8125,6 +8115,17 @@
 "Mercearia"
 ],
 [
+"26255",
+"Ketchup Cepêra Tradicional 3,5kg",
+29.9,
+0,
+"7896025802674",
+"https://www.atacadao.com.br/ketchup-cepera-tradicional-23977/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2304243-120-120/g.jpg.png",
+"",
+"Mercearia"
+],
+[
 "26418",
 "Ketchup Hemmer Tradicional 1kg",
 17.45,
@@ -8154,17 +8155,6 @@
 "7891150027848",
 "https://www.atacadao.com.br/ketchup-hellmann’s-tradicional-44865/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2246111-120-120/g.jpg.png",
-"",
-"Mercearia"
-],
-[
-"26255",
-"Ketchup Cepêra Tradicional 3,5kg",
-29.9,
-0,
-"7896025802674",
-"https://www.atacadao.com.br/ketchup-cepera-tradicional-23977/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2304243-120-120/g.jpg.png",
 "",
 "Mercearia"
 ],
@@ -8257,17 +8247,6 @@
 "Mercearia"
 ],
 [
-"39160",
-"Ketchup Elefante Squeeze 350g",
-8.49,
-0,
-"7896036001059",
-"https://www.atacadao.com.br/ketchup-elefante-squeeze-88574/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2291469-120-120/g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "26375",
 "Ketchup Heinz Picles 397g",
 16.9,
@@ -8286,6 +8265,17 @@
 "7896292301993",
 "https://www.atacadao.com.br/ketchup-bulnez-bisnaga-14179/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2236896-120-120/g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"39160",
+"Ketchup Elefante Squeeze 350g",
+8.49,
+0,
+"7896036001059",
+"https://www.atacadao.com.br/ketchup-elefante-squeeze-88574/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291469-120-120/g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -8961,28 +8951,6 @@
 "Mercearia"
 ],
 [
-"31415",
-"Leite em Pó Ninho Integral 380g",
-19.89,
-0,
-"7891000325858",
-"https://www.atacadao.com.br/leite-em-po-ninho-integral-71724/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2275196-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
-"40694",
-"Leite em Pó Ninho Integral Instantâneo 380g",
-19.89,
-0,
-"7891000393284",
-"https://www.atacadao.com.br/leite-em-po-ninho-integral-instantaneo-91036/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2293578-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "30538",
 "Leite Condensado Italac Semidesnatado 395g",
 6.69,
@@ -9023,6 +8991,28 @@
 "7891000100103",
 "https://www.atacadao.com.br/leite-condensado-moca-integral-18842/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2240022-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"31415",
+"Leite em Pó Ninho Integral 380g",
+19.89,
+0,
+"7891000325858",
+"https://www.atacadao.com.br/leite-em-po-ninho-integral-71724/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2275196-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"40694",
+"Leite em Pó Ninho Integral Instantâneo 380g",
+19.89,
+0,
+"7891000393284",
+"https://www.atacadao.com.br/leite-em-po-ninho-integral-instantaneo-91036/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2293578-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -9302,17 +9292,6 @@
 "Laticínios"
 ],
 [
-"32055",
-"Leite Fermentado Yakult 40 6x80g",
-16.49,
-0,
-"7891156002030",
-"https://www.atacadao.com.br/leite-fermentado-yakult-40-86392/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2287759-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "30910",
 "Leite de Coco Sococo 1L",
 24.5,
@@ -9320,6 +9299,17 @@
 "7896004401416",
 "https://www.atacadao.com.br/leite-de-coco-sococo-37369/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2304973-120-120/g.jpg.png",
+"",
+"Laticínios"
+],
+[
+"32055",
+"Leite Fermentado Yakult 40 6x80g",
+16.49,
+0,
+"7891156002030",
+"https://www.atacadao.com.br/leite-fermentado-yakult-40-86392/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2287759-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -9478,17 +9468,6 @@
 "Laticínios"
 ],
 [
-"31209",
-"Leite em Pó Itambé Instantâneo Desnatado 300g",
-17.59,
-0,
-"7896051131038",
-"https://www.atacadao.com.br/leite-em-po-itambe-instantaneo-desnatado-21442/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2240582-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "63215",
 "Leite em Pó Bulnez Integral 200g",
 8.29,
@@ -9496,6 +9475,17 @@
 "7898966549502",
 "https://www.atacadao.com.br/leite-em-po-bulnez-integral-14323/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2236998-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"31209",
+"Leite em Pó Itambé Instantâneo Desnatado 300g",
+17.59,
+0,
+"7896051131038",
+"https://www.atacadao.com.br/leite-em-po-itambe-instantaneo-desnatado-21442/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2240582-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -10567,17 +10557,6 @@
 "Laticínios"
 ],
 [
-"41904",
-"Queijo Minas Padrão Président Fatiado 150g",
-11.9,
-0,
-"7891097106095",
-"https://www.atacadao.com.br/queijo-minas-padrao-president-fatiado-92143/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2294620-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "59204",
 "Queijo Provolonete Quatá 300g",
 39.9,
@@ -10585,6 +10564,17 @@
 "7898598750369",
 "https://www.atacadao.com.br/queijo-provolonete-quata-9539/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2233603-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"41904",
+"Queijo Minas Padrão Président Fatiado 150g",
+11.9,
+0,
+"7891097106095",
+"https://www.atacadao.com.br/queijo-minas-padrao-president-fatiado-92143/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2294620-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -10743,17 +10733,6 @@
 "Laticínios"
 ],
 [
-"36081",
-"Queijo Mussarela Porto Alegre Fatiado 150g",
-8.49,
-0,
-"7896122302503",
-"https://www.atacadao.com.br/queijo-mussarela-porto-alegre-fatiado-70310/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2262239-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "43885",
 "Queijo Mussarela Galbani Fatiado 150g",
 9.79,
@@ -10761,6 +10740,17 @@
 "7891097105739",
 "https://www.atacadao.com.br/queijo-mussarela-galbani-fatiado-93519/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2295984-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"36081",
+"Queijo Mussarela Porto Alegre Fatiado 150g",
+8.49,
+0,
+"7896122302503",
+"https://www.atacadao.com.br/queijo-mussarela-porto-alegre-fatiado-70310/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2262239-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -11370,17 +11360,6 @@
 "Laticínios"
 ],
 [
-"24042",
-"Big Tekitos Seara Queijo 900g",
-22.98,
-0,
-"7894904283378",
-"https://www.atacadao.com.br/big-tekitos-seara-queijo-84227/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2285655-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "41906",
 "Espeto de Queijo Coalho Scala 285g",
 21.9,
@@ -11388,6 +11367,17 @@
 "7898039680835",
 "https://www.atacadao.com.br/espeto-de-queijo-coalho-scala-92147/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2294619-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"24042",
+"Big Tekitos Seara Queijo 900g",
+22.98,
+0,
+"7894904283378",
+"https://www.atacadao.com.br/big-tekitos-seara-queijo-84227/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2285655-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -11810,17 +11800,6 @@
 "Laticínios"
 ],
 [
-"22374",
-"Iogurte Batavo Banana, Maçã e Cereal 1,15kg",
-16.49,
-0,
-"7891097103391",
-"https://www.atacadao.com.br/iogurte-batavo-banana--maca-e-cereal-garrafa-com-1-15kg-75528/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2278377-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "24474",
 "Iogurte para beber Danoninho Morango 100g",
 3.69,
@@ -11832,13 +11811,13 @@
 "Laticínios"
 ],
 [
-"40866",
-"Iogurte Itambé Maracujá 1,15kg",
-14.99,
+"22374",
+"Iogurte Batavo Banana, Maçã e Cereal 1,15kg",
+16.49,
 0,
-"7896051166313",
-"https://www.atacadao.com.br/iogurte-itambe-maracuja-91123/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2293654-120-120/g.jpg.jpg",
+"7891097103391",
+"https://www.atacadao.com.br/iogurte-batavo-banana--maca-e-cereal-garrafa-com-1-15kg-75528/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2278377-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -11850,6 +11829,17 @@
 "7891097107221",
 "https://www.atacadao.com.br/iogurte-fit-parmalat-proteinas-coco-3296/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2228956-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"40866",
+"Iogurte Itambé Maracujá 1,15kg",
+14.99,
+0,
+"7896051166313",
+"https://www.atacadao.com.br/iogurte-itambe-maracuja-91123/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2293654-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -12184,17 +12174,6 @@
 "Laticínios"
 ],
 [
-"60204",
-"Iogurte Fit Parmalat Protein Morango 850g",
-19.49,
-0,
-"7891097107931",
-"https://www.atacadao.com.br/iogurte-fit-parmalat-protein-morango-11288/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2234858-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "57938",
 "Iogurte Trevinho Kids Bananinha 130g",
 4.49,
@@ -12202,6 +12181,17 @@
 "7896791903971",
 "https://www.atacadao.com.br/iogurte-trevinho-kids-bananinha-6702/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2231570-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"60204",
+"Iogurte Fit Parmalat Protein Morango 850g",
+19.49,
+0,
+"7891097107931",
+"https://www.atacadao.com.br/iogurte-fit-parmalat-protein-morango-11288/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2234858-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -12294,6 +12284,17 @@
 "Laticínios"
 ],
 [
+"42558",
+"Iogurte Itambé Coco 1,15kg",
+14.99,
+0,
+"7896051124054",
+"https://www.atacadao.com.br/iogurte-itambe-coco-91119/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2293650-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
 "57941",
 "Iogurte Grego Apreciare Frutas Vermelhas 90g",
 2.79,
@@ -12312,17 +12313,6 @@
 "7896625210473",
 "https://www.atacadao.com.br/iogurte-vigor-vitamina-75331/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2278150-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
-"42558",
-"Iogurte Itambé Coco 1,15kg",
-14.99,
-0,
-"7896051124054",
-"https://www.atacadao.com.br/iogurte-itambe-coco-91119/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2293650-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -12415,6 +12405,17 @@
 "Laticínios"
 ],
 [
+"39078",
+"Iogurte Grego Batavo Flocos 450g",
+15.49,
+0,
+"7891097104770",
+"https://www.atacadao.com.br/iogurte-grego-batavo-flocos-88416/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2289594-120-120/g.jpg.png",
+"",
+"Laticínios"
+],
+[
 "60800",
 "Iogurte Vigor Vitamina de Frutas 1,150kg",
 16.49,
@@ -12444,17 +12445,6 @@
 "7896691104683",
 "https://www.atacadao.com.br/iogurte-com-pedacos-carolina-blueberry-e-amora-91129/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2293661-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
-"39078",
-"Iogurte Grego Batavo Flocos 450g",
-15.49,
-0,
-"7891097104770",
-"https://www.atacadao.com.br/iogurte-grego-batavo-flocos-88416/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2289594-120-120/g.jpg.png",
 "",
 "Laticínios"
 ],
@@ -12514,6 +12504,17 @@
 "Laticínios"
 ],
 [
+"40108",
+"Iogurte com Pedaços Batavo Abacaxi 450g",
+11.99,
+0,
+"7891097000126",
+"https://www.atacadao.com.br/iogurte-com-pedacos-batavo-abacaxi-90125/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2292736-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
 "55681",
 "Iogurte Itambé Vitamina 100g",
 3.39,
@@ -12565,17 +12566,6 @@
 "7891097108778",
 "https://www.atacadao.com.br/iogurte-elege-patrulha-canina-morango-18666/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2239920-120-120/g.jpg.png",
-"",
-"Laticínios"
-],
-[
-"40108",
-"Iogurte com Pedaços Batavo Abacaxi 450g",
-11.99,
-0,
-"7891097000126",
-"https://www.atacadao.com.br/iogurte-com-pedacos-batavo-abacaxi-90125/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2292736-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -12800,17 +12790,6 @@
 "Laticínios"
 ],
 [
-"7883",
-"Requeijão Catupiry Tradicional 200g",
-9.99,
-0,
-"7896353301184",
-"https://www.atacadao.com.br/requeijao-catupiry-tradicional-52484/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2249313-120-120/g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "8277",
 "Requeijão Nestlé Light 200g",
 10.49,
@@ -12818,6 +12797,17 @@
 "7891000084663",
 "https://www.atacadao.com.br/requeijao-nestle-light-59073/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2252987-120-120/g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"7883",
+"Requeijão Catupiry Tradicional 200g",
+9.99,
+0,
+"7896353301184",
+"https://www.atacadao.com.br/requeijao-catupiry-tradicional-52484/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2249313-120-120/g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -14505,17 +14495,6 @@
 "Açougue"
 ],
 [
-"11900",
-"Filé de Peito de Frango Lar Congelado 1kg",
-14.99,
-0,
-"7896419728870",
-"https://www.atacadao.com.br/file-de-peito-de-frango-lar-congelado-73668/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2276602-120-120/g.jpg.jpg",
-"",
-"Açougue"
-],
-[
 "24314",
 "Steak de Frango Perdigão Congelado 100g",
 2.19,
@@ -14523,6 +14502,17 @@
 "7891515474126",
 "https://www.atacadao.com.br/steak-de-frango-perdigao-congelado-54197/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2250205-120-120/g.jpg.jpg",
+"",
+"Açougue"
+],
+[
+"11900",
+"Filé de Peito de Frango Lar Congelado 1kg",
+14.99,
+0,
+"7896419728870",
+"https://www.atacadao.com.br/file-de-peito-de-frango-lar-congelado-73668/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2276602-120-120/g.jpg.jpg",
 "",
 "Açougue"
 ],
@@ -14670,17 +14660,6 @@
 "Açougue"
 ],
 [
-"25235",
-"Coração de Frango Lar Congelado 700g",
-28.9,
-0,
-"7896419729198",
-"https://www.atacadao.com.br/coracao-de-frango-lar-congelado-83399/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2309474-120-120/g.jpg.jpg",
-"",
-"Açougue"
-],
-[
 "59238",
 "Linguiça de Frango Seara Congelada 600g",
 14.98,
@@ -14688,6 +14667,17 @@
 "7894904605095",
 "https://www.atacadao.com.br/linguica-de-frango-seara-congelada-9842/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2233767-120-120/g.jpg.jpg",
+"",
+"Açougue"
+],
+[
+"25235",
+"Coração de Frango Lar Congelado 700g",
+28.9,
+0,
+"7896419729198",
+"https://www.atacadao.com.br/coracao-de-frango-lar-congelado-83399/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2309474-120-120/g.jpg.jpg",
 "",
 "Açougue"
 ],
@@ -14824,17 +14814,6 @@
 "Açougue"
 ],
 [
-"26295",
-"Coxinha da Asa de Frango Aurora Congelada Temperada 800g",
-18.9,
-0,
-"7891164017569",
-"https://www.atacadao.com.br/coxinha-da-asa-de-frango-aurora-congelada-temperada-pacote-com-800g-80788/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2282342-120-120/g.jpg.jpg",
-"",
-"Açougue"
-],
-[
 "9223",
 "Mini Chicken de Frango Perdigão Congelado 275g",
 8.69,
@@ -14842,6 +14821,17 @@
 "7891515485528",
 "https://www.atacadao.com.br/mini-chicken-de-frango-perdigao-congelado-57130/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2251793-120-120/g.jpg.jpg",
+"",
+"Açougue"
+],
+[
+"26295",
+"Coxinha da Asa de Frango Aurora Congelada Temperada 800g",
+18.9,
+0,
+"7891164017569",
+"https://www.atacadao.com.br/coxinha-da-asa-de-frango-aurora-congelada-temperada-pacote-com-800g-80788/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2282342-120-120/g.jpg.jpg",
 "",
 "Açougue"
 ],
@@ -14934,17 +14924,6 @@
 "Açougue"
 ],
 [
-"22713",
-"Sopão Maggi Galinha com Legumes 200g",
-8.99,
-0,
-"7891000582008",
-"https://www.atacadao.com.br/sopao-maggi-galinha-com-legumes-21644/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2240595-120-120/g.jpg.jpg",
-"",
-"Açougue"
-],
-[
 "12038",
 "Filé de Peito de Frango Seara Congelado Temperado IQF 1kg",
 22.9,
@@ -14952,6 +14931,17 @@
 "7894904790098",
 "https://www.atacadao.com.br/file-de-peito-de-frango-seara-congelado-temperado-54586/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2250386-120-120/g.jpg.jpg",
+"",
+"Açougue"
+],
+[
+"22713",
+"Sopão Maggi Galinha com Legumes 200g",
+8.99,
+0,
+"7891000582008",
+"https://www.atacadao.com.br/sopao-maggi-galinha-com-legumes-21644/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2240595-120-120/g.jpg.jpg",
 "",
 "Açougue"
 ],
@@ -15607,7 +15597,7 @@
 [
 "36199",
 "Linguiça Fina Mista Perdigão 2,5kg",
-46.95,
+38.99,
 0,
 "7891515340278",
 "https://www.atacadao.com.br/linguica-fina-mista-perdigao-50698/p",
@@ -16023,17 +16013,6 @@
 "Açougue"
 ],
 [
-"17943",
-"Bacon Defumado Perdigão Preço por quilo na peça",
-25.99,
-0,
-"",
-"https://www.atacadao.com.br/bacon-defumado-perdigao-14917/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2237350-120-120/g.jpg.jpg",
-"kg",
-"Açougue"
-],
-[
 "9240",
 "Mini Chicken Perdigão Tradicional 1kg",
 19.99,
@@ -16042,6 +16021,17 @@
 "https://www.atacadao.com.br/mini-chicken-perdigao-tradicional-69304/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2261305-120-120/g.jpg.jpg",
 "",
+"Açougue"
+],
+[
+"17943",
+"Bacon Defumado Perdigão Preço por quilo na peça",
+25.99,
+0,
+"",
+"https://www.atacadao.com.br/bacon-defumado-perdigao-14917/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2237350-120-120/g.jpg.jpg",
+"kg",
 "Açougue"
 ],
 [
@@ -16135,7 +16125,7 @@
 [
 "13817",
 "Salame Italiano Perdigão Preço por quilo na peça",
-84.99,
+39.99,
 0,
 "",
 "https://www.atacadao.com.br/salame-italiano-perdigao-54193/p",
@@ -17178,6 +17168,17 @@
 "Bebidas"
 ],
 [
+"3366",
+"Refrigerante Sukita Laranja 2L",
+5.79,
+0,
+"7891149440801",
+"https://www.atacadao.com.br/refrigerante-antarctica-sukita-laranja-7922/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2232454-120-120/g.jpg.jpg",
+"",
+"Bebidas"
+],
+[
 "3850",
 "Refrigerante Coca-Cola 200ml",
 1.99,
@@ -17222,17 +17223,6 @@
 "Bebidas"
 ],
 [
-"3366",
-"Refrigerante Sukita Laranja 2L",
-5.79,
-0,
-"7891149440801",
-"https://www.atacadao.com.br/refrigerante-antarctica-sukita-laranja-7922/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2232454-120-120/g.jpg.jpg",
-"",
-"Bebidas"
-],
-[
 "38391",
 "Refrigerante Coca-Cola 1L",
 6.99,
@@ -17240,6 +17230,17 @@
 "",
 "https://www.atacadao.com.br/refrigerante-coca-cola-pet-com-1l-64158/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2256636-120-120/g.jpg.jpg",
+"",
+"Bebidas"
+],
+[
+"3379",
+"Refrigerante Sukita Uva 2L",
+5.79,
+0,
+"7891149102808",
+"https://www.atacadao.com.br/refrigerante-antarctica-sukita-uva-1810/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2144699-120-120/g.jpg.jpg",
 "",
 "Bebidas"
 ],
@@ -17262,17 +17263,6 @@
 "7894900010398",
 "https://www.atacadao.com.br/refrigerante-coca-cola-sleek-lata-com-220ml-56751/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2251541-120-120/g.jpg.jpg",
-"",
-"Bebidas"
-],
-[
-"3379",
-"Refrigerante Sukita Uva 2L",
-5.79,
-0,
-"7891149102808",
-"https://www.atacadao.com.br/refrigerante-antarctica-sukita-uva-1810/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2144699-120-120/g.jpg.jpg",
 "",
 "Bebidas"
 ],
@@ -17312,7 +17302,7 @@
 [
 "3922",
 "Refrigerante Coca-Cola Original 600ml",
-5.99,
+3.99,
 0,
 "7894900011609",
 "https://www.atacadao.com.br/refrigerante-coca-cola-original-6674/p",
@@ -17442,17 +17432,6 @@
 "Bebidas"
 ],
 [
-"6350",
-"Refrigerante Pepsi Cola 350ml",
-3.59,
-0,
-"7892840800079",
-"https://www.atacadao.com.br/refrigerante-pepsi-cola-10349/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2234128-120-120/g.jpg.jpg",
-"",
-"Bebidas"
-],
-[
 "7055",
 "Refrigerante Sprite Original 350ml",
 3.79,
@@ -17460,6 +17439,17 @@
 "7894900681017",
 "https://www.atacadao.com.br/refrigerante-sprite-original-61426/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2254545-120-120/g.jpg.jpg",
+"",
+"Bebidas"
+],
+[
+"6350",
+"Refrigerante Pepsi Cola 350ml",
+3.59,
+0,
+"7892840800079",
+"https://www.atacadao.com.br/refrigerante-pepsi-cola-10349/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2234128-120-120/g.jpg.jpg",
 "",
 "Bebidas"
 ],
@@ -18333,17 +18323,6 @@
 "Bebidas"
 ],
 [
-"11585",
-"Cerveja Brahma Chopp 473ml",
-5.39,
-0,
-"7891149011001",
-"https://www.atacadao.com.br/cerveja-brahma-chopp-latao-com-473ml-23725/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2240959-120-120/g.jpg.png",
-"",
-"Bebidas"
-],
-[
 "61326",
 "Cerveja Original Multipack 12x473ml",
 59.88,
@@ -18351,6 +18330,17 @@
 "7891991307321",
 "https://www.atacadao.com.br/cerveja-original-multipack-13280/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2236236-120-120/g.jpg.png",
+"",
+"Bebidas"
+],
+[
+"11585",
+"Cerveja Brahma Chopp 473ml",
+5.39,
+0,
+"7891149011001",
+"https://www.atacadao.com.br/cerveja-brahma-chopp-latao-com-473ml-23725/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2240959-120-120/g.jpg.png",
 "",
 "Bebidas"
 ],
@@ -18399,6 +18389,17 @@
 "Bebidas"
 ],
 [
+"11297",
+"Cerveja Antarctica 473ml",
+4.99,
+0,
+"7891991009164",
+"https://www.atacadao.com.br/cerveja-antarctica-1111/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2144081-120-120/g.jpg.png",
+"",
+"Bebidas"
+],
+[
 "13374",
 "Cerveja Stella Artois 473ml",
 6.39,
@@ -18432,13 +18433,13 @@
 "Bebidas"
 ],
 [
-"11297",
-"Cerveja Antarctica 473ml",
-4.99,
+"62462",
+"Cerveja Original One Way Multipack 12x300ml",
+33.48,
 0,
-"7891991009164",
-"https://www.atacadao.com.br/cerveja-antarctica-1111/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2144081-120-120/g.jpg.png",
+"7891991307987",
+"https://www.atacadao.com.br/cerveja-original-one-way-multipack-15765/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2238003-120-120/g.jpg.png",
 "",
 "Bebidas"
 ],
@@ -18450,17 +18451,6 @@
 "7896045506187",
 "https://www.atacadao.com.br/cerveja-lagunitas-pale-ale-81847/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2283240-120-120/g.jpg.png",
-"",
-"Bebidas"
-],
-[
-"62462",
-"Cerveja Original One Way Multipack 12x300ml",
-33.48,
-0,
-"7891991307987",
-"https://www.atacadao.com.br/cerveja-original-one-way-multipack-15765/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2238003-120-120/g.jpg.png",
 "",
 "Bebidas"
 ],
@@ -18751,17 +18741,6 @@
 "Bebidas"
 ],
 [
-"39204",
-"Refresco em Pó Frisco Limão 18g",
-0.89,
-0,
-"7896045112128",
-"https://www.atacadao.com.br/refresco-em-po-frisco-limao-88658/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2291558-120-120/g.jpg.jpg",
-"",
-"Bebidas"
-],
-[
 "26103",
 "Suco Néctar Del Valle Laranja 1L",
 8.99,
@@ -18769,6 +18748,17 @@
 "7898341430111",
 "https://www.atacadao.com.br/suco-nectar-del-valle-laranja-17876/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2239468-120-120/g.jpg.jpg",
+"",
+"Bebidas"
+],
+[
+"39204",
+"Refresco em Pó Frisco Limão 18g",
+0.89,
+0,
+"7896045112128",
+"https://www.atacadao.com.br/refresco-em-po-frisco-limao-88658/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291558-120-120/g.jpg.jpg",
 "",
 "Bebidas"
 ],
@@ -19994,6 +19984,17 @@
 "Limpeza"
 ],
 [
+"45552",
+"Lava Roupas em Pó Urca Maxx 2,2kg",
+14.99,
+0,
+"7896060402495",
+"https://www.atacadao.com.br/lava-roupas-em-po-urca-maxx-95215/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2297617-120-120/g.jpg.jpg",
+"",
+"Limpeza"
+],
+[
 "58924",
 "Lava Roupas em Pó Omo Lavanderia Profissional 5,6kg",
 73.9,
@@ -20034,17 +20035,6 @@
 "7891150092204",
 "https://www.atacadao.com.br/lava-roupas-em-po-omo-expert-roupas-brancas-86304/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2287655-120-120/g.jpg.jpg",
-"",
-"Limpeza"
-],
-[
-"45552",
-"Lava Roupas em Pó Urca Maxx 2,2kg",
-14.99,
-0,
-"7896060402495",
-"https://www.atacadao.com.br/lava-roupas-em-po-urca-maxx-95215/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2297617-120-120/g.jpg.jpg",
 "",
 "Limpeza"
 ],
@@ -20577,17 +20567,6 @@
 "Limpeza"
 ],
 [
-"30303",
-"Lava Roupas Líquido Ruth Care Baby Xodozinho 1L",
-8.99,
-0,
-"7896056404458",
-"https://www.atacadao.com.br/lava-roupas-liquido-ruth-care-baby-xodozinho-86388/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2287753-120-120/g.jpg.jpg",
-"",
-"Limpeza"
-],
-[
 "30333",
 "Lava Roupas Líquido Surf Lavanda 900ml",
 10.75,
@@ -20595,6 +20574,17 @@
 "7891150091030",
 "https://www.atacadao.com.br/lava-roupas-liquido-surf-lavanda-85763/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2287103-120-120/g.jpg.jpg",
+"",
+"Limpeza"
+],
+[
+"30303",
+"Lava Roupas Líquido Ruth Care Baby Xodozinho 1L",
+8.99,
+0,
+"7896056404458",
+"https://www.atacadao.com.br/lava-roupas-liquido-ruth-care-baby-xodozinho-86388/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2287753-120-120/g.jpg.jpg",
 "",
 "Limpeza"
 ],
@@ -21424,17 +21414,6 @@
 "Limpeza"
 ],
 [
-"28522",
-"Kit Uau Cloro ativo/Multiuso",
-11.98,
-0,
-"7891242220218",
-"https://www.atacadao.com.br/kit-uau-cloro-ativo-multiuso-76413/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2279177-120-120/g.jpg.jpg",
-"",
-"Limpeza"
-],
-[
 "18905",
 "Cloro Cloral 5L",
 15.75,
@@ -21442,6 +21421,17 @@
 "7896013103691",
 "https://www.atacadao.com.br/cloro-cloral-bombona-com-5l-46224/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2246672-120-120/g.jpg.jpg",
+"",
+"Limpeza"
+],
+[
+"28522",
+"Kit Uau Cloro ativo/Multiuso",
+11.98,
+0,
+"7891242220218",
+"https://www.atacadao.com.br/kit-uau-cloro-ativo-multiuso-76413/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2279177-120-120/g.jpg.jpg",
 "",
 "Limpeza"
 ],
@@ -23415,17 +23405,6 @@
 "Higiene"
 ],
 [
-"28315",
-"Creme Dental Colgate Máxima Proteção Anticáries 50g",
-3.49,
-0,
-"7891024132906",
-"https://www.atacadao.com.br/creme-dental-colgate-maxima-protecao-anticaries-1270/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2144182-120-120/g.jpg.png",
-"",
-"Higiene"
-],
-[
 "28585",
 "Creme Dental Colgate Tripla Ação Menta Original 90g",
 5.89,
@@ -23466,17 +23445,6 @@
 "7509546694573",
 "https://www.atacadao.com.br/creme-dental-colgate-sensitive-pro-alivio-xtreme-93482/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2295942-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
-"28256",
-"Creme Dental Clareador Colgate Luminous White Brilliant 70g",
-10.79,
-0,
-"7891024030820",
-"https://www.atacadao.com.br/creme-dental-clareador-colgate-luminous-white-brilliant-53392/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2249752-120-120/g.jpg.png",
 "",
 "Higiene"
 ],
@@ -24108,17 +24076,6 @@
 "Higiene"
 ],
 [
-"11661",
-"Sabonete Lux Lavanda 85g",
-2.85,
-0,
-"7891150059887",
-"https://www.atacadao.com.br/sabonete-lux-lavanda-61008/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2254263-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "12146",
 "Sabonete em Barra Protex Nutri Protect Vitamina E + Glicerina 85g",
 3.59,
@@ -24130,13 +24087,13 @@
 "Higiene"
 ],
 [
-"11922",
-"Sabonete Phebo Naturelle 90g",
-4.39,
+"11661",
+"Sabonete Lux Lavanda 85g",
+2.85,
 0,
-"7896512909770",
-"https://www.atacadao.com.br/sabonete-phebo-naturelle-19806/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2240393-120-120/g.jpg.jpg",
+"7891150059887",
+"https://www.atacadao.com.br/sabonete-lux-lavanda-61008/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2254263-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24148,6 +24105,17 @@
 "7908324404005",
 "https://www.atacadao.com.br/sabonete-albany-vermelho-93303/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2295759-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"11922",
+"Sabonete Phebo Naturelle 90g",
+4.39,
+0,
+"7896512909770",
+"https://www.atacadao.com.br/sabonete-phebo-naturelle-19806/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2240393-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24229,13 +24197,13 @@
 "Higiene"
 ],
 [
-"12212",
-"Sabonete Senador Tradicional 130g",
-6.25,
+"10013",
+"Sabonete Albany Masculino Laranja 80g",
+1.55,
 0,
-"7891134001819",
-"https://www.atacadao.com.br/sabonete-senador-tradicional-unidade-com-130g-17071/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2238906-120-120/g.jpg.jpg",
+"7897664171749",
+"https://www.atacadao.com.br/sabonete-albany-masculino-laranja-59481/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2253265-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24251,13 +24219,13 @@
 "Higiene"
 ],
 [
-"10013",
-"Sabonete Albany Masculino Laranja 80g",
-1.55,
+"12212",
+"Sabonete Senador Tradicional 130g",
+6.25,
 0,
-"7897664171749",
-"https://www.atacadao.com.br/sabonete-albany-masculino-laranja-59481/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2253265-120-120/g.jpg.jpg",
+"7891134001819",
+"https://www.atacadao.com.br/sabonete-senador-tradicional-unidade-com-130g-17071/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2238906-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24306,17 +24274,6 @@
 "Higiene"
 ],
 [
-"62039",
-"Sabonete Above Cream Original 75g LV 6 PG 4",
-9.99,
-0,
-"7899674042743",
-"https://www.atacadao.com.br/sabonete-above-cream-original-15027/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2237422-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "11991",
 "Sabonete Em Barra Para Bebê Protex Baby Glicerina Natural 85g",
 3.69,
@@ -24328,13 +24285,13 @@
 "Higiene"
 ],
 [
-"10879",
-"Sabonete Johnson’s Baby Glicerinado 80g",
-5.69,
+"62039",
+"Sabonete Above Cream Original 75g LV 6 PG 4",
+9.99,
 0,
-"7891010035976",
-"https://www.atacadao.com.br/sabonete-johnson’s-baby-glicerinado-35142/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2243288-120-120/g.jpg.jpg",
+"7899674042743",
+"https://www.atacadao.com.br/sabonete-above-cream-original-15027/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2237422-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24346,6 +24303,17 @@
 "7891150097674",
 "https://www.atacadao.com.br/sabonete-lux-rosas-francesas-94234/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2296631-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"10879",
+"Sabonete Johnson’s Baby Glicerinado 80g",
+5.69,
+0,
+"7891010035976",
+"https://www.atacadao.com.br/sabonete-johnson’s-baby-glicerinado-35142/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2243288-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24394,28 +24362,6 @@
 "Higiene"
 ],
 [
-"11062",
-"Sabonete Líquido Farnese Flor de Cerejeira 500ml",
-9.79,
-0,
-"7897751903024",
-"https://www.atacadao.com.br/sabonete-liquido-farnese-flor-de-cerejeira-83530/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2284939-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
-"10413",
-"Sabonete Farnese Puro Hidratante 180g",
-2.99,
-0,
-"7897751900238",
-"https://www.atacadao.com.br/sabonete-farnese-puro-hidradante-52935/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2249509-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "11109",
 "Sabonete Líquido Granado Bebê Glicerina 500ml",
 33.5,
@@ -24427,6 +24373,17 @@
 "Higiene"
 ],
 [
+"11062",
+"Sabonete Líquido Farnese Flor de Cerejeira 500ml",
+9.79,
+0,
+"7897751903024",
+"https://www.atacadao.com.br/sabonete-liquido-farnese-flor-de-cerejeira-83530/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2284939-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
 "11664",
 "Sabonete Lux Lírio Azul 85g",
 2.85,
@@ -24434,6 +24391,17 @@
 "7891150059917",
 "https://www.atacadao.com.br/sabonete-lux-lirio-azul-61017/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2254270-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"10413",
+"Sabonete Farnese Puro Hidratante 180g",
+2.99,
+0,
+"7897751900238",
+"https://www.atacadao.com.br/sabonete-farnese-puro-hidradante-52935/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2249509-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24471,17 +24439,6 @@
 "Higiene"
 ],
 [
-"10393",
-"Sabonete Farnese Frutas Vermelhas 85g",
-1.29,
-0,
-"7897751900078",
-"https://www.atacadao.com.br/sabonete-farnese-frutas-vermelhas-69924/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2261876-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "43698",
 "Sabonete Albany Laranja 80g",
 1.55,
@@ -24489,6 +24446,17 @@
 "7908324404012",
 "https://www.atacadao.com.br/sabonete-albany-laranja-93301/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2295749-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"10393",
+"Sabonete Farnese Frutas Vermelhas 85g",
+1.29,
+0,
+"7897751900078",
+"https://www.atacadao.com.br/sabonete-farnese-frutas-vermelhas-69924/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2261876-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24592,17 +24560,6 @@
 "Higiene"
 ],
 [
-"10493",
-"Sabonete Francis Brasilidades Branco 80g",
-2.59,
-0,
-"7908324404418",
-"https://www.atacadao.com.br/sabonete-francis-brasilidades-branco-unidade-com-80g-84811/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2286228-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "10423",
 "Sabonete Flor de Ypê Suave Flor de Maçã e Framboesa 125g",
 1.79,
@@ -24614,13 +24571,13 @@
 "Higiene"
 ],
 [
-"10387",
-"Sabonete Farnese Floral 180g",
-2.99,
+"10493",
+"Sabonete Francis Brasilidades Branco 80g",
+2.59,
 0,
-"7897751900207",
-"https://www.atacadao.com.br/sabonete-farnese-floral-52937/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2249510-120-120/g.jpg.jpg",
+"7908324404418",
+"https://www.atacadao.com.br/sabonete-francis-brasilidades-branco-unidade-com-80g-84811/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286228-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24636,13 +24593,13 @@
 "Higiene"
 ],
 [
-"11281",
-"Sabonete Líquido Lux Rosas Francesas 200ml",
-9.29,
+"10387",
+"Sabonete Farnese Floral 180g",
+2.99,
 0,
-"7891150060234",
-"https://www.atacadao.com.br/sabonete-liquido-lux-rosas-francesas-62254/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2255120-120-120/g.jpg.jpg",
+"7897751900207",
+"https://www.atacadao.com.br/sabonete-farnese-floral-52937/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2249510-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -24654,6 +24611,17 @@
 "7891134006654",
 "https://www.atacadao.com.br/sabonete-senador-seduction-unidade-com-130g-29945/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2242171-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"11281",
+"Sabonete Líquido Lux Rosas Francesas 200ml",
+9.29,
+0,
+"7891150060234",
+"https://www.atacadao.com.br/sabonete-liquido-lux-rosas-francesas-62254/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2255120-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -25285,17 +25253,6 @@
 "Higiene"
 ],
 [
-"61392",
-"Sabonete Suave Palmolive Nutrição Intensiva karité 4x85g",
-7.19,
-0,
-"7509546703121",
-"https://www.atacadao.com.br/sabonete-suave-palmolive-nutricao-intensiva-karite-13606/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2236519-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "61492",
 "Desodorante Aerossol Giovanna Baby Classic Promo 200ml",
 13.5,
@@ -25303,6 +25260,17 @@
 "7898663112146",
 "https://www.atacadao.com.br/desodorante-aerossol-giovanna-baby-classic-13691/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2236579-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"61392",
+"Sabonete Suave Palmolive Nutrição Intensiva karité 4x85g",
+7.19,
+0,
+"7509546703121",
+"https://www.atacadao.com.br/sabonete-suave-palmolive-nutricao-intensiva-karite-13606/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236519-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -25956,17 +25924,6 @@
 "Higiene"
 ],
 [
-"21043",
-"Shampoo Infantil Trá lá lá 2 em 1 480ml",
-15.9,
-0,
-"7896115702679",
-"https://www.atacadao.com.br/shampoo-infantil-tra-la-la-2-em-1-63887/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2256408-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "41738",
 "Máscara Capilar Pantene Condicionante 550ml",
 30.9,
@@ -25974,6 +25931,17 @@
 "7500435241748",
 "https://www.atacadao.com.br/mascara-capilar-pantene-condicionante-92039/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2294526-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"21043",
+"Shampoo Infantil Trá lá lá 2 em 1 480ml",
+15.9,
+0,
+"7896115702679",
+"https://www.atacadao.com.br/shampoo-infantil-tra-la-la-2-em-1-63887/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2256408-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26110,6 +26078,17 @@
 "Higiene"
 ],
 [
+"39849",
+"Shampoo Infantil Granado Bebê Tradicional 250ml",
+17.9,
+0,
+"7896512907493",
+"https://www.atacadao.com.br/shampoo-infantil-granado-bebe-tradicional-89501/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2292336-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
 "44113",
 "Shampoo Infantil Johnson's Baby Glicerina 180ml",
 11.98,
@@ -26128,17 +26107,6 @@
 "7501001165246",
 "https://www.atacadao.com.br/shampoo-pantene-liso-extremo-49586/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2247941-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
-"39849",
-"Shampoo Infantil Granado Bebê Tradicional 250ml",
-17.9,
-0,
-"7896512907493",
-"https://www.atacadao.com.br/shampoo-infantil-granado-bebe-tradicional-89501/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2292336-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26187,6 +26155,17 @@
 "Higiene"
 ],
 [
+"27581",
+"Kit Neutrox Shampoo + Condicionador Clássico",
+19.5,
+0,
+"7908324401202",
+"https://www.atacadao.com.br/kit-neutrox-shampoo---condicionador-classico-71764/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2263566-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
 "63821",
 "Kit Palmolive Shampoo + Condicionador Bond Repair",
 13.7,
@@ -26216,17 +26195,6 @@
 "7500435197007",
 "https://www.atacadao.com.br/condicionador-pantene-colageno-frasco-com-250ml-75587/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2278428-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
-"27581",
-"Kit Neutrox Shampoo + Condicionador Clássico",
-19.5,
-0,
-"7908324401202",
-"https://www.atacadao.com.br/kit-neutrox-shampoo---condicionador-classico-71764/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2263566-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26319,17 +26287,6 @@
 "Higiene"
 ],
 [
-"43680",
-"Shampoo Infantil Granado Bebê Camomila 250ml",
-17.9,
-0,
-"7896512954060",
-"https://www.atacadao.com.br/shampoo-infantil-granado-bebe-camomila-93279/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2295718-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "28047",
 "Kit Novex Shampoo + Condicionador Óleo de Coco",
 17.9,
@@ -26337,6 +26294,17 @@
 "7896013563525",
 "https://www.atacadao.com.br/kit-novex-shampoo---condicionador-oleo-de-coco-73746/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2276677-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"43680",
+"Shampoo Infantil Granado Bebê Camomila 250ml",
+17.9,
+0,
+"7896512954060",
+"https://www.atacadao.com.br/shampoo-infantil-granado-bebe-camomila-93279/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2295718-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26440,17 +26408,6 @@
 "Higiene"
 ],
 [
-"20582",
-"Shampoo Anticaspa Clear Hidratação Intensa 200ml",
-23.98,
-0,
-"7891150008151",
-"https://www.atacadao.com.br/shampoo-anticaspa-clear-hidratacao-intensa-35086/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2243258-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "21506",
 "Shampoo Pantene Restauração 400ml",
 24.8,
@@ -26458,6 +26415,17 @@
 "7501006721133",
 "https://www.atacadao.com.br/shampoo-pantene-restauracao-49588/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2247948-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"20582",
+"Shampoo Anticaspa Clear Hidratação Intensa 200ml",
+23.98,
+0,
+"7891150008151",
+"https://www.atacadao.com.br/shampoo-anticaspa-clear-hidratacao-intensa-35086/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2243258-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26473,17 +26441,6 @@
 "Higiene"
 ],
 [
-"20903",
-"Shampoo Head & Shoulders Menta Ice 200ml",
-16.99,
-0,
-"7501001133627",
-"https://www.atacadao.com.br/shampoo-head---shoulders-menta-ice-54391/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2250314-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "39110",
 "Shampoo Head & Shoulders Anticoceira 650ml",
 39.5,
@@ -26491,6 +26448,17 @@
 "7500435240369",
 "https://www.atacadao.com.br/shampoo-head---shoulders-anticoceira-88478/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2289632-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"20903",
+"Shampoo Head & Shoulders Menta Ice 200ml",
+16.99,
+0,
+"7501001133627",
+"https://www.atacadao.com.br/shampoo-head---shoulders-menta-ice-54391/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2250314-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26517,17 +26485,6 @@
 "Higiene"
 ],
 [
-"39287",
-"Shampoo Tresemmé Hidratação Profunda 650ml",
-37.98,
-0,
-"7891150091184",
-"https://www.atacadao.com.br/shampoo-tresemme-hidratacao-profunda-88869/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2291748-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
 "56307",
 "Shampoo e Condicionador Johnson's Kids 2 em 1 200ml",
 16.5,
@@ -26535,6 +26492,17 @@
 "7891010257118",
 "https://www.atacadao.com.br/shampoo-e-condicionador-johnson-s-kids-2-em-1-3239/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2228905-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"39287",
+"Shampoo Tresemmé Hidratação Profunda 650ml",
+37.98,
+0,
+"7891150091184",
+"https://www.atacadao.com.br/shampoo-tresemme-hidratacao-profunda-88869/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291748-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26638,6 +26606,17 @@
 "Higiene"
 ],
 [
+"20999",
+"Shampoo Infantil Johnson’s Baby Cabelos claros 750ml",
+43.5,
+0,
+"7702031598145",
+"https://www.atacadao.com.br/shampoo-infantil-johnson’s-baby-cabelos-claros-frasco-com-750ml-67158/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2259212-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
 "39113",
 "Shampoo Head & Shoulders 3 em 1 650ml",
 39.5,
@@ -26645,17 +26624,6 @@
 "7500435240376",
 "https://www.atacadao.com.br/shampoo-head---shoulders-3-em-1-88481/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2289635-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
-"46407",
-"Shampoo Clear Hidratação Campeã Vini Jr. 400ml",
-36.33,
-0,
-"7891150099272",
-"https://www.atacadao.com.br/shampoo-clear-hidratacao-campea-vini-jr--96401/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2299960-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26671,13 +26639,13 @@
 "Higiene"
 ],
 [
-"20999",
-"Shampoo Infantil Johnson’s Baby Cabelos claros 750ml",
-43.5,
+"46407",
+"Shampoo Clear Hidratação Campeã Vini Jr. 400ml",
+36.33,
 0,
-"7702031598145",
-"https://www.atacadao.com.br/shampoo-infantil-johnson’s-baby-cabelos-claros-frasco-com-750ml-67158/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2259212-120-120/g.jpg.jpg",
+"7891150099272",
+"https://www.atacadao.com.br/shampoo-clear-hidratacao-campea-vini-jr--96401/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299960-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],
@@ -26726,17 +26694,6 @@
 "Higiene"
 ],
 [
-"63818",
-"Shampoo Palmolive Bond Repair 315ml",
-10.9,
-0,
-"7509546707884",
-"https://www.atacadao.com.br/shampoo-palmolive-bond-repair-17612/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2239264-120-120/g.jpg.png",
-"",
-"Higiene"
-],
-[
 "21316",
 "Shampoo Palmolive Naturals Anticaspa Lavanda 650ml",
 26.9,
@@ -26744,6 +26701,17 @@
 "7509546687544",
 "https://www.atacadao.com.br/shampoo-palmolive-naturals-anticaspa-classico-87369/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2288725-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63818",
+"Shampoo Palmolive Bond Repair 315ml",
+10.9,
+0,
+"7509546707884",
+"https://www.atacadao.com.br/shampoo-palmolive-bond-repair-17612/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239264-120-120/g.jpg.png",
 "",
 "Higiene"
 ],
@@ -26880,17 +26848,6 @@
 "Higiene"
 ],
 [
-"44114",
-"Shampoo Infantil Johnson's Baby Cheirinho Prolongado 180ml",
-11.9,
-0,
-"7891010256494",
-"https://www.atacadao.com.br/shampoo-infantil-johnson-s-baby-cheirinho-prolongado-93753/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2296218-120-120/g.jpg.png",
-"",
-"Higiene"
-],
-[
 "59938",
 "Creme para Pentear Pantene Bond Repair 240g",
 15.9,
@@ -26898,6 +26855,17 @@
 "7500435260336",
 "https://www.atacadao.com.br/creme-para-pentear-pantene-bond-repair-11696/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2235161-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"44114",
+"Shampoo Infantil Johnson's Baby Cheirinho Prolongado 180ml",
+11.9,
+0,
+"7891010256494",
+"https://www.atacadao.com.br/shampoo-infantil-johnson-s-baby-cheirinho-prolongado-93753/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2296218-120-120/g.jpg.png",
 "",
 "Higiene"
 ],
@@ -26957,6 +26925,17 @@
 "Higiene"
 ],
 [
+"63790",
+"Shampoo Skala Glicólico 600ml",
+12.9,
+0,
+"7897042020973",
+"https://www.atacadao.com.br/shampoo-skala-glicolico-17698/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239334-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
 "56473",
 "Condicionador Pantene Biotinamina B3 250ml",
 24.9,
@@ -27012,17 +26991,6 @@
 "Higiene"
 ],
 [
-"63790",
-"Shampoo Skala Glicólico 600ml",
-12.9,
-0,
-"7897042020973",
-"https://www.atacadao.com.br/shampoo-skala-glicolico-17698/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2239334-120-120/g.jpg.png",
-"",
-"Higiene"
-],
-[
 "21430",
 "Shampoo Pantene Colágeno 175ml",
 16.99,
@@ -27045,17 +27013,6 @@
 "Higiene"
 ],
 [
-"63788",
-"Shampoo Skala Melancia 600ml",
-12.9,
-0,
-"7897042021710",
-"https://www.atacadao.com.br/shampoo-skala-melancia-17692/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2239330-120-120/g.jpg.png",
-"",
-"Higiene"
-],
-[
 "21513",
 "Shampoo Pantene Restauração 175ml",
 16.99,
@@ -27063,6 +27020,17 @@
 "7500435125468",
 "https://www.atacadao.com.br/shampoo-pantene-restauracao-59187/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2253048-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63788",
+"Shampoo Skala Melancia 600ml",
+12.9,
+0,
+"7897042021710",
+"https://www.atacadao.com.br/shampoo-skala-melancia-17692/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239330-120-120/g.jpg.png",
 "",
 "Higiene"
 ],
@@ -27085,6 +27053,17 @@
 "7500435187886",
 "https://www.atacadao.com.br/shampoo-head---shoulders-fragrancia-poderosa-76986/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2279751-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63785",
+"Shampoo Skala Amido de Milho 600ml",
+12.9,
+0,
+"7897042021727",
+"https://www.atacadao.com.br/shampoo-skala-amido-de-milho-17691/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239326-120-120/g.jpg.png",
 "",
 "Higiene"
 ],
@@ -27140,17 +27119,6 @@
 "7500435260251",
 "https://www.atacadao.com.br/shampoo-pantene-bond-repair-11699/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2235164-120-120/g.jpg.jpg",
-"",
-"Higiene"
-],
-[
-"63785",
-"Shampoo Skala Amido de Milho 600ml",
-12.9,
-0,
-"7897042021727",
-"https://www.atacadao.com.br/shampoo-skala-amido-de-milho-17691/p",
-"https://atacadaobr.vtexassets.com/arquivos/ids/2239326-120-120/g.jpg.png",
 "",
 "Higiene"
 ],
@@ -27250,6 +27218,2745 @@
 "7897520100104",
 "https://www.atacadao.com.br/kit-higienico-procao-shampoo---condicionador---rastelo-kit-47296/p",
 "https://atacadaobr.vtexassets.com/arquivos/ids/2247043-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"61106",
+"Condicionador Elseve Collagen Lifter 400ml",
+33.98,
+0,
+"7908966527193",
+"https://www.atacadao.com.br/condicionador-elseve-collagen-lifter-13469/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236408-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"39295",
+"Condicionador Tresemmé Hidratação Profunda 650ml",
+36.98,
+0,
+"7891150091160",
+"https://www.atacadao.com.br/condicionador-tresemme-hidratacao-profunda-88902/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291781-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22195",
+"Condicionador Elseve Cachos Sonhos 400ml",
+33.98,
+0,
+"7899706197588",
+"https://www.atacadao.com.br/condicionador-elseve-cachos-sonhos-77511/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2308960-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"22203",
+"Condicionador Elseve Hidra hialurônico 400ml",
+33.98,
+0,
+"7899706187428",
+"https://www.atacadao.com.br/condicionador-elseve-hidra-hialuronico-frasco-com-400ml-72585/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2304113-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22313",
+"Condicionador Infantil Johnson's Baby 400ml",
+34.5,
+0,
+"7891010877620",
+"https://www.atacadao.com.br/condicionador-infantil-johnson-s-baby-frasco-com-400ml-65212/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257499-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"52799",
+"Condicionador Elseve Glycolic Gloss 400ml",
+33.98,
+0,
+"7908615055169",
+"https://www.atacadao.com.br/condicionador-elseve-glycolic-gloss-90019/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2292654-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63823",
+"Condicionador Palmolive Hidratação Extraordinária 315ml",
+10.19,
+0,
+"7509546707310",
+"https://www.atacadao.com.br/condicionador-palmolive-hidratacao-extraordinaria-17622/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2274860-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"38965",
+"Condicionador Tresemmé Reconstrução e Força 650ml",
+36.98,
+0,
+"7891150091238",
+"https://www.atacadao.com.br/condicionador-tresemme-reconstrucao-e-forca-88870/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291749-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22307",
+"Condicionador Infantil Johnson's Baby Cabelos cach 200ml",
+20.98,
+0,
+"7891010047184",
+"https://www.atacadao.com.br/condicionador-infantil-johnson-s-baby-cabelos-cacheados-72396/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2275390-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22326",
+"Condicionador Infantil Johnson’s Baby Regular 200ml",
+20.98,
+0,
+"7891010030452",
+"https://www.atacadao.com.br/condicionador-infantil-johnson’s-baby-regular-35140/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2243286-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22428",
+"Condicionador Monange Lisos 325ml",
+9.98,
+0,
+"7896235353409",
+"https://www.atacadao.com.br/condicionador-monange-lisos-66681/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2258768-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"39848",
+"Condicionador Infantil Granado Bebê Tradicional 250ml",
+21.9,
+0,
+"7896512911391",
+"https://www.atacadao.com.br/condicionador-infantil-granado-bebe-tradicional-89500/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2292339-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63792",
+"Condicionador Darling Tília 315ml",
+8.79,
+0,
+"7509546706535",
+"https://www.atacadao.com.br/condicionador-darling-tilia-17629/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239276-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"43683",
+"Condicionador Infantil Granado Bebê Camomila 250ml",
+21.9,
+0,
+"7896512954077",
+"https://www.atacadao.com.br/condicionador-infantil-granado-bebe-camomila-93282/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2295722-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63775",
+"Condicionador Darling Cachos 315ml",
+8.79,
+0,
+"7509546704333",
+"https://www.atacadao.com.br/condicionador-darling-cachos-17626/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239272-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"63827",
+"Condicionador Palmolive Ceramidas Force 315ml",
+10.19,
+0,
+"7509546707303",
+"https://www.atacadao.com.br/condicionador-palmolive-ceramidas-force-17624/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2274862-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"55698",
+"Condicionador Elseve Liso dos Sonhos 400ml",
+33.98,
+0,
+"7908785461609",
+"https://www.atacadao.com.br/condicionador-elseve-liso-dos-sonhos-2173/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2303984-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63804",
+"Condicionador Palmolive Bond Repair 315ml",
+10.19,
+0,
+"7509546707891",
+"https://www.atacadao.com.br/condicionador-palmolive-bond-repair-17640/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239286-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"22341",
+"Condicionador Infantil Palmolive Naturals Kids 350ml",
+16.5,
+0,
+"7891024174630",
+"https://www.atacadao.com.br/condicionador-infantil-palmolive-naturals-kids-8431/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2232845-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22408",
+"Condicionador Monange Cachos 325ml",
+9.98,
+0,
+"7896235353416",
+"https://www.atacadao.com.br/condicionador-monange-cachos-66680/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2258767-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63774",
+"Condicionador Darling Detox 315ml",
+8.79,
+0,
+"7509546706580",
+"https://www.atacadao.com.br/condicionador-darling-detox-17628/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239273-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"22375",
+"Condicionador Johnson's Baby Cabelos Claros 200ml",
+20.98,
+0,
+"7891010030476",
+"https://www.atacadao.com.br/condicionador-johnson-s-baby-cabelos-claros-frasco-com-200ml-58818/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2252807-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"58781",
+"Condicionador Dove Hidratação + Hialuron 370ml",
+34.9,
+0,
+"7891150102385",
+"https://www.atacadao.com.br/condicionador-dove-hidratacao---hialuron-8636/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2232973-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22413",
+"Condicionador Monange Detox terapia 325ml",
+9.98,
+0,
+"7896235353454",
+"https://www.atacadao.com.br/condicionador-monange-detox-terapia-66682/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2258769-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22752",
+"Condicionador Salon Line Kids Hidratação 300ml",
+18.9,
+0,
+"7898623951174",
+"https://www.atacadao.com.br/condicionador-salon-line-kids-hidratacao-84550/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2285984-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22424",
+"Condicionador Monange Hidratação 325ml",
+9.98,
+0,
+"7896235353393",
+"https://www.atacadao.com.br/condicionador-monange-hidratacao-66678/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2258763-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63800",
+"Condicionador Infantil Palmolive Kids Todo tipo de cabelo 315ml",
+16.5,
+0,
+"7509546707792",
+"https://www.atacadao.com.br/condicionador-infantil-palmolive-kids-todo-tipo-de-cabelo-17638/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239281-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"63756",
+"Condicionador Skala Morango 325ml",
+9.69,
+0,
+"7897042019298",
+"https://www.atacadao.com.br/condicionador-skala-morango-17689/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239327-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"57226",
+"Condicionador Infantil Huggies Crespinhos 360ml",
+19.98,
+0,
+"7896018751040",
+"https://www.atacadao.com.br/condicionador-infantil-huggies-crespinhos-5079/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230400-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63797",
+"Condicionador Palmolive Lisos Radiantes 315ml",
+10.19,
+0,
+"7509546707341",
+"https://www.atacadao.com.br/condicionador-palmolive-lisos-radiantes-17634/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2274859-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"63798",
+"Condicionador Palmolive Hialurônico 315ml",
+10.19,
+0,
+"7509546707488",
+"https://www.atacadao.com.br/condicionador-palmolive-hialuronico-17637/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239279-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"22403",
+"Condicionador Monange Boost de crescimento 325ml",
+9.98,
+0,
+"7896235353447",
+"https://www.atacadao.com.br/condicionador-monange-boost-de-crescimento-66679/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2258764-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22443",
+"Condicionador Monange Química 325ml",
+9.98,
+0,
+"7896235353423",
+"https://www.atacadao.com.br/condicionador-monange-quimica-66683/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2258770-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22554",
+"Condicionador OX Nutre 400ml",
+25.98,
+0,
+"7897664168244",
+"https://www.atacadao.com.br/condicionador-ox-nutre-frasco-com-400ml-84880/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299732-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"56656",
+"Condicionador OX Hidrata 400ml",
+25.98,
+0,
+"7908324406184",
+"https://www.atacadao.com.br/condicionador-ox-hidrata-3935/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299386-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"61511",
+"Condicionador Monange Hialurônico 325ml",
+9.98,
+0,
+"7896235353430",
+"https://www.atacadao.com.br/condicionador-monange-hialuronico-13754/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236619-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22380",
+"Condicionador Kolene Cachinhos 300ml",
+12.9,
+0,
+"7908324404470",
+"https://www.atacadao.com.br/condicionador-kolene-cachinhos-84816/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286231-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"40714",
+"Condicionador Inf Johnson's Baby Cheirinho Prol 200ml",
+20.98,
+0,
+"7891010980085",
+"https://www.atacadao.com.br/condicionador-infantil-johnson-s-baby-cheirinho-prolongado-91187/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2293711-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22546",
+"Condicionador OX Lisos 400ml",
+25.98,
+0,
+"7897664168268",
+"https://www.atacadao.com.br/condicionador-ox-lisos-frasco-com-400ml-84883/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299730-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46360",
+"Condicionador Neutrox Nutre Óleos 300ml",
+12.99,
+0,
+"7908324407433",
+"https://www.atacadao.com.br/condicionador-neutrox-nutre-oleos-96345/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299898-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"22742",
+"Condicionador Salon Line Bomba 300ml",
+19.98,
+0,
+"7898524348417",
+"https://www.atacadao.com.br/condicionador-salon-line-bomba-frasco-com-300ml-61666/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2254743-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"44371",
+"Condicionador Dove Intense Repair 150ml",
+20.99,
+0,
+"7891150095564",
+"https://www.atacadao.com.br/condicionador-dove-intense-repair-94155/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2304409-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"22579",
+"Condicionador OX Restaura 400ml",
+25.98,
+0,
+"7897664168251",
+"https://www.atacadao.com.br/condicionador-ox-restaura-frasco-com-400ml-84877/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299734-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63759",
+"Condicionador Skala Mais Cachos 325ml",
+9.69,
+0,
+"7897042013647",
+"https://www.atacadao.com.br/condicionador-skala-mais-cachos-17688/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239324-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"26880",
+"Creme Condicionador Skala Potão do Amor 1kg",
+10.98,
+0,
+"7897042010714",
+"https://www.atacadao.com.br/creme-condicionador-skala-potao-do-amor-pote-com-1kg-73232/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2276139-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"18192",
+"Gel Condicionador Bozzano Fator 2 300g",
+15.98,
+0,
+"7891350034844",
+"https://www.atacadao.com.br/gel-condicionador-bozzano-fator-2-65299/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257569-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33083",
+"Desodorante Aerossol Rexona Activen men 200ml",
+18.75,
+0,
+"7791293035857",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-activen-men-tubo-com-200ml-59997/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2253550-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32676",
+"Desodorante Aerossol Dove Original 200ml",
+21.99,
+0,
+"7891150068780",
+"https://www.atacadao.com.br/desodorante-aerossol-dove-original-66973/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2259047-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33245",
+"Desodorante Aerossol Rexona Powder Dry 200ml",
+18.75,
+0,
+"7791293035802",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-powder-dry-59996/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2253552-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33486",
+"Desodorante em Creme Herbíssimo Tradicional 55g",
+6.89,
+0,
+"7896049528512",
+"https://www.atacadao.com.br/desodorante-em-creme-herbissimo-tradicional-8631/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2232971-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"56290",
+"Desodorante Roll-On Nivea Blc & White Clear promo 2x50ml",
+15.5,
+0,
+"4005900181046",
+"https://www.atacadao.com.br/desodorante-roll-on-nivea-black---white-clear-3204/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2228879-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33219",
+"Desodorante Aerossol Rexona Invisible Men 200ml",
+18.75,
+0,
+"7791293035864",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-invisible-men-65702/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257910-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32841",
+"Desodorante Aerossol Monange Proteção Seca 150ml",
+9.45,
+0,
+"7896235353911",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-protecao-seca-70672/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2262584-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"33292",
+"Desodorante Aerossol Rexona V8 200ml",
+18.75,
+0,
+"7791293035871",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-v8-65701/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257907-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33164",
+"Desodorante Aerossol Rexona Cotton dry 200ml",
+18.75,
+0,
+"7791293035826",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-cotton-dry-65704/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257909-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32407",
+"Desodorante Aerossol Axe Apollo 200ml",
+12.99,
+0,
+"7891150083493",
+"https://www.atacadao.com.br/desodorante-aerossol-axe-apollo-74288/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2277101-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33147",
+"Desodorante Aerossol Rexona Clinical Classic 150ml",
+20.9,
+0,
+"7506306214989",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-clinical-classic-frasco-com-150ml-84662/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286084-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33027",
+"Desodorante Aerossol Old Spice Refrescante 200ml",
+19.9,
+0,
+"7500435158688",
+"https://www.atacadao.com.br/desodorante-aerossol-old-spice-refrescante-82447/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2283798-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"62611",
+"Desodorante Aerossol Above ONE Lavanda Fresca 150ml",
+6.75,
+0,
+"7899674034304",
+"https://www.atacadao.com.br/desodorante-aerossol-above-one-lavanda-fresca-16012/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2238177-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33231",
+"Desodorante Aerossol Rexona Men Antibacterial inv 200ml",
+18.75,
+0,
+"7891150068834",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-men-antibacterial-invisible-67896/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2259859-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32968",
+"Desodorante Aerossol Nivea Protect Care 200ml",
+15.5,
+0,
+"4005900705143",
+"https://www.atacadao.com.br/desodorante-aerossol-nivea-protect-care-73929/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291241-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32837",
+"Desodorante Aerossol Monange Invisível 150ml",
+9.45,
+0,
+"7898919411900",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-invisivel-56680/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2251495-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"33480",
+"Desodorante em Creme Herbíssimo Talco 55g",
+6.89,
+0,
+"7896049528536",
+"https://www.atacadao.com.br/desodorante-em-creme-herbissimo-talco-82257/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2283645-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33662",
+"Desodorante Roll-On Dove Original 50ml",
+12.98,
+0,
+"78924468",
+"https://www.atacadao.com.br/desodorante-roll-on-dove-original-28747/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2241876-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"44718",
+"Desodorante em Creme Herbíssimo Hibisco 55g",
+6.89,
+0,
+"7896049525726",
+"https://www.atacadao.com.br/desodorante-em-creme-herbissimo-hibisco-94504/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2296904-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33005",
+"Desodorante Aerossol Old Spice Amadeirado 200ml",
+19.9,
+0,
+"7500435143226",
+"https://www.atacadao.com.br/desodorante-aerossol-old-spice-amadeirado-66405/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2258531-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32910",
+"Desodorante Aerossol Nivea Men Active Dry Impact 200ml",
+15.5,
+0,
+"4005900633309",
+"https://www.atacadao.com.br/desodorante-aerossol-nivea-men-active-dry-impact-71983/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2263774-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32822",
+"Desodorante Aerossol Monange Extrato de Oliva 150ml",
+9.45,
+0,
+"7891350034646",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-extrato-de-oliva-40991/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2244847-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"32420",
+"Desodorante Aerossol Axe Black 200ml",
+12.99,
+0,
+"7891150083509",
+"https://www.atacadao.com.br/desodorante-aerossol-axe-black-74287/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2277102-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33037",
+"Desodorante Aerossol Old Spice Vip 200ml",
+19.9,
+0,
+"7500435143233",
+"https://www.atacadao.com.br/desodorante-aerossol-old-spice-vip-66406/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2258532-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33458",
+"Desodorante em Creme Herbíssimo Action 55g",
+6.89,
+0,
+"7896049528598",
+"https://www.atacadao.com.br/desodorante-em-creme-herbissimo-action-64380/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2256798-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32575",
+"Desodorante Aerossol Bozzano Power Protection 150ml",
+9.45,
+0,
+"7891350037807",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-power-protection-frasco-com-150ml-73231/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2276141-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"57651",
+"Desodorante Aerossol Bozzano Antibac Fresh 200ml",
+11.85,
+0,
+"7891350047905",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-antibac-fresh-5926/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2231044-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32832",
+"Desodorante Aerossol Monange Frutas Vermelhas 150ml",
+9.45,
+0,
+"7891350034639",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-frutas-vermelhas-40992/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2244846-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"33150",
+"Desodorante Aerossol Rexona Clinical Men Clean 150ml",
+20.9,
+0,
+"7506306214972",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-clinical-men-clean-frasco-com-150ml-84661/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286085-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"60360",
+"Desodorante Aerossol Dove Invisible Care Fem 200ml",
+21.99,
+0,
+"7891150068810",
+"https://www.atacadao.com.br/desodorante-aerossol-dove-invisible-care-feminino-11528/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2235054-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"58912",
+"Desodorante Aerossol Nivea Derma Control Defende 200ml",
+15.5,
+0,
+"4006000178868",
+"https://www.atacadao.com.br/desodorante-aerossol-nivea-derma-defende-8896/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2233170-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"57655",
+"Desodorante Aerossol Monange Flor de Lavanda 200ml",
+11.85,
+0,
+"7896235354833",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-flor-de-lavanda-5935/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2231050-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"33471",
+"Desodorante em Creme Herbíssimo Lavanda 55g",
+6.89,
+0,
+"7896049528529",
+"https://www.atacadao.com.br/desodorante-em-creme-herbissimo-lavanda-82256/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2283646-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"57054",
+"Desodorante Aerossol Herbíssimo Care Sensitive 150ml",
+8.69,
+0,
+"7896049528291",
+"https://www.atacadao.com.br/desodorante-aerossol-herbissimo-care-sensitive-4711/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230053-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32782",
+"Desodorante Aerossol Herbíssimo Green Leaf 150ml",
+8.69,
+0,
+"7896049527775",
+"https://www.atacadao.com.br/desodorante-aerossol-herbissimo-green-leaf-62704/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2255481-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"60280",
+"Desodorante Aerossol Rexona Active Emotion 200ml",
+18.75,
+0,
+"7891150101746",
+"https://www.atacadao.com.br/desodorante-aerossol-rexona-active-emotion-11465/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2235000-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32787",
+"Desodorante Aerossol Herbíssimo Snow Moon 150ml",
+8.69,
+0,
+"7896049527782",
+"https://www.atacadao.com.br/desodorante-aerossol-herbissimo-snow-moon-62703/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2255478-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32947",
+"Desodorante Aerossol Nivea Men Original Protect 200ml",
+15.5,
+0,
+"4006000010311",
+"https://www.atacadao.com.br/desodorante-aerossol-nivea-original-protect-85972/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291405-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32827",
+"Desodorante Aerossol Monange Flor de Lavanda 150 ml",
+9.45,
+0,
+"7891350034622",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-flor-de-lavanda-36359/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2243670-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"33821",
+"Desodorante Roll-On Rexona Antibacteriano Woman 50ml",
+9.99,
+0,
+"75058845",
+"https://www.atacadao.com.br/desodorante-roll-on-rexona-antibacteriano-woman-frasco-com-50ml-56721/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2251518-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32902",
+"Desodorante Aerossol Nivea Dry Feminino 200ml",
+15.5,
+0,
+"4005900633293",
+"https://www.atacadao.com.br/desodorante-aerossol-nivea-dry-feminino-frasco-com-200ml-71984/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2263771-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32953",
+"Desodorante Aerossol Nivea Pear e Beauty 200ml",
+15.5,
+0,
+"4006000010328",
+"https://www.atacadao.com.br/desodorante-aerossol-nivea-pear-e-beauty-85974/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2287320-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"61287",
+"Desodorante Aerossol Dove Lavanda e Baunilha 200ml",
+21.99,
+0,
+"7891150105423",
+"https://www.atacadao.com.br/desodorante-aerossol-dove-lavanda-e-baunilha-13253/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236216-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32773",
+"Desodorante Aerossol Herbíssimo Blue Ice 150ml",
+8.69,
+0,
+"7896049527799",
+"https://www.atacadao.com.br/desodorante-aerossol-herbissimo-blue-ice-62702/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2255472-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"61314",
+"Desodorante Aerossol Dove Beauty Care 200ml",
+21.99,
+0,
+"7891150105416",
+"https://www.atacadao.com.br/desodorante-aerossol-dove-beauty-care-13256/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236219-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32579",
+"Desodorante Aerossol Bozzano Sensitive 150ml",
+9.45,
+0,
+"7891350032406",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-sensitive-frasco-com-150ml-73229/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2276140-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"58996",
+"Desodorante Aerossol Above Cream Original 200ml",
+6.99,
+0,
+"7899674042859",
+"https://www.atacadao.com.br/desodorante-aerossol-above-cream-original-9030/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2233277-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32343",
+"Desodorante Aerossol Above Sport Energy Women 250ml",
+10.9,
+0,
+"7899674031501",
+"https://www.atacadao.com.br/desodorante-aerossol-above-sport-energy-women-81801/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2283201-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32551",
+"Desodorante Aerossol Bozzano Invisible 150ml",
+9.45,
+0,
+"7891350032970",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-anti-invisible-t--frasco-com-150ml-56679/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2251489-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"44093",
+"Desodorante Aerossol Adidas PRO Invisible Masc. 150ml",
+13.49,
+0,
+"7891350033915",
+"https://www.atacadao.com.br/desodorante-aerossol-adidas-pro-invisible-masculino-93716/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2296190-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"32818",
+"Desodorante Aerossol Monange Detox 150ml",
+9.45,
+0,
+"7896235353904",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-detox-67804/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2259793-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"57056",
+"Desodorante Aerossol Herbíssimo Care Hibisco 150ml",
+8.69,
+0,
+"7896049528277",
+"https://www.atacadao.com.br/desodorante-aerossol-herbissimo-care-hibisco-4718/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230063-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"64031",
+"Desodorante Above Aero Cream 72h LV 250ml PG 150ml",
+7.79,
+0,
+"7899674045898",
+"https://www.atacadao.com.br/desodorante-above-aero-cream-18038/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239579-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"33862",
+"Desodorante Roll-On Rexona Sem perfume 50ml",
+9.99,
+0,
+"78924383",
+"https://www.atacadao.com.br/desodorante-roll-on-rexona-sem-perfume-28732/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2241869-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"64032",
+"Desodorante Above Aero e Black 72h L250P150",
+7.79,
+0,
+"7899674045881",
+"https://www.atacadao.com.br/desodorante-above-aero-e-black-18039/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239580-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"33833",
+"Desodorante Roll-On Rexona Cotton Women 50ml",
+9.99,
+0,
+"78924352",
+"https://www.atacadao.com.br/desodorante-roll-on-rexona-cotton-women-15177/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2237513-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"57055",
+"Desodorante Aerossol Herbíssimo Care Lavanda 150ml",
+8.69,
+0,
+"7896049528284",
+"https://www.atacadao.com.br/desodorante-aerossol-herbissimo-care-lavanda-4713/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230059-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46398",
+"Desodorante Aerossol Monange Invisível 200ml",
+11.85,
+0,
+"7896235354499",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-invisivel-96382/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299933-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"32566",
+"Desodorante Aerossol Bozzano Extreme Sport 150ml",
+9.45,
+0,
+"7891350032857",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-extreme-sport-56678/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2251486-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"44092",
+"Desodorante Aerossol Adidas Invisible Control Feminino 150ml",
+13.49,
+0,
+"7891350033908",
+"https://www.atacadao.com.br/desodorante-aerossol-adidas-invisible-control-feminino-93715/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2296187-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"39595",
+"Desodorante Aerossol Monange Esporte 150ml",
+9.45,
+0,
+"7896235354208",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-esporte-89149/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2292024-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"32339",
+"Desodorante Aerossol Above Sport Energy Women 150ml",
+7.79,
+0,
+"7899674022004",
+"https://www.atacadao.com.br/desodorante-aerossol-above-sport-energy-women-67390/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2259412-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"46397",
+"Desodorante Aerossol Monange Frutas Vermelhas 200ml",
+11.85,
+0,
+"7896235354482",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-frutas-vermelhas-96381/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299936-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"57612",
+"Desodorante Aerossol Bozzano Dry 200ml",
+11.85,
+0,
+"7891350047899",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-dry-5841/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230991-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32569",
+"Desodorante Aerossol Bozzano Fresh 150ml",
+9.45,
+0,
+"7891350032741",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-fresh-frasco-com-150ml-49807/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2248043-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33888",
+"Desodorante Roll-On Skala For Men Sport 60ml",
+6.39,
+0,
+"7897042010554",
+"https://www.atacadao.com.br/desodorante-roll-on-skala-for-men-sport-frasco-com-60ml-37774/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2244094-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32382",
+"Desodorante Aerossol Adidas Control 150ml",
+13.49,
+0,
+"7892940000010",
+"https://www.atacadao.com.br/desodorante-aerossol-adidas-control-53984/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2250086-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"46396",
+"Desodorante Aerossol Monange Hidratação Intensiva 200ml",
+11.85,
+0,
+"7896235354475",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-hidratacao-intensiva-96380/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299934-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"34121",
+"Desodorante em Creme Tabu Tradicional 55g",
+4.99,
+0,
+"7896049508514",
+"https://www.atacadao.com.br/desodorantetabu-tradicional-pote-com-55g-14052/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236821-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"61587",
+"Desodorante Aerossol Dove Men+Care Energy Boost 200ml",
+21.99,
+0,
+"7891150106000",
+"https://www.atacadao.com.br/desodorante-aerossol-dove-men-care-energy-boost-13918/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236761-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46395",
+"Desodorante Aerossol Bozzano Extreme Sport 200ml",
+11.85,
+0,
+"7891350041408",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-extreme-sport-96379/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299937-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"32261",
+"Desodorante Aerossol Above Candy 150ml",
+7.79,
+0,
+"7899674017062",
+"https://www.atacadao.com.br/desodorante-aerossol-above-candy-64740/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257100-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"33348",
+"Desodorante Aerossol Suave Invisible women 200ml",
+12.99,
+0,
+"7891150070370",
+"https://www.atacadao.com.br/desodorante-aerossol-suave-invisible-women-66971/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2259048-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"63123",
+"Desodorante Aerossol Above Cream Original 150ml",
+7.79,
+0,
+"7899674042873",
+"https://www.atacadao.com.br/desodorante-aerossol-above-cream-original-16905/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2238799-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"41062",
+"Desodorante Roll-On Francis Ylang 50ml",
+8.49,
+0,
+"7896090401246",
+"https://www.atacadao.com.br/desodorante-roll-on-francis-ylang-91523/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2294015-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46782",
+"Desodorante Aerossol Francis Algodão 200ml",
+13.98,
+0,
+"7908324407259",
+"https://www.atacadao.com.br/desodorante-aerossol-francis-algodao-96317/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299876-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"57653",
+"Desodorante Aerossol Monange Proteção Seca 200ml",
+11.85,
+0,
+"7896235354826",
+"https://www.atacadao.com.br/desodorante-aerossol-monange-protecao-seca-5930/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2231048-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"46786",
+"Desodorante Aerossol Francis Bambu 200ml",
+13.98,
+0,
+"7908324407211",
+"https://www.atacadao.com.br/desodorante-aerossol-francis-bambu-96375/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299931-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46394",
+"Desodorante Aerossol Bozzano Invisible 200ml",
+11.85,
+0,
+"7891350041415",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-invisible-96378/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299935-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34062",
+"Desodorante Spray Alma de Flores Jasmim 90ml",
+7.99,
+0,
+"7891134001963",
+"https://www.atacadao.com.br/desodorante-spray-alma-de-flores-jasmim-frasco-com-90ml-58692/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2252722-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"44090",
+"Desodorante Aerossol Adidas Power Booster Fem 150ml",
+12.99,
+0,
+"7891350041149",
+"https://www.atacadao.com.br/desodorante-aerossol-adidas-power-booster-feminino-93713/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2296184-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"44091",
+"Desodorante Aerossol Adidas Power Booster Masc 150ml",
+13.49,
+0,
+"7891350041163",
+"https://www.atacadao.com.br/desodorante-aerossol-adidas-power-booster-masculino-93714/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2296189-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"46783",
+"Desodorante Aerossol Francis Men Invisible 200ml",
+13.98,
+0,
+"7908324407198",
+"https://www.atacadao.com.br/desodorante-aerossol-francis-men-invisible-96333/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299891-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34094",
+"Desodorante Spray Senador Classic 90ml",
+7.99,
+0,
+"7891134004186",
+"https://www.atacadao.com.br/desodorante-spray-senador-classic-34855/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2243213-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"62274",
+"Desodorante Aerossol Bozzano Carvão Ativado 200ml",
+11.85,
+0,
+"7891350047882",
+"https://www.atacadao.com.br/desodorante-aerossol-bozzano-carvao-ativado-15251/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2237557-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"37099",
+"Hidratante Desodorante Nivea Beleza Radiante Cuidado Intenso 400ml",
+28.9,
+0,
+"4005900919625",
+"https://www.atacadao.com.br/locao-desodorante-hidratante-nivea-beleza-radiante-81649/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2305489-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"37190",
+"Loção Hidratante Desodorante Nivea Beleza Radiante Kit",
+39.5,
+0,
+"4006000039800",
+"https://www.atacadao.com.br/locao-hidratante-desodorante-nivea-beleza-radiante-85973/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2303904-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4009",
+"Escova de Dente Colgate Classic Clean Macia 4 unid Cores Sortidas",
+13.29,
+0,
+"7891024035634",
+"https://www.atacadao.com.br/escova-dental-colgate-classic-clean-macia-58281/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2252540-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4410",
+"Escova Dental Oral-B Pro regular un",
+2.99,
+0,
+"7500435134415",
+"https://www.atacadao.com.br/escova-dental-oral-b-pro-regular-unidade-61693/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2254767-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4133",
+"Escova Dental Condor Grátis Escova Dental Infantil 2 un",
+1.49,
+0,
+"7891055803004",
+"https://www.atacadao.com.br/escova-dental-condor-gratis-escova-dental-infantil-2047/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2144921-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4346",
+"Escova Dental Oral-B 1-2-3 3 un",
+8.9,
+0,
+"7500435014359",
+"https://www.atacadao.com.br/escova-dental-oral-b-123-embalagem-com-3-unidades-60512/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2253892-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4052",
+"Escova Dental Colgate Slim Soft Black 2 un",
+16.98,
+0,
+"7509546061689",
+"https://www.atacadao.com.br/escova-dental-colgate-slim-soft-black-49482/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2247872-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4074",
+"Escova Dental Colgate Zig Zag Carvão Ativado 2 un",
+13.29,
+0,
+"7509546673042",
+"https://www.atacadao.com.br/escova-dental-colgate-zig-zag-carvao-ativado-83790/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2285186-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4385",
+"Escova Dental Oral-B Kids Mickey 2 un",
+10.99,
+0,
+"7500435127417",
+"https://www.atacadao.com.br/escova-dental-oral-b-kids-mickey-83845/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2285240-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4060",
+"Escova de Dente Colgate Twister 4 unid Preço Especial",
+24.5,
+0,
+"7891024043578",
+"https://www.atacadao.com.br/escova-dental-colgate-twister-65249/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257527-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"55810",
+"Escova Dental Oral-B 1-2-3 4 un",
+9.98,
+0,
+"7500435250887",
+"https://www.atacadao.com.br/escova-dental-oral-b-1-2-3-2372/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2228234-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4160",
+"Escova Dental Condor Plus D. Ação Ref. 33734 1 un",
+2.98,
+0,
+"7891055337349",
+"https://www.atacadao.com.br/escova-dental-condor-plus-d--acao-ref--33734-25680/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2241315-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4381",
+"Escova Dental Oral-B Indicator Color 4 un",
+23.6,
+0,
+"7500435113823",
+"https://www.atacadao.com.br/escova-dental-oral-b-indicator-color-embalagem-com-4-unidades-62620/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2255404-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4395",
+"Escova Dental Oral-B Limpeza profunda 2 un",
+12.59,
+0,
+"7506339358247",
+"https://www.atacadao.com.br/escova-dental-oral-b-limpeza-profunda-embalagem-com-2-unidades-49316/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2247809-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4368",
+"Escova Dental Oral-B Classic 3 un",
+15.98,
+0,
+"7501001104191",
+"https://www.atacadao.com.br/escova-dental-oral-b-classic-embalagem-com-3-unidades-48072/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2247295-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4471",
+"Escova Dental Sensodyne Multi Proteção 2 un",
+25.9,
+0,
+"7896015591366",
+"https://www.atacadao.com.br/escova-dental-sensodyne-multi-protecao-blister-com-2-unidades-76479/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299651-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4043",
+"Escova de Dente Colgate Extra Clean 3 unid Promo c/ Desconto",
+13.98,
+0,
+"7891024116128",
+"https://www.atacadao.com.br/escova-dental-colgate-extra-clean-16287/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2238378-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4165",
+"Escova Dental Condor Plus 3 un",
+5.9,
+0,
+"7891055810804",
+"https://www.atacadao.com.br/escova-dental-condor-plus-49546/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2247926-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4527",
+"Escova Dental Infantil Tandy Colgate Kids 2 un",
+12.29,
+0,
+"7891024008799",
+"https://www.atacadao.com.br/escova-dental-infantil-tandy-colgate-kids-60778/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2254089-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"59596",
+"Escova Dental Colgate Total Limpeza Espumosa 2 un",
+25.98,
+0,
+"7509546693729",
+"https://www.atacadao.com.br/escova-dental-colgate-total-limpeza-espumosa-10668/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2234392-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4378",
+"Escova Dental Oral-B Indicator Black 2 un",
+16.9,
+0,
+"7500435204415",
+"https://www.atacadao.com.br/escova-dental-oral-b-indicator-black-blister-com-2-unidades-83846/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2285246-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4489",
+"Escova Dental Sorriso Fresh 5 un",
+18.5,
+0,
+"7509546656588",
+"https://www.atacadao.com.br/escova-dental-sorriso-fresh-68784/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2260759-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4353",
+"Escova Dental Oral-B 1-2-3 Limpeza Brilhante 1 un",
+4.45,
+0,
+"3014260833176",
+"https://www.atacadao.com.br/escova-dental-oral-b-123-limpeza-brilhante-embalagem-com-1-unidade-45577/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2246404-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"59786",
+"Escova de Dente Colgate Slim Soft Black 4 unid",
+30.98,
+0,
+"7509546657240",
+"https://www.atacadao.com.br/escova-dental-colgate-slim-soft-black-10669/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2234402-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4264",
+"Escova Dental Dentrat Dual Action un",
+2.28,
+0,
+"7898395843172",
+"https://www.atacadao.com.br/escova-dental-dentrat-dual-action-unidade-48787/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2303786-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4297",
+"Escova Dental Infantil Condor Barbie un",
+11.98,
+0,
+"7891055323908",
+"https://www.atacadao.com.br/escova-dental-infantil-condor-barbie-73045/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2275964-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"40214",
+"Escova Dental Oral-B Indicator Black 3 un",
+20.9,
+0,
+"7500435204422",
+"https://www.atacadao.com.br/escova-dental-oral-b-indicator-black-90384/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2292998-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4014",
+"Escova de Dente Colgate Classic Clean 1 unid",
+5.09,
+0,
+"7891024184509",
+"https://www.atacadao.com.br/escova-dental-colgate-classic-clean-macia-6782/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2231600-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4448",
+"Escova Dental Sanifill Infinite 3 un",
+23.98,
+0,
+"7896114313197",
+"https://www.atacadao.com.br/escova-dental-sanifill-infinite-embalagem-com-3-unidades-75727/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2278566-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4438",
+"Escova Dental Sanifill Essencial 3 un",
+10.78,
+0,
+"7896114312909",
+"https://www.atacadao.com.br/escova-dental-sanifill-essencial-embalagem-com-3-unidades-75725/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2278564-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4461",
+"Escova Dental Sanifill Whitening 3 un",
+15.49,
+0,
+"7896114312831",
+"https://www.atacadao.com.br/escova-dental-sanifill-whitening-embalagem-com-3-unidades-75726/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2278563-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"47093",
+"Escova Dental Johnson's Professional 40 Gde. LV + PG - 4 un",
+36.9,
+0,
+"7891010256067",
+"https://www.atacadao.com.br/escova-dental-johnson-s-professional-40-grande-96924/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2300338-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4317",
+"Escova Dental Johnson's Comfort Clean 2 un",
+13.98,
+0,
+"7891010697266",
+"https://www.atacadao.com.br/escova-dental-johnson-s-comfort-clean-blister-com-2-unidades-72447/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2275439-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4518",
+"Escova de Dente Sorriso Tripla 1 2 3 3unid Preço Especial",
+9.98,
+0,
+"7891528012582",
+"https://www.atacadao.com.br/escova-dental-sorriso-tripla-49483/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2247871-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4268",
+"Escova Dental Dentrat Economic un",
+2.28,
+0,
+"7898395840362",
+"https://www.atacadao.com.br/escova-dental-dentrat-economic-unidade-48789/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2247591-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4095",
+"Escova Dental Condor Comfort 2 un",
+9.9,
+0,
+"7891055809709",
+"https://www.atacadao.com.br/escova-dental-condor-comfort-73046/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2275963-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"63614",
+"Escova Dental Kids Colgate Harry Potter un",
+14.5,
+0,
+"7509546702452",
+"https://www.atacadao.com.br/escova-dental-kids-colgate-harry-potter-17455/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239137-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4113",
+"Escova Dental Condor JR Avengers un",
+10.98,
+0,
+"7891055437407",
+"https://www.atacadao.com.br/escova-dental-condor-jr-avengers-63806/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2256339-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4054",
+"Escova de Dente Colgate Twister 2 unid Preço Especial",
+16.5,
+0,
+"7891024186244",
+"https://www.atacadao.com.br/escova-dental-colgate-twister-30977/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2242366-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"63735",
+"Escova Dental Oral-B 3D White Pack 4 un",
+24.9,
+0,
+"7500435263122",
+"https://www.atacadao.com.br/escova-dental-oral-b-3d-white-17735/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239373-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4107",
+"Escova Dental Condor Dynamic 3 un",
+15.9,
+0,
+"7891055810606",
+"https://www.atacadao.com.br/escova-dental-condor-dynamic-86465/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2287833-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"63738",
+"Escova Dental Oral-B Iconic Pack 2 un",
+25.9,
+0,
+"7500435264846",
+"https://www.atacadao.com.br/escova-dental-oral-b-iconic-17733/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239370-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4476",
+"Escova Dental Sensodyne Suave às Gengivas 3 un",
+43.9,
+0,
+"7896015592837",
+"https://www.atacadao.com.br/escova-dental-sensodyne-suave-as-gengivas-blister-com-3-unidades-76478/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2279240-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4119",
+"Escova Dental Condor JR Hotwheels un",
+10.98,
+0,
+"7891055431009",
+"https://www.atacadao.com.br/escova-dental-condor-jr-hotwheels-38504/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2244316-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"57697",
+"Escova Dental Johnson's Tek Dura un",
+6.39,
+0,
+"7891010040017",
+"https://www.atacadao.com.br/escova-dental-johnson-s-tek-dura-6039/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2231109-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"58049",
+"Escova de Dente Colgate Total Whitening 2 unidades",
+25.98,
+0,
+"7509546693736",
+"https://www.atacadao.com.br/escova-dental-colgate-total-whitening-7102/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2231767-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"63741",
+"Escova Dental Oral-B 3D White Pack 2 un",
+16.9,
+0,
+"7500435263139",
+"https://www.atacadao.com.br/escova-dental-oral-b-3d-white-17736/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2239374-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"62408",
+"Escova Dental Sorriso Original Plus 2 un",
+6.19,
+0,
+"7509546702216",
+"https://www.atacadao.com.br/escova-dental-sorriso-original-plus-15578/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2237797-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"4232",
+"Escova Dental Dentalclean Peppa Pig un",
+9.19,
+0,
+"7898185413196",
+"https://www.atacadao.com.br/escova-dental-dentalclean-peppa-pig-87905/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2303585-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4144",
+"Escova Dental Condor Maxil 2 un",
+10.9,
+0,
+"7891055805602",
+"https://www.atacadao.com.br/escova-dental-condor-maxil-23134/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2240848-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"3994",
+"Escova Dental Colgate 360 Graus 2 un",
+21.9,
+0,
+"7891024116319",
+"https://www.atacadao.com.br/escova-dental-colgate-360-graus-36672/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2243756-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"47385",
+"Escova Dental Stitch Dentalclean Macia 2un",
+17.9,
+0,
+"7898185415503",
+"https://www.atacadao.com.br/escova-dental-stitch-dentalclean-macia-97255/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2303630-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"4204",
+"Escova Dental Dentalclean Macia Heróis un",
+9.19,
+0,
+"7898185410621",
+"https://www.atacadao.com.br/escova-dental-dentalclean-macia-herois-87900/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2289164-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"39539",
+"Kit Dentalclean Gel Dental 50g+Fio Dental+Escova Peppa Pig1",
+21.9,
+0,
+"7898185414209",
+"https://www.atacadao.com.br/kit-dentalclean-gel-dental-50g---fio-dental---escova-dental-peppa-pig-89000/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2303931-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"13183",
+"Fio Dental Johnson's Essencial Menta 100m",
+17.98,
+0,
+"7891010501105",
+"https://www.atacadao.com.br/fio-dental-johnson-s-essencial-menta-46432/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2246755-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"13143",
+"Fio Dental Colgate 50m un",
+10.29,
+0,
+"7891024183007",
+"https://www.atacadao.com.br/fio-dental-colgate-50m-11237/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2234812-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"13200",
+"Fio Dental Sanifill Clássico - 125m un",
+10.99,
+0,
+"",
+"https://www.atacadao.com.br/fio-dental-sanifill-classico---125m-unidade-75729/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2278568-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"13207",
+"Fio Dental Sanifill Extrafino - 125m un",
+10.99,
+0,
+"7896114312787",
+"https://www.atacadao.com.br/fio-dental-sanifill-extrafino---125m-unidade-75728/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2278565-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"486",
+"Absorvente Super Proteção Always Suave com abas 8 un",
+4.29,
+0,
+"7500435127240",
+"https://www.atacadao.com.br/absorvente-super-protecao-always-suave-com-abas-59926/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2305756-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46950",
+"Absorvente Noturno Lady Suave com abas 32 un",
+19.9,
+0,
+"7896227690703",
+"https://www.atacadao.com.br/absorvente-noturno-lady-suave-com-abas-96934/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2300345-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"438",
+"Absorvente Sempre Livre Adapt Suave sem abas 8 un",
+5.09,
+0,
+"7891010503031",
+"https://www.atacadao.com.br/absorvente-sempre-livre-adapt-suave-sem-abas-21264/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2240566-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46952",
+"Absorvente Lady Suave com Abas 32 un",
+11.9,
+0,
+"7896227690697",
+"https://www.atacadao.com.br/absorvente-lady-suave-com-abas-96936/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2300342-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"237",
+"Absorvente Interno o.b. Procomfort 10 un",
+12.9,
+0,
+"7891010886547",
+"https://www.atacadao.com.br/absorvente-interno-o-b--procomfort-caixeta-com-10-unidades-78318/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2281056-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"379",
+"Absorvente Noturno Lady Suave com Abas 8 un",
+4.59,
+0,
+"7896227650127",
+"https://www.atacadao.com.br/absorvente-noturno-lady-suave-com-abas-82480/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2283836-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"184",
+"Absorvente Diana Suave com abas 16 un",
+5.59,
+0,
+"7896914002116",
+"https://www.atacadao.com.br/absorvente-diana-suave-com-abas-62142/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2255061-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"357",
+"Absorvente Noturno Always Suave com abas 8 un",
+8.39,
+0,
+"7506339394603",
+"https://www.atacadao.com.br/absorvente-noturno-always-suave-com-abas-51121/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2248622-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"511",
+"Absorventes Interno o.b. 16 un",
+19.5,
+0,
+"7891010245085",
+"https://www.atacadao.com.br/absorventes-interno-o-b--caixeta-com-16-unidades-74604/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2277405-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"374",
+"Absorvente Noturno Diana Suave com abas 16 un",
+9.45,
+0,
+"7896301801964",
+"https://www.atacadao.com.br/absorvente-noturno-diana-suave-com-abas-pacote-com-16-unidades-71962/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2263755-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46951",
+"Absorvente Lady Suave com Abas 16 un",
+5.99,
+0,
+"7896227650035",
+"https://www.atacadao.com.br/absorvente-lady-suave-com-abas-96935/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2300344-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"30231",
+"Toalha de Papel Dadu Branca - Interfolha 1000 un",
+26.9,
+0,
+"7897686303128",
+"https://www.atacadao.com.br/toalha-de-papel-dadu-branca---interfolha-pacote-com-1000-unidades-54818/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2250554-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"61757",
+"Toalha de Papel Bulnez 360 folhas 3 rolos",
+17.9,
+0,
+"7896104990681",
+"https://www.atacadao.com.br/toalha-de-papel-bulnez-13795/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236653-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"56722",
+"Fralda Desc Pampers Supersequinha Jumbo XG 70 un",
+59.9,
+0,
+"7500435250238",
+"https://www.atacadao.com.br/fralda-descartavel-pampers-supersequinha-jumbo-xg-4085/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2229555-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"56723",
+"Fralda Desc Pampers Supersequinha Jumbo XXG 66 un",
+59.9,
+0,
+"7500435250184",
+"https://www.atacadao.com.br/fralda-descartavel-pampers-supersequinha-jumbo-xxg-4086/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2229556-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"14761",
+"Fralda Descartável Huggies Rápida Absorção XXG 66 un",
+49.9,
+0,
+"7896007551293",
+"https://www.atacadao.com.br/fralda-descartavel-huggies-rapida-absorcao-xxg-71895/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2263692-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"15102",
+"Fralda Descartável Pampers Confort Sec G 60 un",
+104.9,
+0,
+"7500435106672",
+"https://www.atacadao.com.br/fralda-descartavel-pampers-confort-sec-g-pacote-com-60-unidades-82439/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2283796-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"14751",
+"Fralda Descartável Huggies Rápida Absorção M 92 un",
+86.9,
+0,
+"7896007549252",
+"https://www.atacadao.com.br/fralda-descartavel-huggies-rapida-absorcao-m-71893/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2263689-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"46824",
+"Fralda Descartável Pampers Confortsec XG 58un",
+104.9,
+0,
+"7500435132602",
+"https://www.atacadao.com.br/fralda-descartavel-pampers-confortsec-xg-96727/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2300138-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"57264",
+"Fralda Descartável Babysec Ultra G 54 un",
+54.98,
+0,
+"7896914012078",
+"https://www.atacadao.com.br/fralda-descartavel-babysec-ultra-g-5161/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230455-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"61593",
+"Fralda Descartável Turma da Mônica Giga M 80 un",
+51.98,
+0,
+"7896012881880",
+"https://www.atacadao.com.br/fralda-descartavel-turma-da-monica-giga-m-13931/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2236770-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"14694",
+"Fralda Descartável Huggies Máxima Proteção M 66 un",
+89.9,
+0,
+"7896007552788",
+"https://www.atacadao.com.br/fralda-descartavel-huggies-maxima-protecao-m-83418/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2284830-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"57263",
+"Fralda Descartável Babysec Ultra M 62 un",
+54.98,
+0,
+"7896914012054",
+"https://www.atacadao.com.br/fralda-descartavel-babysec-ultra-m-5160/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2230457-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"15764",
+"Fralda Descartável Turma da Mônica Jumbo XG 20 un",
+19.99,
+0,
+"7896012879795",
+"https://www.atacadao.com.br/fralda-descartavel-turma-da-monica-jumbo-xg-73602/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2276522-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"15733",
+"Fralda Descartável Turma da Mônica Jumbo P 30 un",
+19.99,
+0,
+"7896012879764",
+"https://www.atacadao.com.br/fralda-descartavel-turma-da-monica-jumbo-p-73603/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2276524-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"15770",
+"Fralda Descartável Turma da Mônica Jumbo XXG 16 un",
+19.99,
+0,
+"7896012879801",
+"https://www.atacadao.com.br/fralda-descartavel-turma-da-monica-jumbo-xxg-73604/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2276525-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"14349",
+"Fralda Descartável BabySec Mega G 32 un",
+36.99,
+0,
+"7896061995910",
+"https://www.atacadao.com.br/fralda-descartavel-babysec-mega-g-61476/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2254595-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"14904",
+"Fralda Descartável Looping Looney Tunes Jumbinho P 18 un",
+12.99,
+0,
+"7896914002499",
+"https://www.atacadao.com.br/fralda-descartavel-looping-looney-tunes-jumbinho-p-pacote-com-18-unidades-84862/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286276-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"14909",
+"Fralda Descartável Looping Looney Tunes Jumbinho XG 12 un",
+12.99,
+0,
+"7896914002529",
+"https://www.atacadao.com.br/fralda-descartavel-looping-looney-tunes-jumbinho-xg-pacote-com-12-unidades-84865/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286275-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"14898",
+"Fralda Descartável Looping Looney Tunes Jumbinho G 14 un",
+12.99,
+0,
+"7896914002512",
+"https://www.atacadao.com.br/fralda-descartavel-looping-looney-tunes-jumbinho-g-pacote-com-14-unidades-84864/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286279-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"46296",
+"Fralda Descartável Looping Looney Tunes Mega XG 22 un",
+21.98,
+0,
+"7896061990793",
+"https://www.atacadao.com.br/fralda-descartavel-looping-looney-tunes-mega-xg-96319/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2299873-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"14913",
+"Fralda Desc Looping Looney Tunes Jumbinho XXG 12un",
+12.99,
+0,
+"7896914002536",
+"https://www.atacadao.com.br/fralda-descartavel-looping-looney-tunes-jumbinho-xxg-pacote-com-12-unidades-84866/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2286278-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"43415",
+"Fralda Geriátrica Bigfral Clássica M 28 un",
+66.99,
+0,
+"7896012881163",
+"https://www.atacadao.com.br/fralda-geriatrica-bigfral-classica-92955/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2295386-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"33238",
+"Lenço Umedecido Cotondela Baby Refil 450 un",
+16.9,
+0,
+"7898916237206",
+"https://www.atacadao.com.br/lenco-umedecido-cotondela-baby-refil-36582/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2243721-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"30691",
+"Toalha Umedecida Piquitucho 120 un",
+15.9,
+0,
+"7898936110404",
+"https://www.atacadao.com.br/toalha-umedecida-piquitucho-pacote-com-120-unidades-51483/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2248837-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"30696",
+"Toalha Umedecida Piquitucho 60 un",
+7.9,
+0,
+"7898936110558",
+"https://www.atacadao.com.br/toalha-umedecida-piquitucho-pacote-com-60-unidades-51484/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2248840-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"30608",
+"Toalha Umedecida Cotondela Baby 50 un",
+4.99,
+0,
+"7898916237282",
+"https://www.atacadao.com.br/toalha-umedecida-cotondela-baby-pacote-com-50-unidades-51099/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2248609-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"39182",
+"Toalha Umedecida Pampers Aloe Vera 96 un",
+28.9,
+0,
+"7500435231695",
+"https://www.atacadao.com.br/toalha-umedecida-pampers-aloe-vera-88610/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291509-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"39181",
+"Toalha Umedecida Pampers 4x48 un",
+53.7,
+0,
+"7500435231701",
+"https://www.atacadao.com.br/toalha-umedecida-pampers-88609/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2291496-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"30723",
+"Toalha Umedecida Pampers Aloe vera 4x48 un",
+53.7,
+0,
+"7500435145251",
+"https://www.atacadao.com.br/toalhatoalha-umedecida-pampers-aloe-vera-pacote-com-4x48-unidades-66954/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2259038-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"64857",
+"Toalha Umedecida Bulnez 90 un",
+13.9,
+0,
+"7898785150132",
+"https://www.atacadao.com.br/toalha-umedecida-bulnez-18314/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2302703-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"39986",
+"Toalha Umedecida Looping Looney Tunes 48 un",
+5.99,
+0,
+"7896914002833",
+"https://www.atacadao.com.br/toalha-umedecida-looping-looney-tunes-89590/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2265913-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"39975",
+"Toalha Umedecida Looping Looney Tunes 96 un",
+10.49,
+0,
+"7896914011590",
+"https://www.atacadao.com.br/toalha-umedecida-looping-looney-tunes-89591/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2265912-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"21824",
+"Hastes Flexíveis Johnson’s 75 un",
+7.29,
+0,
+"7891010560737",
+"https://www.atacadao.com.br/hastes-flexiveis-johnson’s-23838/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2240969-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"21819",
+"Hastes Flexíveis Johnson’s 150 un",
+13.5,
+0,
+"7891010560812",
+"https://www.atacadao.com.br/hastes-flexiveis-johnson’s-9168/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2233363-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"21799",
+"Hastes Flexíveis Cottonbaby 75 un",
+1.99,
+0,
+"7896227620014",
+"https://www.atacadao.com.br/hastes-flexiveis-cottonbaby-56035/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2251195-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"21814",
+"Hastes Flexíveis Johnson 300 un",
+21.98,
+0,
+"7891010047764",
+"https://www.atacadao.com.br/hastes-flexiveis-johnson-63937/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2256443-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"21807",
+"Hastes Flexíveis Cottonbaby Premium 50 un",
+7.49,
+0,
+"7896227621059",
+"https://www.atacadao.com.br/hastes-flexiveis-cottonbaby-premium-51129/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2248631-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34052",
+"Protetor Diário Intimus Days Suave 80 un",
+25.9,
+0,
+"7896007550456",
+"https://www.atacadao.com.br/protetor-diario-intimus-day-suave-65481/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257725-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"34016",
+"Protetor Diário Carefree Proteção 80 un",
+28.9,
+0,
+"7891010576509",
+"https://www.atacadao.com.br/protetor-diario-carefree-protecao-61718/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2254785-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34024",
+"Protetor Diário Carefree Todo Dia 40 un",
+16.9,
+0,
+"7891010039783",
+"https://www.atacadao.com.br/protetor-diario-carefree-todo-dia-69497/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2261479-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34066",
+"Protetor Diário Intimus Days Suave 40 un",
+15.5,
+0,
+"7896007550548",
+"https://www.atacadao.com.br/protetor-diario-intimus-days-suave-65482/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2257726-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"34020",
+"Protetor Diário Carefree Proteção c Perfume 15 un",
+9.79,
+0,
+"7891010087722",
+"https://www.atacadao.com.br/protetor-diario-carefree-protecao-com-perfume-61719/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2254788-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34011",
+"Protetor Diário Carefree Proteção c Perfume 40 un",
+16.9,
+0,
+"7891010009618",
+"https://www.atacadao.com.br/protetor-diario-carefree-protecao-com-perfume-44795/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2246092-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34076",
+"Protetor Diário Intimus Indicador de Troca 80 un",
+30.98,
+0,
+"7896007552948",
+"https://www.atacadao.com.br/protetor-diario-intimus-indicador-de-troca-86544/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2287910-120-120/g.jpg.png",
+"",
+"Higiene"
+],
+[
+"40864",
+"Pó Dermo Protetor Johnson's 100g",
+27.98,
+0,
+"7702031244646",
+"https://www.atacadao.com.br/po-dermo-protetor-johnson-s-91115/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2293646-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"58761",
+"Carefree Protetor Diário Proteção Extra Longo com Fragrância 60 un",
+31.98,
+0,
+"7891010257644",
+"https://www.atacadao.com.br/protetor-diario-carefree-extra-longo-8611/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2232948-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34037",
+"Protetor Diário Diana Promocional 40 un",
+9.99,
+0,
+"7896914011156",
+"https://www.atacadao.com.br/protetor-diario-diana-promocional-71961/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2263752-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"40863",
+"Pó Dermo Protetor Johnson's Hora do Sono 100g",
+27.98,
+0,
+"7702031244653",
+"https://www.atacadao.com.br/po-dermo-protetor-johnson-s-hora-do-sono-91110/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2293643-120-120/g.jpg.jpg",
+"",
+"Higiene"
+],
+[
+"34106",
+"Protetor Proauto 200ml",
+14.9,
+0,
+"7897520100050",
+"https://www.atacadao.com.br/protetor-proauto-28831/p",
+"https://atacadaobr.vtexassets.com/arquivos/ids/2241894-120-120/g.jpg.jpg",
 "",
 "Higiene"
 ],

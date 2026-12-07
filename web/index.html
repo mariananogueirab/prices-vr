@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Preços VR">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="app.css?v=9">
+<link rel="stylesheet" href="app.css?v=10">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -27,6 +27,7 @@
   <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
   <symbol id="i-carrinho" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.5h10.3L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></symbol>
   <symbol id="i-farmacia" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-baby" viewBox="0 0 24 24"><path d="M10 2.5h4M12 2.5V5M9 5h6l.5 3h-7z"/><path d="M8.5 8h7v11a2.5 2.5 0 0 1-2.5 2.5h-2A2.5 2.5 0 0 1 8.5 19z"/><path d="M8.5 12h3M8.5 15.5h3"/></symbol>
   <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
 </svg>
 
@@ -72,7 +73,7 @@
         <p><b>Importante:</b> o Preços VR não é uma loja e não vende nada. Os preços vêm dos sites das lojas, uma vez por dia, e servem só para comparar. Na loja eles podem ser diferentes; vale sempre o preço da loja.</p>
       </div>
       <div id="aviso-remedio" class="dica remedio" hidden>⚕️ <span>A automedicação pode ser prejudicial à saúde. <b>Consulte um médico ou farmacêutico</b> antes de tomar qualquer remédio.</span></div>
-      <h2 class="titulo-secao">Categorias</h2>
+      <h2 class="titulo-secao" id="titulo-cat">Categorias</h2>
       <div id="categorias" class="categorias"></div>
 
       <h2 class="titulo-secao" id="titulo-lojas">Lojas pesquisadas <span>da mais barata para a mais cara</span></h2>
@@ -139,12 +140,13 @@
 <nav class="abas" aria-label="Navegação">
   <button class="aba ativa" data-tela="mercados"><svg><use href="#i-carrinho"/></svg>Mercados</button>
   <button class="aba" data-tela="farmacias"><svg><use href="#i-farmacia"/></svg>Farmácias</button>
+  <button class="aba" data-tela="baby"><svg><use href="#i-baby"/></svg>Baby</button>
   <button class="aba" data-tela="combustivel"><svg><use href="#i-bomba"/></svg>Combustível</button>
   <button class="aba" data-tela="lista"><svg><use href="#i-lista"/></svg>Lista<b id="n-lista" class="badge" hidden>0</b></button>
 </nav>
 
 <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=9"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

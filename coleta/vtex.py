@@ -22,10 +22,10 @@ LOJAS = {
     "hortifruti": dict(nome="Hortifruti", site="https://www.hortifruti.com.br", cor="#3a9d3a",
                        prefixo="hortifruti", cidade=None),   # pontos de retirada da Hortifruti não trazem cidade confiável
     "pacheco": dict(nome="Drogarias Pacheco", site="https://www.drogariaspacheco.com.br", cor="#1d4f9c",
-                    prefixo="drogariaspacheco", cidade="Volta Redonda", regiao=False, secoes=["Farmácia", "Higiene"], paginas=4),
+                    prefixo="drogariaspacheco", cidade="Volta Redonda", regiao=False, secoes=["Farmácia", "Higiene", "Baby"], paginas=4),
     # Drogaria São Paulo ficou de fora: é do mesmo grupo da Pacheco e em VR as "lojas" dela são as da Pacheco.
     "venancio": dict(nome="Drogaria Venancio", site="https://www.drogariavenancio.com.br", cor="#e8730c",
-                     prefixo="drogariavenancio", cidade="Volta Redonda", regiao=False, secoes=["Farmácia", "Higiene"], paginas=4),
+                     prefixo="drogariavenancio", cidade="Volta Redonda", regiao=False, secoes=["Farmácia", "Higiene", "Baby"], paginas=4),
 }
 
 

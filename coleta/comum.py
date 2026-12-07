@@ -17,23 +17,35 @@ TERMOS = {
     "Mercearia": ["arroz", "feijão", "açúcar", "café", "óleo de soja", "azeite", "sal", "farinha de trigo",
                   "macarrão", "molho de tomate", "extrato de tomate", "farinha de mandioca", "fubá", "aveia",
                   "biscoito", "achocolatado", "maionese", "ketchup", "atum", "sardinha", "milho verde", "vinagre",
-                  "pão de forma"],
-    "Laticínios": ["leite", "leite condensado", "creme de leite", "manteiga", "margarina", "queijo mussarela",
-                   "presunto", "iogurte", "requeijão", "ovos"],
+                  "pão de forma", "pão francês", "flocão de milho", "café solúvel", "filtro de café",
+                  "tempero", "caldo", "mistura para bolo", "fermento", "gelatina", "chocolate", "salgadinho"],
+    "Laticínios": ["leite", "leite em pó", "leite condensado", "creme de leite", "manteiga", "margarina",
+                   "queijo mussarela", "queijo prato", "presunto", "mortadela", "iogurte", "leite fermentado",
+                   "requeijão", "ovos"],
     "Açougue": ["carne moída", "picanha", "alcatra", "contrafilé", "patinho", "acém", "costela", "fraldinha",
                 "maminha", "frango", "peito de frango", "coxa de frango", "linguiça", "salsicha", "bisteca",
-                "lombo suíno", "bacon"],
+                "lombo suíno", "pernil", "bacon", "hambúrguer", "empanado de frango"],
     "Peixaria": ["tilápia", "salmão", "merluza", "camarão", "bacalhau", "peixe", "filé de peixe"],
-    "Hortifruti": ["batata", "cebola", "tomate", "banana", "alho", "cenoura", "laranja", "maçã", "limão", "alface"],
+    "Hortifruti": ["batata", "batata doce", "aipim", "cebola", "tomate", "alho", "cenoura", "abóbora", "chuchu",
+                   "pimentão", "alface", "couve", "banana", "laranja", "maçã", "limão", "mamão", "abacaxi",
+                   "melancia", "uva"],
     "Bebidas": ["refrigerante", "cerveja", "suco", "água mineral"],
     "Limpeza": ["sabão em pó", "sabão líquido", "detergente", "amaciante", "água sanitária", "desinfetante",
-                "multiuso", "esponja", "papel higiênico", "saco de lixo"],
+                "multiuso", "esponja", "papel higiênico", "papel toalha", "sabão em barra", "saco de lixo",
+                "inseticida"],
     "Higiene": ["creme dental", "sabonete", "shampoo", "condicionador", "desodorante", "escova de dente",
-                "fio dental", "absorvente", "fralda", "protetor solar"],
+                "fio dental", "absorvente", "cotonete", "protetor solar", "enxaguante bucal", "aparelho de barbear"],
+    # Itens infantis: mercados e farmácias buscam
+    "Baby": ["fralda", "lenço umedecido", "fórmula infantil", "leite infantil", "papinha", "cereal infantil",
+             "mamadeira", "chupeta", "pomada para assadura", "shampoo infantil", "sabonete infantil",
+             "creme dental infantil"],
     "Pet": ["ração cachorro", "ração gato"],
     # Só as farmácias buscam estes termos (supermercado online quase não vende remédio)
     "Farmácia": ["dipirona", "paracetamol", "ibuprofeno", "nimesulida", "dorflex", "neosaldina", "loratadina",
-                 "losartana", "omeprazol", "vitamina c", "soro fisiológico", "curativo", "álcool 70"],
+                 "omeprazol", "simeticona", "vitamina c", "soro fisiológico", "curativo", "álcool 70",
+                 # genéricos mais vendidos no Brasil (IQVIA/PróGenéricos, 2025): pressão, diabetes, colesterol
+                 "losartana", "hidroclorotiazida", "enalapril", "anlodipino", "atenolol", "sinvastatina",
+                 "metformina", "tadalafila", "sildenafila"],
 }
 
 # Ração "sabor frango/carne" aparece na busca de açougue: vai para Pet pelo nome.
@@ -41,8 +53,27 @@ _PET = re.compile(r"\b(caes|cachorros?|gatos?|pet|racao|petiscos?|filhotes?|cani
                   r"friskies|golden|premier|dog|cat)\b")
 
 
+# Itens de bebê/criança que vieram de outras buscas ("shampoo", "sabonete", "leite em pó"...) vão para Baby.
+_BABY = re.compile(r"\b(infantil|infantis|bebes?|baby|kids?|fraldas?|papinhas?|mamadeiras?|chupetas?|mucilon|"
+                   r"aptamil|nestogeno|milnutri|enfamil|pampers|huggies|turma da monica|ninho fases|nan (?:supreme|comfor|sem))\b")
+# ...mas não fralda geriátrica nem "cenoura baby", "baby beef" etc.
+_NAO_BABY = re.compile(r"\b(geriatric[ao]s?|adultos?|bigfral|tena|plenitud|cenoura|milho|minimilho|tomate|batata|beef|"
+                       r"espinafre|alface|rucula|couve|folhas?|agriao)\b")
+
+
 def secao_do_produto(nome: str, secao: str) -> str:
-    return "Pet" if _PET.search(sem_acento(nome.lower())) else secao
+    n = sem_acento(nome.lower())
+    if _PET.search(n):
+        return "Pet"
+    if secao in ("Açougue", "Peixaria", "Hortifruti", "Bebidas"):
+        return secao
+    m = _BABY.search(n)
+    # "kids" em comida (biscoito, iogurte) é só marketing; em higiene é item infantil
+    if m and not _NAO_BABY.search(n) and not (m.group(1) in ("kid", "kids") and secao in ("Mercearia", "Laticínios")):
+        return "Baby"
+    if secao == "Baby":   # veio da busca de bebê mas não é (ex.: fralda geriátrica)
+        return "Higiene"
+    return secao
 
 
 @dataclass
