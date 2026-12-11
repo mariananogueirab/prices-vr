@@ -5,7 +5,7 @@
 "site":"https://www.bramilemcasa.com.br/",
 "loja":"Volta Redonda",
 "endereco":"Rua Bartolomeu Bueno da Ribeira, 250, Santo Agostinho",
-"atualizado":"2026-12-09T20:33-03:00",
+"atualizado":"2026-12-10T22:28-03:00",
 "itens":[
 [
 "364",
@@ -417,7 +417,7 @@
 [
 "25352",
 "Arroz Branco Coparroz T1 5kg",
-22.79,
+22.99,
 0,
 "7896330803151",
 "https://www.bramilemcasa.com.br/produtos/detalhe/25352/arroz-branco-coparroz-t1-5kg",
@@ -2560,17 +2560,6 @@
 "Mercearia"
 ],
 [
-"17337",
-"Café Expresso Cápsulas 3 Corações Avelã 110g",
-17.98,
-19.98,
-"7896005810323",
-"https://www.bramilemcasa.com.br/produtos/detalhe/17337/cafe-expresso-capsulas-3-coracoes-avela-110g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/81c13845-7d8c-47b5-8d14-84208717535f.jpg",
-"",
-"Mercearia"
-],
-[
 "17339",
 "Café 3 Corações Sul De Minas Gourmet 250g",
 27.99,
@@ -2765,6 +2754,17 @@
 "7896045111282",
 "https://www.bramilemcasa.com.br/produtos/detalhe/21884/cafe-expresso-capsulas-3-coracoes-mogiana-paulista-50g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0aace38d-24d8-42eb-8707-850df3be8f53.jpg",
+"",
+"Mercearia"
+],
+[
+"21926",
+"Café L`or Gourmet Intenso 250g",
+29.9,
+0,
+"7896089060157",
+"https://www.bramilemcasa.com.br/produtos/detalhe/21926/cafe-lor-gourmet-intenso-250g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5d06fd95-6f40-4226-9952-e2dde12b4dd9.jpg",
 "",
 "Mercearia"
 ],
@@ -3847,6 +3847,17 @@
 "Mercearia"
 ],
 [
+"29718",
+"Frappuccino Starbucks Mocha 280 Ml",
+12.99,
+0,
+"7891000371336",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29718/frappuccino-starbucks-mocha-280-ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/919ca4dd-d419-4da1-9ec2-396fc1b541da.jpg",
+"",
+"Mercearia"
+],
+[
 "7010",
 "Refrigerante Coca Cola Café 220ml",
 3.49,
@@ -4155,6 +4166,17 @@
 "Mercearia"
 ],
 [
+"128",
+"Oleo Sinha Girassol Pet 900ml",
+14.98,
+0,
+"7892300030565",
+"https://www.bramilemcasa.com.br/produtos/detalhe/128/oleo-sinha-girassol-pet-900ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/03eabd57-7170-468e-b703-6bcf8f9ef972.jpg",
+"",
+"Mercearia"
+],
+[
 "2046",
 "Oleo De Milho Mazola Pet 900ml",
 23.89,
@@ -4177,6 +4199,17 @@
 "Mercearia"
 ],
 [
+"6143",
+"Oleo Composto Olivia Tradicional Pet 500ml",
+18.49,
+0,
+"7896036098325",
+"https://www.bramilemcasa.com.br/produtos/detalhe/6143/oleo-composto-olivia-tradicional-pet-500ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5f2e4d48-e3cf-4a6e-b34d-0545798d61d5.jpg",
+"",
+"Mercearia"
+],
+[
 "6478",
 "Oleo Para Maquina King Lubrificante Multiuso 100ml",
 8.99,
@@ -4195,6 +4228,28 @@
 "7896050500019",
 "https://www.bramilemcasa.com.br/produtos/detalhe/6839/oleo-de-peroba-tradicional-200ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bda0c301-a6f6-40ed-b6bf-3c17200522cf.jpg",
+"",
+"Mercearia"
+],
+[
+"7755",
+"Oleo Sinha Milho Pet 900ml",
+17.95,
+0,
+"7892300030015",
+"https://www.bramilemcasa.com.br/produtos/detalhe/7755/oleo-sinha-milho-pet-900ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/72d2cee2-e9c5-46f2-aac5-6c8bc3b04a01.jpg",
+"",
+"Mercearia"
+],
+[
+"9006",
+"Oleo Sinha Canola Pet 900ml",
+17.89,
+0,
+"7892300000285",
+"https://www.bramilemcasa.com.br/produtos/detalhe/9006/oleo-sinha-canola-pet-900ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f1716c98-b4ea-4656-be8b-e89a8905211f.jpg",
 "",
 "Mercearia"
 ],
@@ -4707,7 +4762,7 @@
 [
 "9452",
 "Azeite De Oliva Cocinero 500ml",
-32.9,
+28.9,
 0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/9452/azeite-de-oliva-cocinero-500ml",
@@ -6071,8 +6126,8 @@
 [
 "14825",
 "Margarina Qualy Sadia Com Sal 500g",
+9.99,
 11.99,
-0,
 "7893000394209",
 "https://www.bramilemcasa.com.br/produtos/detalhe/14825/margarina-qualy-sadia-com-sal-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ab5a130f-f636-43b3-bd1a-752d85b31950.jpg",
@@ -6170,8 +6225,8 @@
 [
 "19485",
 "Batata Ondulada Ruffles Sal 115g",
+11.99,
 15.99,
-0,
 "7892840817978",
 "https://www.bramilemcasa.com.br/produtos/detalhe/19485/batata-ondulada-ruffles-sal-115g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e0347ce6-15d4-4372-96c7-aa51438e7c2a.jpg",
@@ -6654,8 +6709,8 @@
 [
 "28996",
 "Biscoito Club Social Pack Presunto 282g",
+9.99,
 13.99,
-0,
 "7622210532268",
 "https://www.bramilemcasa.com.br/produtos/detalhe/28996/biscoito-club-social-pack-presunto-282g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1a0c31e1-39f8-4105-8463-ee1483e2f808.jpg",
@@ -7611,8 +7666,8 @@
 [
 "19483",
 "Batata Ondulada Ruffles Cebola E Salsa 115g",
+11.99,
 15.99,
-0,
 "7892840818159",
 "https://www.bramilemcasa.com.br/produtos/detalhe/19483/batata-ondulada-ruffles-cebola-e-salsa-115g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3412b5f7-bccb-4c8c-9290-707624f4854c.jpg",
@@ -7847,6 +7902,17 @@
 "7898957757671",
 "https://www.bramilemcasa.com.br/produtos/detalhe/24158/salgadinho-kerus-trigo-pop-bacon-70g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7cc77b9d-b049-4ca4-a455-4f7f19a5a1ca.jpg",
+"",
+"Mercearia"
+],
+[
+"24381",
+"Saladeira Vitazza 900ml Com Tampa Plastica 1250 Un",
+12.99,
+0,
+"7908399124808",
+"https://www.bramilemcasa.com.br/produtos/detalhe/24381/saladeira-vitazza-900ml-com-tampa-plastica-1250-un",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2669f4bd-5933-4e8e-8d31-78415e6b8d80.jpg",
 "",
 "Mercearia"
 ],
@@ -8181,17 +8247,6 @@
 "Mercearia"
 ],
 [
-"26520",
-"Salgadinho Kerus Big Snack Requeijao 150g",
-6.45,
-0,
-"7898957757923",
-"https://www.bramilemcasa.com.br/produtos/detalhe/26520/salgadinho-kerus-big-snack-requeijao-150g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/12754f4a-42fe-4b05-b19c-fb55239f0014.jpg",
-"",
-"Mercearia"
-],
-[
 "26537",
 "Gealto Bacio Di Latte Caramelo Salgado 380gr",
 49.9,
@@ -8205,8 +8260,8 @@
 [
 "26722",
 "Salgadinho Elma Chips Cheetos Crun Super Cheddar 160g",
+11.99,
 13.99,
-0,
 "7892840823979",
 "https://www.bramilemcasa.com.br/produtos/detalhe/26722/salgadinho-elma-chips-cheetos-crun-super-cheddar-160g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/29866740-67ae-4cee-a07d-77a32090b804.jpg",
@@ -8436,8 +8491,8 @@
 [
 "30168",
 "Salgadinho Elma Chips Cheetos Lua 143g",
+11.99,
 13.99,
-0,
 "7892840822736",
 "https://www.bramilemcasa.com.br/produtos/detalhe/30168/salgadinho-elma-chips-cheetos-lua-143g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/51d341ed-96eb-473b-a6f2-96d7e6c7119c.jpg",
@@ -8513,8 +8568,8 @@
 [
 "30189",
 "Salgadinho Elma Chips Cheetos Requeijao 160g",
+11.99,
 14.99,
-0,
 "7892840822323",
 "https://www.bramilemcasa.com.br/produtos/detalhe/30189/salgadinho-elma-chips-cheetos-requeijao-160g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/29c909d8-74e4-44cd-a1c9-66698536280f.jpg",
@@ -8579,8 +8634,8 @@
 [
 "30389",
 "Salgadinho Elma Chips Cheetos Mix 131g",
+11.99,
 14.99,
-0,
 "7892840824495",
 "https://www.bramilemcasa.com.br/produtos/detalhe/30389/salgadinho-elma-chips-cheetos-mix-131g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/04bb31db-92b9-4efa-8698-23b5dda57056.jpg",
@@ -9019,7 +9074,7 @@
 [
 "9453",
 "Farinha De Trigo Número Um 1kg",
-3.99,
+4.39,
 0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/9453/farinha-de-trigo-numero-um-1kg",
@@ -9745,8 +9800,8 @@
 [
 "27866",
 "Flocao Yoki 500g",
+6.49,
 8.29,
-0,
 "7891095006878",
 "https://www.bramilemcasa.com.br/produtos/detalhe/27866/flocao-yoki-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/be794bd8-cf19-4207-bd40-afdabdca5259.jpg",
@@ -9959,17 +10014,6 @@
 "7898058130113",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33225/pao-hot-dog-delicias-do-trigo-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8627bc90-753a-4415-83c7-5bd60ca79759.jpg",
-"",
-"Mercearia"
-],
-[
-"33504",
-"Pão Forma Delicias Do Trigo Integral Zero 380g",
-8.99,
-12.49,
-"7898058130311",
-"https://www.bramilemcasa.com.br/produtos/detalhe/33504/pao-forma-delicias-do-trigo-integral-zero-380g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f03be693-c4ad-4688-bdb4-b78f747d909a.jpg",
 "",
 "Mercearia"
 ],
@@ -10520,17 +10564,6 @@
 "7896022200480",
 "https://www.bramilemcasa.com.br/produtos/detalhe/2950/massa-tortiglione-semola-galo-500gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/88cdcfb2-418c-4978-bf98-ac0ac733d740.jpg",
-"",
-"Mercearia"
-],
-[
-"2951",
-"Massa Parafuso Semola Numero 2 Galo 500gr",
-5.58,
-0,
-"7896022200534",
-"https://www.bramilemcasa.com.br/produtos/detalhe/2951/massa-parafuso-semola-numero-2-galo-500gr",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/37d02795-62bd-4112-8493-cb00a0cd604f.jpg",
 "",
 "Mercearia"
 ],
@@ -12108,17 +12141,6 @@
 "Mercearia"
 ],
 [
-"3028",
-"Molho Shoyu Kodilar Frasco 150ml",
-6.55,
-0,
-"7896256030631",
-"https://www.bramilemcasa.com.br/produtos/detalhe/3028/molho-shoyu-kodilar-frasco-150ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/03118c6f-6727-4a8e-b758-74aa301101ac.jpg",
-"",
-"Mercearia"
-],
-[
 "3035",
 "Molho Shoyu Light Kodilar Frasco 150ml",
 7.2,
@@ -13161,17 +13183,6 @@
 "https://www.bramilemcasa.com.br/produtos/detalhe/29199/ext-tomate-fugini-sach-17kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e0422a06-e9f9-4e35-a4a6-a60bdeec7365.jpg",
 "",
-"Mercearia"
-],
-[
-"30295",
-"Tomate Uva Kg",
-20.99,
-0,
-"",
-"https://www.bramilemcasa.com.br/produtos/detalhe/30295/tomate-uva-kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1c035100-53c2-4db6-a3ea-3bfd37811754.jpg",
-"kg",
 "Mercearia"
 ],
 [
@@ -15067,6 +15078,17 @@
 "Mercearia"
 ],
 [
+"22999",
+"Biscoito Leite Maltado Maizena 150g",
+4.98,
+0,
+"7891000365267",
+"https://www.bramilemcasa.com.br/produtos/detalhe/22999/biscoito-leite-maltado-maizena-150g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3ebb8f42-2e9d-4b77-b642-293c7c300ce9.jpg",
+"",
+"Mercearia"
+],
+[
 "23325",
 "Biscoito Cookie Natural Life Gotas Chocolate 180g",
 10.99,
@@ -15707,8 +15729,8 @@
 [
 "2520",
 "Biscoito Club Social Integral 144g",
+6.19,
 7.48,
-0,
 "7622300992293",
 "https://www.bramilemcasa.com.br/produtos/detalhe/2520/biscoito-club-social-integral-144g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c7a87d41-6a77-413a-ac33-02b1139503df.jpg",
@@ -15729,8 +15751,8 @@
 [
 "2795",
 "Biscoito Club Social Original Pack 288g",
+9.99,
 13.99,
-0,
 "7622300990749",
 "https://www.bramilemcasa.com.br/produtos/detalhe/2795/biscoito-club-social-original-pack-288g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/54866b35-a97e-428b-a1a7-566f3aa5f352.jpg",
@@ -15740,8 +15762,8 @@
 [
 "2822",
 "Biscoito Club Social Integral Tradicional Pack 288g",
+9.99,
 13.99,
-0,
 "7622300992330",
 "https://www.bramilemcasa.com.br/produtos/detalhe/2822/biscoito-club-social-integral-tradicional-pack-288g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/43182eea-1988-4b06-a8df-641aa749de2e.jpg",
@@ -15762,8 +15784,8 @@
 [
 "3020",
 "Biscoito Club Social Original 144gr",
+6.19,
 7.48,
-0,
 "7622300990732",
 "https://www.bramilemcasa.com.br/produtos/detalhe/3020/biscoito-club-social-original-144gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7eb8ba9e-0028-45bc-ba13-4052d433ce3e.jpg",
@@ -15806,8 +15828,8 @@
 [
 "3331",
 "Biscoito Recheado Oreo Chocolate 90g",
+3.99,
 4.99,
-0,
 "7622300873554",
 "https://www.bramilemcasa.com.br/produtos/detalhe/3331/biscoito-recheado-oreo-chocolate-90g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/04af1f35-7509-47c2-bbdb-d29656888520.jpg",
@@ -16015,8 +16037,8 @@
 [
 "7600",
 "Biscoito Recheado Trakinas Chocolate 126g",
+2.99,
 3.99,
-0,
 "7622210592750",
 "https://www.bramilemcasa.com.br/produtos/detalhe/7600/biscoito-recheado-trakinas-chocolate-126g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a23155f4-c3e6-419a-8451-78ad57cb721c.jpg",
@@ -16026,8 +16048,8 @@
 [
 "7601",
 "Biscoito Recheado Trakinas Chocolate/morango 126gr",
+2.99,
 3.99,
-0,
 "7622210592637",
 "https://www.bramilemcasa.com.br/produtos/detalhe/7601/biscoito-recheado-trakinas-chocolatemorango-126gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/88f8b21e-0c2f-4ae3-aec7-f54acc0832e5.jpg",
@@ -16037,8 +16059,8 @@
 [
 "7602",
 "Biscoito Recheado Trakinas Chocolate Branco E Preto 126g",
+2.99,
 3.99,
-0,
 "7622210592668",
 "https://www.bramilemcasa.com.br/produtos/detalhe/7602/biscoito-recheado-trakinas-chocolate-branco-e-preto-126g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cb98da2a-dbb8-4078-a829-3ce12965d7c5.jpg",
@@ -16048,8 +16070,8 @@
 [
 "7785",
 "Biscoito Recheado Trakinas Morango 126gr",
+2.99,
 3.99,
-0,
 "7622210592781",
 "https://www.bramilemcasa.com.br/produtos/detalhe/7785/biscoito-recheado-trakinas-morango-126gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2e9f39bd-906c-45c3-a661-f0e4c2b80bc8.jpg",
@@ -16213,8 +16235,8 @@
 [
 "13988",
 "Biscoito Clube Social Queijo 141gr",
+6.19,
 7.48,
-0,
 "7622210644534",
 "https://www.bramilemcasa.com.br/produtos/detalhe/13988/biscoito-clube-social-queijo-141gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9e7fc2fa-40fd-4d35-abc5-73dd727486d7.jpg",
@@ -16224,8 +16246,8 @@
 [
 "14101",
 "Biscoito Recheado Oreo 90g",
+3.99,
 4.99,
-0,
 "7622300830151",
 "https://www.bramilemcasa.com.br/produtos/detalhe/14101/biscoito-recheado-oreo-90g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/65541ab5-7631-4163-8832-9408de301042.jpg",
@@ -16411,8 +16433,8 @@
 [
 "19765",
 "Biscoito Club Social Cebola Com Sour Cream 141g",
+6.19,
 7.48,
-0,
 "7622210568816",
 "https://www.bramilemcasa.com.br/produtos/detalhe/19765/biscoito-club-social-cebola-com-sour-cream-141g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f9974f05-316f-4346-8c79-8f27af6bd8ca.jpg",
@@ -16433,8 +16455,8 @@
 [
 "19895",
 "Biscoito Club Social Bacon/provolone 141g",
+6.19,
 7.48,
-0,
 "7622210568847",
 "https://www.bramilemcasa.com.br/produtos/detalhe/19895/biscoito-club-social-baconprovolone-141g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/57202b12-a52b-4de9-9ce6-16f287f0c746.jpg",
@@ -16697,8 +16719,8 @@
 [
 "22413",
 "Biscoito Recheado Trakinas Torta Limao 126g",
+2.99,
 3.99,
-0,
 "7622210573933",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22413/biscoito-recheado-trakinas-torta-limao-126g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1845ce81-7f8b-444e-beee-b2da0da4fbde.jpg",
@@ -16752,8 +16774,8 @@
 [
 "23046",
 "Biscoito Recheado Trakinas Tutti Frutt 126g",
+2.99,
 3.99,
-0,
 "7622210573919",
 "https://www.bramilemcasa.com.br/produtos/detalhe/23046/biscoito-recheado-trakinas-tutti-frutt-126g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/681364da-267f-4273-bfb5-ef53550ba490.jpg",
@@ -17135,6 +17157,17 @@
 "Mercearia"
 ],
 [
+"24906",
+"Biscoito Sol Hits Churrasco 80g",
+3.48,
+0,
+"7896005217498",
+"https://www.bramilemcasa.com.br/produtos/detalhe/24906/biscoito-sol-hits-churrasco-80g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/491fae3c-75f2-44c5-9c9e-b2e095ce83b1.jpg",
+"",
+"Mercearia"
+],
+[
 "24907",
 "Biscoito Wafer Bauducco Chocolate Avela 92g",
 2.89,
@@ -17142,17 +17175,6 @@
 "7891962071701",
 "https://www.bramilemcasa.com.br/produtos/detalhe/24907/biscoito-wafer-bauducco-chocolate-avela-92g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/04d3baac-4224-4a02-942f-f0fb94351d5c.jpg",
-"",
-"Mercearia"
-],
-[
-"24908",
-"Biscoito Wafer Bono Limao 110g",
-5.79,
-0,
-"7891000329207",
-"https://www.bramilemcasa.com.br/produtos/detalhe/24908/biscoito-wafer-bono-limao-110g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ff8bafa5-0a1f-4b63-8dda-d09dbff565d6.jpg",
 "",
 "Mercearia"
 ],
@@ -17654,8 +17676,8 @@
 [
 "28064",
 "Biscoito Club Social Pao De Alho 141g",
+6.19,
 7.48,
-0,
 "7622202327056",
 "https://www.bramilemcasa.com.br/produtos/detalhe/28064/biscoito-club-social-pao-de-alho-141g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4f567606-9f1b-4634-b07d-3cf75c8326b1.jpg",
@@ -17665,8 +17687,8 @@
 [
 "28065",
 "Biscoito Club Social Cebola Caramelizada 141g",
+6.19,
 7.48,
-0,
 "7622202327087",
 "https://www.bramilemcasa.com.br/produtos/detalhe/28065/biscoito-club-social-cebola-caramelizada-141g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/66b97c28-9601-41c4-a889-98bf657f0459.jpg",
@@ -17995,8 +18017,8 @@
 [
 "33054",
 "Biscoito Recheado Oreo 90g Golden Chocolate",
+3.99,
 5.39,
-0,
 "7622202842054",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33054/biscoito-recheado-oreo-90g-golden-chocolate",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bfe59694-5c60-4f35-9a00-dddca78d4861.jpg",
@@ -18176,6 +18198,17 @@
 "5410126006339",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33485/biscoito-lotus-biscoff-124g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f5732e73-d57d-4936-b8ac-fc9ffb623364.jpg",
+"",
+"Mercearia"
+],
+[
+"34265",
+"Biscoito Cream Cracker Renata Manteiga 360gr",
+4.99,
+0,
+"7896022208240",
+"https://www.bramilemcasa.com.br/produtos/detalhe/34265/biscoito-cream-cracker-renata-manteiga-360gr",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/21860b64-fbb8-4fe4-949f-8cdc9302fde5.jpg",
 "",
 "Mercearia"
 ],
@@ -19062,7 +19095,7 @@
 [
 "10796",
 "Batata Palha Mil 500g",
-24.99,
+25.15,
 0,
 "7897236904249",
 "https://www.bramilemcasa.com.br/produtos/detalhe/10796/batata-palha-mil-500g",
@@ -19117,7 +19150,7 @@
 [
 "22166",
 "Batata Palha Elma Chips Extra Fina 90g",
-9.99,
+11.39,
 0,
 "7892840820398",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22166/batata-palha-elma-chips-extra-fina-90g",
@@ -19128,7 +19161,7 @@
 [
 "23666",
 "Batata Palha Tradicional Mil 90g",
-5.99,
+6.28,
 0,
 "7898245781265",
 "https://www.bramilemcasa.com.br/produtos/detalhe/23666/batata-palha-tradicional-mil-90g",
@@ -19194,7 +19227,7 @@
 [
 "28791",
 "Batata Palha Mil Extra Fina 90gr",
-5.99,
+6.28,
 0,
 "7898245781272",
 "https://www.bramilemcasa.com.br/produtos/detalhe/28791/batata-palha-mil-extra-fina-90gr",
@@ -19236,20 +19269,9 @@
 "Mercearia"
 ],
 [
-"29972",
-"Batata Palha Yoki Ext Fina 375gr",
-26.9,
-0,
-"7891095911752",
-"https://www.bramilemcasa.com.br/produtos/detalhe/29972/batata-palha-yoki-ext-fina-375gr",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/de5b0c5e-604a-40b4-a52c-e87de18313fa.jpg",
-"",
-"Mercearia"
-],
-[
 "31006",
 "Batata Palha Elma Chips 190gr Tradicional",
-20.9,
+19.9,
 0,
 "7892840825232",
 "https://www.bramilemcasa.com.br/produtos/detalhe/31006/batata-palha-elma-chips-190gr-tradicional",
@@ -19810,8 +19832,8 @@
 [
 "24237",
 "Milho Pipoca Premium Yoki 400g",
+6.39,
 6.99,
-0,
 "7891095911349",
 "https://www.bramilemcasa.com.br/produtos/detalhe/24237/milho-pipoca-premium-yoki-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/237b9830-3c8c-4524-85a3-9f0a6b14f120.jpg",
@@ -19821,8 +19843,8 @@
 [
 "24257",
 "Milho Pipoca Yoki 400g",
+4.49,
 5.39,
-0,
 "7891095911356",
 "https://www.bramilemcasa.com.br/produtos/detalhe/24257/milho-pipoca-yoki-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/980f6177-0545-4b07-b694-c89c877d7cd2.jpg",
@@ -20057,17 +20079,6 @@
 "7896102500448",
 "https://www.bramilemcasa.com.br/produtos/detalhe/21707/ervilha-e-milho-quero-lata-170gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/52b4459e-c4e6-41e2-a9a0-e27470d62fbe.jpg",
-"",
-"Mercearia"
-],
-[
-"21715",
-"Snack Milho Fhom Pipoca 55 Gr",
-4.48,
-5.89,
-"7897701102897",
-"https://www.bramilemcasa.com.br/produtos/detalhe/21715/snack-milho-fhom-pipoca-55-gr",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bd8b5f7d-92a3-489d-9156-d2b52a282aa8.jpg",
 "",
 "Mercearia"
 ],
@@ -20459,8 +20470,8 @@
 [
 "12397",
 "Coco Verde Unidade",
-3.99,
 4.49,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/12397/coco-verde-unidade",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b52e43d8-0423-443b-9342-cafcb656b0f3.jpg",
@@ -20904,17 +20915,6 @@
 "7896872429130",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33414/balao-art-latex-7-buffet-c50-verde",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c2017c47-0f1e-4bca-b99f-16c960bff782.jpg",
-"",
-"Mercearia"
-],
-[
-"33904",
-"Uva Verde S/ Semente 500gr",
-7.99,
-9.99,
-"",
-"https://www.bramilemcasa.com.br/produtos/detalhe/33904/uva-verde-s-semente-500gr",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fab4fd1a-56f1-488a-90d3-ae07e40b8949.jpg",
 "",
 "Mercearia"
 ],
@@ -21784,17 +21784,6 @@
 "7891203069795",
 "https://www.bramilemcasa.com.br/produtos/detalhe/11856/pao-integral-panco-total-15-graos-350gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/47a6afcc-fca2-42f5-b7c1-cbda656601ef.jpg",
-"",
-"Mercearia"
-],
-[
-"12724",
-"Pao De Leite Panco 500gr",
-11.79,
-0,
-"7891203010100",
-"https://www.bramilemcasa.com.br/produtos/detalhe/12724/pao-de-leite-panco-500gr",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bbc27dcf-59ff-4aaf-8833-8a632069aa44.jpg",
 "",
 "Mercearia"
 ],
@@ -23966,17 +23955,6 @@
 "Mercearia"
 ],
 [
-"8227",
-"Preparo P/ Sorvete Yoki Creme 150g",
-12.99,
-0,
-"7891095009930",
-"https://www.bramilemcasa.com.br/produtos/detalhe/8227/preparo-p-sorvete-yoki-creme-150g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/994321c8-6e4a-4e68-acd4-f4c521ff741b.jpg",
-"",
-"Mercearia"
-],
-[
 "8436",
 "Preparo P/ Sorvete Yoki Chocolate 150g",
 12.69,
@@ -24373,17 +24351,6 @@
 "Mercearia"
 ],
 [
-"13384",
-"Bolo Bebezinho Panco Baunilha 56gr",
-6.09,
-0,
-"7891203059468",
-"https://www.bramilemcasa.com.br/produtos/detalhe/13384/bolo-bebezinho-panco-baunilha-56gr",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3252710d-9d4a-4ea0-846e-4fd13aa35f5c.jpg",
-"",
-"Mercearia"
-],
-[
 "14078",
 "Bolo Seven Boys Chocolate 250g",
 8.99,
@@ -24534,17 +24501,6 @@
 "7891962076379",
 "https://www.bramilemcasa.com.br/produtos/detalhe/26847/bolo-bauducco-cenoura-com-chocolate-200gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/40f08651-cb29-4d50-aa49-b68f1c1b56bd.jpg",
-"",
-"Mercearia"
-],
-[
-"28193",
-"Brownie Do Luiz Creme De Avela 70g",
-7.99,
-0,
-"7898994316978",
-"https://www.bramilemcasa.com.br/produtos/detalhe/28193/brownie-do-luiz-creme-de-avela-70g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6c6453e3-39b7-469b-8e8a-55544a979b40.jpg",
 "",
 "Mercearia"
 ],
@@ -24952,17 +24908,6 @@
 "7895744019004",
 "https://www.bramilemcasa.com.br/produtos/detalhe/3596/colher-de-plastico-romana-cristal-grande-com-50-unidades",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7985192c-ff31-413d-a5cf-f1c19e1e6843.jpg",
-"",
-"Mercearia"
-],
-[
-"3766",
-"Garfo De Plastico Romana Grande Cristal Com 50 Unidades",
-22.38,
-0,
-"7895744016003",
-"https://www.bramilemcasa.com.br/produtos/detalhe/3766/garfo-de-plastico-romana-grande-cristal-com-50-unidades",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c25ffde6-b5d1-447a-8630-591c066198e2.jpg",
 "",
 "Mercearia"
 ],
@@ -25458,17 +25403,6 @@
 "7896013539148",
 "https://www.bramilemcasa.com.br/produtos/detalhe/4571/creme-tratamento-novex-repositor-de-massa-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a68f7d6e-7c45-41a8-8b76-0604f34dc2eb.jpg",
-"",
-"Mercearia"
-],
-[
-"4609",
-"Creme Amacihair Tradicional Baldinho 220gramas",
-27.99,
-0,
-"7896013536994",
-"https://www.bramilemcasa.com.br/produtos/detalhe/4609/creme-amacihair-tradicional-baldinho-220gramas",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fa4aab2f-b557-4b28-8225-f882af181475.jpg",
 "",
 "Mercearia"
 ],
@@ -28212,6 +28146,61 @@
 "Mercearia"
 ],
 [
+"29891",
+"Bifinhos Keldog 60gr Churrasco",
+4.49,
+0,
+"7896273809418",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29891/bifinhos-keldog-60gr-churrasco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a00ea968-9574-41f1-aefd-e182c40d6d6a.jpg",
+"",
+"Mercearia"
+],
+[
+"29896",
+"Bifinho Keldog Ancho Angus 60g",
+6.49,
+0,
+"7896273809265",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29896/bifinho-keldog-ancho-angus-60g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d7c4258c-5d2c-4b8c-a1a8-2181f992acdd.jpg",
+"",
+"Mercearia"
+],
+[
+"29899",
+"Agua Micelar Monange Acido Hialuronico 200ml",
+35.99,
+0,
+"7896235354345",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29899/agua-micelar-monange-acido-hialuronico-200ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bdeece00-1d34-4aeb-b91c-76b10094b08e.jpg",
+"",
+"Mercearia"
+],
+[
+"29910",
+"Ração Pedigree Adulto 7+ Sabor Carne 100g",
+3.49,
+0,
+"7896029014981",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29910/racao-pedigree-adulto-7-sabor-carne-100g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2bfae58c-9eab-4e78-aeb1-8612d4a801c3.jpg",
+"",
+"Mercearia"
+],
+[
+"29924",
+"Racao Gatsy Ad 1kg Carne E Cereais",
+28.99,
+0,
+"7891000321089",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29924/racao-gatsy-ad-1kg-carne-e-cereais",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/96ec5b09-40c7-4aee-93d6-a9fbbd9f9ff7.jpg",
+"",
+"Mercearia"
+],
+[
 "7898",
 "Fermento Em Po Dr. Oetker 100g",
 5.99,
@@ -28285,6 +28274,17 @@
 "7891048040065",
 "https://www.bramilemcasa.com.br/produtos/detalhe/11422/fermento-biologico-dr-oetker-10g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f7c80713-c0b7-11e7-a6aa-063e6e4e9f3a.jpg",
+"",
+"Mercearia"
+],
+[
+"21471",
+"Bebida Lactea Itambe Fermento Morango 540ml",
+7.49,
+0,
+"7896051166986",
+"https://www.bramilemcasa.com.br/produtos/detalhe/21471/bebida-lactea-itambe-fermento-morango-540ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d37a3fa4-37d8-4db5-b5c8-9ca73b399cb0.jpg",
 "",
 "Mercearia"
 ],
@@ -28597,17 +28597,6 @@
 "Mercearia"
 ],
 [
-"21356",
-"Gelatina Sol Amora 20g",
-2.19,
-0,
-"7896005210604",
-"https://www.bramilemcasa.com.br/produtos/detalhe/21356/gelatina-sol-amora-20g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/af01ed2a-10b9-4633-8230-d006e4275953.jpg",
-"",
-"Mercearia"
-],
-[
 "21452",
 "Gelatina Sol Maracuja 20g",
 2.19,
@@ -28615,28 +28604,6 @@
 "7896005210727",
 "https://www.bramilemcasa.com.br/produtos/detalhe/21452/gelatina-sol-maracuja-20g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d0d13ea3-d561-4a67-bf3e-ace06900b031.jpg",
-"",
-"Mercearia"
-],
-[
-"21945",
-"Gelatina Sol Morango 20g",
-2.19,
-0,
-"7896005210741",
-"https://www.bramilemcasa.com.br/produtos/detalhe/21945/gelatina-sol-morango-20g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/818442cb-206a-4133-930f-20eb62a14da3.jpg",
-"",
-"Mercearia"
-],
-[
-"22176",
-"Gelatina Sol Uva 20g",
-2.19,
-0,
-"7896005210789",
-"https://www.bramilemcasa.com.br/produtos/detalhe/22176/gelatina-sol-uva-20g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f30e9a37-cb00-4f4c-afca-eabdf1ee993e.jpg",
 "",
 "Mercearia"
 ],
@@ -28927,17 +28894,6 @@
 "Mercearia"
 ],
 [
-"13831",
-"Bala De Gelatina Fini Amoras 90g",
-8.99,
-0,
-"7898279790431",
-"https://www.bramilemcasa.com.br/produtos/detalhe/13831/bala-de-gelatina-fini-amoras-90g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7a186412-ceac-4ba1-9f46-d2b187a4df4a.jpg",
-"",
-"Mercearia"
-],
-[
 "13834",
 "Bala Fini Gelatina Bananas 90g",
 8.99,
@@ -29033,28 +28989,6 @@
 "7898591459214",
 "https://www.bramilemcasa.com.br/produtos/detalhe/27468/bala-gelatina-fini-sorvetinho-80g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a3801f26-d35a-4324-ac18-ada6d3fefe0e.jpg",
-"",
-"Mercearia"
-],
-[
-"27478",
-"Bala Gelatina Fini Sapo 80g",
-8.99,
-0,
-"7908228805151",
-"https://www.bramilemcasa.com.br/produtos/detalhe/27478/bala-gelatina-fini-sapo-80g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ada7e544-a0dd-45e2-b215-ed26b8912409.jpg",
-"",
-"Mercearia"
-],
-[
-"27958",
-"Bala Gelatina Fini Polvo 80g",
-8.99,
-0,
-"7908228805120",
-"https://www.bramilemcasa.com.br/produtos/detalhe/27958/bala-gelatina-fini-polvo-80g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e6edb0e4-cb15-4660-9f96-ff9159c59af7.jpg",
 "",
 "Mercearia"
 ],
@@ -29160,8 +29094,8 @@
 [
 "2146",
 "Chocolate Lacta Bis Oreo 100,8g",
+5.99,
 8.98,
-0,
 "7622300989316",
 "https://www.bramilemcasa.com.br/produtos/detalhe/2146/chocolate-lacta-bis-oreo-1008g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4ee31e98-e8db-4a24-8876-4a5c0aab3f86.jpg",
@@ -29171,8 +29105,8 @@
 [
 "2178",
 "Chocolate Lacta Bis Xtra Ao Leite 45gr",
+3.99,
 4.88,
-0,
 "7622300988470",
 "https://www.bramilemcasa.com.br/produtos/detalhe/2178/chocolate-lacta-bis-xtra-ao-leite-45gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bf5fb868-ee8f-4c52-8e15-1619867c623d.jpg",
@@ -29182,8 +29116,8 @@
 [
 "2736",
 "Chocolate Lacta Bis Xtra Oreo Branco 45g",
+3.99,
 4.88,
-0,
 "7622300988517",
 "https://www.bramilemcasa.com.br/produtos/detalhe/2736/chocolate-lacta-bis-xtra-oreo-branco-45g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d5948eb8-74ea-454d-a3c2-5c37a8c8c131.jpg",
@@ -29215,8 +29149,8 @@
 [
 "6941",
 "Chocolate Lacta Bis Black 100,8g",
+5.99,
 8.98,
-0,
 "7622210833389",
 "https://www.bramilemcasa.com.br/produtos/detalhe/6941/chocolate-lacta-bis-black-1008g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/51149fbf-6fdf-4b18-836e-bac9edc85f20.jpg",
@@ -29226,8 +29160,8 @@
 [
 "7132",
 "Chocolate Lacta Laka Oreo 80gr",
+8.99,
 10.99,
-0,
 "7622210936707",
 "https://www.bramilemcasa.com.br/produtos/detalhe/7132/chocolate-lacta-laka-oreo-80gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3389ef31-7e64-473e-a921-1fc1aaa54dcf.jpg",
@@ -29468,8 +29402,8 @@
 [
 "18905",
 "Chocolate Lacta Bis Xtra Black 45g",
+3.99,
 4.88,
-0,
 "7622210566409",
 "https://www.bramilemcasa.com.br/produtos/detalhe/18905/chocolate-lacta-bis-xtra-black-45g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9fbaa677-46d6-4bec-bc45-c0b15404e917.jpg",
@@ -29523,8 +29457,8 @@
 [
 "21479",
 "Chocolate Lacta Diamante Negro 80gr",
+8.99,
 10.49,
-0,
 "7622300991500",
 "https://www.bramilemcasa.com.br/produtos/detalhe/21479/chocolate-lacta-diamante-negro-80gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5307f1c3-f6f7-43a5-be63-c5ad978a707b.jpg",
@@ -29589,8 +29523,8 @@
 [
 "22096",
 "Chocolate Lacta Ao Leite 80gr",
+8.99,
 10.99,
-0,
 "7622210673831",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22096/chocolate-lacta-ao-leite-80gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1962396a-404e-434d-9626-d75b609accca.jpg",
@@ -29611,8 +29545,8 @@
 [
 "22207",
 "Chocolate Lacta Laka 80g",
+8.99,
 10.99,
-0,
 "7622210674319",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22207/chocolate-lacta-laka-80g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f5df62b8-e8a4-4b69-892b-e767765eafc5.jpg",
@@ -29622,8 +29556,8 @@
 [
 "22284",
 "Chocolate Lacta Bis Leite 100,8g",
+5.99,
 8.98,
-0,
 "7622210575975",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22284/chocolate-lacta-bis-leite-1008g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/15ecec7b-04a8-4cb8-9407-3c5eee7bf2e7.jpg",
@@ -29633,8 +29567,8 @@
 [
 "22439",
 "Chocolate Lacta Shot 80g",
+8.99,
 10.99,
-0,
 "7622210674395",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22439/chocolate-lacta-shot-80g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/46c7c3f3-aefc-4322-8323-367b3e2c2d2a.jpg",
@@ -29688,8 +29622,8 @@
 [
 "22668",
 "Chocolate Lacta Diamante Negro E Laka 80g",
+8.99,
 10.99,
-0,
 "7622210575630",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22668/chocolate-lacta-diamante-negro-e-laka-80g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/52a49449-f0c0-4a47-93ef-cdff5e83f013.jpg",
@@ -29732,8 +29666,8 @@
 [
 "22961",
 "Chocolate Lacta Amaro 80g",
+8.99,
 10.99,
-0,
 "7622210674432",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22961/chocolate-lacta-amaro-80g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/12136f1d-5d61-4cc0-9065-25f25c3516a1.jpg",
@@ -29765,8 +29699,8 @@
 [
 "23305",
 "Chocolate Lacta Sonho Valsa 98g",
+8.99,
 10.99,
-0,
 "7622210528186",
 "https://www.bramilemcasa.com.br/produtos/detalhe/23305/chocolate-lacta-sonho-valsa-98g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6244feef-4a2b-4fce-9a2c-3240d1da2414.jpg",
@@ -29820,8 +29754,8 @@
 [
 "23353",
 "Chocolate Lacta Ouro Branco 98g",
+8.99,
 10.99,
-0,
 "7622210528216",
 "https://www.bramilemcasa.com.br/produtos/detalhe/23353/chocolate-lacta-ouro-branco-98g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/07a0ea0d-29f7-4464-a493-32b4a81b3b26.jpg",
@@ -29864,8 +29798,8 @@
 [
 "23401",
 "Chocolate Lacta Bis Branco 100,8g",
+5.99,
 8.98,
-0,
 "7622210575999",
 "https://www.bramilemcasa.com.br/produtos/detalhe/23401/chocolate-lacta-bis-branco-1008g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/546a42aa-b57b-4986-a81d-709b48896b39.jpg",
@@ -30106,8 +30040,8 @@
 [
 "25371",
 "Chocolate Lacta Bis Limão 100,8gr",
+5.99,
 8.98,
-0,
 "7622210535016",
 "https://www.bramilemcasa.com.br/produtos/detalhe/25371/chocolate-lacta-bis-limao-1008gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fd85679c-e441-4306-a8f7-291527744c8a.jpg",
@@ -30117,8 +30051,8 @@
 [
 "25523",
 "Chocolate Lacta Bis Xtra Branco 45gr",
+3.99,
 4.88,
-0,
 "7622210534576",
 "https://www.bramilemcasa.com.br/produtos/detalhe/25523/chocolate-lacta-bis-xtra-branco-45gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8b4a0391-fcaf-471b-bf28-4805a3478568.jpg",
@@ -30227,8 +30161,8 @@
 [
 "28083",
 "Chocolate Lacta Rech 104gr Laka E Caramelo",
+8.99,
 11.99,
-0,
 "7622202288937",
 "https://www.bramilemcasa.com.br/produtos/detalhe/28083/chocolate-lacta-rech-104gr-laka-e-caramelo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dd2ca371-1265-45e3-9ee6-9e46f34cc5c2.jpg",
@@ -30249,8 +30183,8 @@
 [
 "28086",
 "Chocolate Lacta Rech 104gr Ao Leite E Caramelo",
+8.99,
 11.99,
-0,
 "7622202288913",
 "https://www.bramilemcasa.com.br/produtos/detalhe/28086/chocolate-lacta-rech-104gr-ao-leite-e-caramelo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b20d1fa2-6a47-4305-a7a5-8b0d9a0ff41c.jpg",
@@ -30293,8 +30227,8 @@
 [
 "29500",
 "Chocolate Lacta Oreo 90gr",
+8.99,
 10.99,
-0,
 "7622210567567",
 "https://www.bramilemcasa.com.br/produtos/detalhe/29500/chocolate-lacta-oreo-90gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ea9972a6-3151-43c4-83ea-5b7ceee233f0.jpg",
@@ -30491,8 +30425,8 @@
 [
 "33569",
 "Chocolate Branco Lacta Shot 80g",
+8.99,
 10.49,
-0,
 "7622202868559",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33569/chocolate-branco-lacta-shot-80g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1fbb5687-2bf2-4c37-8f87-e4e5bf1f2c12.jpg",
@@ -30502,8 +30436,8 @@
 [
 "33967",
 "Chocolate Lacta 80gr Ao Leite Cookies Oreo",
+8.99,
 10.99,
-0,
 "7622202868641",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33967/chocolate-lacta-80gr-ao-leite-cookies-oreo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2dca024c-b070-41ab-8ba7-cd655db56f41.jpg",
@@ -31534,17 +31468,6 @@
 "Mercearia"
 ],
 [
-"28981",
-"Almondega Perdigao Montana 500gr",
-19.99,
-0,
-"7891515641559",
-"https://www.bramilemcasa.com.br/produtos/detalhe/28981/almondega-perdigao-montana-500gr",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/92cd0511-ce2a-4524-af56-b1c67dff6b77.jpg",
-"",
-"Mercearia"
-],
-[
 "28982",
 "Kibe Perdigao Montana 500gr",
 21.9,
@@ -31745,7 +31668,7 @@
 [
 "101",
 "Leite Condensado Integral Moça Tradicional Nestlé Lata 395g",
-12.98,
+11.99,
 0,
 "7891000100103",
 "https://www.bramilemcasa.com.br/produtos/detalhe/101/leite-condensado-integral-moca-tradicional-nestle-lata-395g",
@@ -32102,17 +32025,6 @@
 "7896183202194",
 "https://www.bramilemcasa.com.br/produtos/detalhe/14507/leite-quata-desnatado-1l",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/081abc94-edfd-4c8e-9f1b-20935a086efb.jpg",
-"",
-"Laticínios"
-],
-[
-"14508",
-"Leite Quata Integral 1l",
-5.79,
-0,
-"7896183202187",
-"https://www.bramilemcasa.com.br/produtos/detalhe/14508/leite-quata-integral-1l",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e0035997-b5be-4691-9c69-04de7dbda3c9.jpg",
 "",
 "Laticínios"
 ],
@@ -32568,17 +32480,6 @@
 "Laticínios"
 ],
 [
-"30140",
-"Leite Fermentado Itambe Tradicional 1150ml",
-20.99,
-0,
-"7896051166238",
-"https://www.bramilemcasa.com.br/produtos/detalhe/30140/leite-fermentado-itambe-tradicional-1150ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3f59ecb8-36d6-442a-84ae-240d4b7cdb7d.jpg",
-"",
-"Laticínios"
-],
-[
 "30604",
 "Leite Popiracanjuba Instantaneo Desnatado 300gr",
 24.9,
@@ -32949,6 +32850,17 @@
 "7898101630744",
 "https://www.bramilemcasa.com.br/produtos/detalhe/22245/creme-de-leite-larisol-fresco-490gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b5f499c6-6033-4861-b22d-da41ad6773c8.jpg",
+"",
+"Laticínios"
+],
+[
+"24155",
+"Leite.ferment.itambe Uva 480g",
+9.99,
+0,
+"7896051165996",
+"https://www.bramilemcasa.com.br/produtos/detalhe/24155/leitefermentitambe-uva-480g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3f466767-3bea-439c-8a62-2436cdef191c.jpg",
 "",
 "Laticínios"
 ],
@@ -34643,6 +34555,17 @@
 "7896051166757",
 "https://www.bramilemcasa.com.br/produtos/detalhe/28427/creme-de-ricota-itambe-tradicional-200g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d5025d12-b972-4317-8a44-6d1d8056a57e.jpg",
+"",
+"Laticínios"
+],
+[
+"28433",
+"Creme De Ricota Itambe Light 200g",
+10.99,
+0,
+"7896051168010",
+"https://www.bramilemcasa.com.br/produtos/detalhe/28433/creme-de-ricota-itambe-light-200g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/41210db6-a38b-4499-bc4c-bd89a975cc4a.jpg",
 "",
 "Laticínios"
 ],
@@ -37155,28 +37078,6 @@
 "Laticínios"
 ],
 [
-"10559",
-"Steak De Frango Seara Sabor Queijo 100g",
-2.59,
-0,
-"7894904081639",
-"https://www.bramilemcasa.com.br/produtos/detalhe/10559/steak-de-frango-seara-sabor-queijo-100g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3bfa5b99-fa83-483e-bcc7-141eec45d0f8.jpg",
-"",
-"Laticínios"
-],
-[
-"10692",
-"Big Chicken Perdigao Com Queijo 1kg",
-33.9,
-0,
-"7891515791179",
-"https://www.bramilemcasa.com.br/produtos/detalhe/10692/big-chicken-perdigao-com-queijo-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/515bc8e1-6bd7-4d64-a630-849a2837faee.jpg",
-"",
-"Laticínios"
-],
-[
 "14271",
 "Torradinha Parati Flay Gourmet Queijo 40g",
 3.99,
@@ -37430,17 +37331,6 @@
 "Laticínios"
 ],
 [
-"5779",
-"Sanduiche Hot Hit Seara Bacon E Cheddar 145g",
-9.99,
-0,
-"7894904215942",
-"https://www.bramilemcasa.com.br/produtos/detalhe/5779/sanduiche-hot-hit-seara-bacon-e-cheddar-145g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/29a709c4-66a5-4178-a26b-c115c4115340.jpg",
-"",
-"Laticínios"
-],
-[
 "5979",
 "Lasanha Perdigao Calabresa 600gr",
 15.9,
@@ -37639,6 +37529,17 @@
 "Laticínios"
 ],
 [
+"18990",
+"Centro Mesa Vitazza California 2200 Unidade",
+17.99,
+0,
+"7898964200146",
+"https://www.bramilemcasa.com.br/produtos/detalhe/18990/centro-mesa-vitazza-california-2200-unidade",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4c95e591-4806-4e14-9a79-7de741647bd2.jpg",
+"",
+"Laticínios"
+],
+[
 "19778",
 "Mac Cheese Cheddar 300g",
 11.99,
@@ -37778,6 +37679,17 @@
 "7891515639433",
 "https://www.bramilemcasa.com.br/produtos/detalhe/28525/feijoada-perdigao-meu-menu-300g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8f82be37-4deb-4d93-be10-4c9ab6f62687.jpg",
+"",
+"Laticínios"
+],
+[
+"29113",
+"Prato Fundo Nadir Jasmin 23,5cm",
+13.99,
+0,
+"7891155070184",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29113/prato-fundo-nadir-jasmin-235cm",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/610b7d94-a125-4430-a345-4a9588bb4639.jpg",
 "",
 "Laticínios"
 ],
@@ -38706,6 +38618,17 @@
 "Laticínios"
 ],
 [
+"4632",
+"Iogurte Liquido Itambe Vitamina 1150ml",
+18.99,
+0,
+"7896051124030",
+"https://www.bramilemcasa.com.br/produtos/detalhe/4632/iogurte-liquido-itambe-vitamina-1150ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ace058e5-e63b-4a9f-8d5e-a0f6d899d9a6.jpg",
+"",
+"Laticínios"
+],
+[
 "4769",
 "Iogurte Grego Batavo Morango Pense Zero 100g",
 4.29,
@@ -38724,6 +38647,28 @@
 "7891097000270",
 "https://www.bramilemcasa.com.br/produtos/detalhe/4779/iogurte-grego-batavo-tradicional-100g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f7335972-c0b2-11e7-a6aa-063e6e4e9f3a.jpg",
+"",
+"Laticínios"
+],
+[
+"5185",
+"Iogurte Liquido Itambe Coco 1150ml",
+18.99,
+0,
+"7896051124054",
+"https://www.bramilemcasa.com.br/produtos/detalhe/5185/iogurte-liquido-itambe-coco-1150ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2093d6e8-39ac-4266-8056-3d6bcd926f50.jpg",
+"",
+"Laticínios"
+],
+[
+"5226",
+"Iogurte Liquido Itambe Morango 1150ml",
+18.99,
+0,
+"7896051124047",
+"https://www.bramilemcasa.com.br/produtos/detalhe/5226/iogurte-liquido-itambe-morango-1150ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a20c5a7a-17f0-4cb4-9ac5-bbc54a566b3f.jpg",
 "",
 "Laticínios"
 ],
@@ -38757,17 +38702,6 @@
 "7891000241615",
 "https://www.bramilemcasa.com.br/produtos/detalhe/6310/iogurte-grego-nestle-morango-360g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/24bc566a-172c-4ae9-a1f9-bf1209bf7f4c.jpg",
-"",
-"Laticínios"
-],
-[
-"6326",
-"Iogurte Batavo Pedaços Morango Parcialmente Zero 100g",
-4.29,
-0,
-"7891097000775",
-"https://www.bramilemcasa.com.br/produtos/detalhe/6326/iogurte-batavo-pedacos-morango-parcialmente-zero-100g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dbe9276c-50c4-4751-baf6-a4907a2bfc87.jpg",
 "",
 "Laticínios"
 ],
@@ -38812,6 +38746,17 @@
 "7891097103780",
 "https://www.bramilemcasa.com.br/produtos/detalhe/6677/iogurte-batavo-pedaco-morango-100g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f925bf17-c0b2-11e7-a6aa-063e6e4e9f3a.jpg",
+"",
+"Laticínios"
+],
+[
+"6683",
+"Iogurte Itambe Natural Milk Integral Pote 450g",
+13.99,
+0,
+"7896051164609",
+"https://www.bramilemcasa.com.br/produtos/detalhe/6683/iogurte-itambe-natural-milk-integral-pote-450g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/800d98d4-b964-4161-9b51-03d88cf9d3f3.jpg",
 "",
 "Laticínios"
 ],
@@ -39443,6 +39388,17 @@
 "Laticínios"
 ],
 [
+"23803",
+"Iogurte Itambe Liquido Zero Batido 1150l",
+19.99,
+0,
+"7896051166870",
+"https://www.bramilemcasa.com.br/produtos/detalhe/23803/iogurte-itambe-liquido-zero-batido-1150l",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3c727326-5a3a-476d-a84c-82500cdfc4c9.jpg",
+"",
+"Laticínios"
+],
+[
 "23835",
 "Iogurte Batavo Probio2 Morango 510g",
 16.99,
@@ -39648,6 +39604,28 @@
 "7896051166863",
 "https://www.bramilemcasa.com.br/produtos/detalhe/27099/iogurte-liquido-itambe-zero-batido-170gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6a55bccc-f0bb-4e4f-abfb-0bae833241ab.jpg",
+"",
+"Laticínios"
+],
+[
+"27103",
+"Iogurte Itambe Morango Confete 120g",
+5.49,
+0,
+"7896051167433",
+"https://www.bramilemcasa.com.br/produtos/detalhe/27103/iogurte-itambe-morango-confete-120g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/67400c9d-c3ae-4750-8d67-c5f1751d9f29.jpg",
+"",
+"Laticínios"
+],
+[
+"27105",
+"Iogurte Liquido Itambe Zero Mamao 1150g",
+19.99,
+0,
+"7896051166559",
+"https://www.bramilemcasa.com.br/produtos/detalhe/27105/iogurte-liquido-itambe-zero-mamao-1150g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9fb8dcec-4b71-431f-9135-56f34b5d2369.jpg",
 "",
 "Laticínios"
 ],
@@ -39993,6 +39971,28 @@
 "Laticínios"
 ],
 [
+"34278",
+"Iogurte Liquido Itambe 1150ml Maracuja",
+18.99,
+0,
+"7896051166313",
+"https://www.bramilemcasa.com.br/produtos/detalhe/34278/iogurte-liquido-itambe-1150ml-maracuja",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a15ef715-93fe-4967-970a-ab8c22387adf.jpg",
+"",
+"Laticínios"
+],
+[
+"34279",
+"Iogurte Liquido Itambe Frutas Vermelhas 1150ml",
+18.99,
+0,
+"7896051166269",
+"https://www.bramilemcasa.com.br/produtos/detalhe/34279/iogurte-liquido-itambe-frutas-vermelhas-1150ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cdb0a5e6-882c-4dd7-b88c-1078543131c5.jpg",
+"",
+"Laticínios"
+],
+[
 "34333",
 "Iogurte Natural Danone Desnatado 340g",
 9.99,
@@ -40301,6 +40301,17 @@
 "Laticínios"
 ],
 [
+"27102",
+"Bebida Lactea Itambe Whey Capuccino 250ml",
+8.49,
+0,
+"7896051168256",
+"https://www.bramilemcasa.com.br/produtos/detalhe/27102/bebida-lactea-itambe-whey-capuccino-250ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a7478eb1-ae4e-4b9b-9f45-c7e704e942b3.jpg",
+"",
+"Laticínios"
+],
+[
 "27104",
 "Bebida Lactea Itambe Whey Morango 250ml",
 8.49,
@@ -40334,6 +40345,17 @@
 "Laticínios"
 ],
 [
+"27602",
+"Bebida Lactea Nescau Zero Lactose 180ml",
+3.59,
+0,
+"7891000381113",
+"https://www.bramilemcasa.com.br/produtos/detalhe/27602/bebida-lactea-nescau-zero-lactose-180ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/87dbb0b4-ad6a-4116-b811-f8f59860ca2e.jpg",
+"",
+"Laticínios"
+],
+[
 "28208",
 "Iog Liq Itambe Fit Zero Ameixa 170gr",
 4.29,
@@ -40363,6 +40385,17 @@
 "7891025125150",
 "https://www.bramilemcasa.com.br/produtos/detalhe/29459/bebida-lactea-yopro-baunilha-23g-proteina-250ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/087ba9aa-5549-43a4-92e0-080fec8af23e.jpg",
+"",
+"Laticínios"
+],
+[
+"29742",
+"Frappuccino Starbucks Caramelo 280 Ml",
+12.99,
+0,
+"7891000369715",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29742/frappuccino-starbucks-caramelo-280-ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/09e5c82a-27c6-4ec7-9d41-ca070d5de054.jpg",
 "",
 "Laticínios"
 ],
@@ -40699,8 +40732,8 @@
 [
 "9609",
 "Requeijao Polenghi Cremoso Tradicional 200gr",
+8.99,
 10.99,
-0,
 "7891143013193",
 "https://www.bramilemcasa.com.br/produtos/detalhe/9609/requeijao-polenghi-cremoso-tradicional-200gr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/792e6501-3297-4f89-9a11-c41adf0da2a7.jpg",
@@ -40754,8 +40787,8 @@
 [
 "10329",
 "Requeijão Polenghi Cremoso Light 200g",
+8.99,
 10.99,
-0,
 "7891143013919",
 "https://www.bramilemcasa.com.br/produtos/detalhe/10329/requeijao-polenghi-cremoso-light-200g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/14a10236-838d-4f0c-9549-959fe0dca453.jpg",
@@ -41170,17 +41203,6 @@
 "Açougue"
 ],
 [
-"3246",
-"Carne Suina Barriga Com Carne Bandeja 500g",
-11.45,
-0,
-"",
-"https://www.bramilemcasa.com.br/produtos/detalhe/3246/carne-suina-barriga-com-carne-bandeja-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/00997738-8e17-433d-ab18-bec0d8f82a81.jpg",
-"kg",
-"Açougue"
-],
-[
 "353",
 "Carne Suina Carre Congelada Bandeja 500g",
 6.45,
@@ -41214,17 +41236,6 @@
 "Açougue"
 ],
 [
-"3242",
-"Carne Suina Pernil Dianteiro Com Osso Bandeja 1kg",
-12.99,
-20.99,
-"",
-"https://www.bramilemcasa.com.br/produtos/detalhe/3242/carne-suina-pernil-dianteiro-com-osso-bandeja-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4a9c3fc6-aa5f-49f9-a132-279ef128f917.jpg",
-"kg",
-"Açougue"
-],
-[
 "3245",
 "Carne Suina Costelinha 1kg",
 32.9,
@@ -41232,17 +41243,6 @@
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/3245/carne-suina-costelinha-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/08ce6287-180c-463b-b56b-6d5bce3f036d.jpg",
-"kg",
-"Açougue"
-],
-[
-"3249",
-"Carne Suina Toucinho Bandeja 1kg",
-14.99,
-19.99,
-"",
-"https://www.bramilemcasa.com.br/produtos/detalhe/3249/carne-suina-toucinho-bandeja-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/40352544-6367-4c9f-b9c8-cbea4a894feb.jpg",
 "kg",
 "Açougue"
 ],
@@ -41403,8 +41403,8 @@
 [
 "16340",
 "Carne Bovina Entrecote Maturatta Resfriada 1,150kg",
-63.23,
 74.64,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/16340/carne-bovina-entrecote-maturatta-resfriada-1150kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/94779f0c-b0e3-4032-8229-c91c25cd3326.jpg",
@@ -41643,17 +41643,6 @@
 "Açougue"
 ],
 [
-"30494",
-"Carne Suina Lombo Suino Sadia Fatiado 800g",
-19.99,
-0,
-"7891515558628",
-"https://www.bramilemcasa.com.br/produtos/detalhe/30494/carne-suina-lombo-suino-sadia-fatiado-800g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/012ca2f9-9d27-433e-962b-fba4b1818328.jpg",
-"",
-"Açougue"
-],
-[
 "30498",
 "Carne Suina Pernil Sadia Baby 5kg",
 119.95,
@@ -41678,7 +41667,7 @@
 [
 "31037",
 "Carne Bovina Coracao Alcatra Reserva Venda 500g",
-33.45,
+34.95,
 0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/31037/carne-bovina-coracao-alcatra-reserva-venda-500g",
@@ -41744,7 +41733,7 @@
 [
 "31045",
 "Carne Bovina Coxao Mole Reserva Resfriada Venda 500g",
-29.95,
+31.45,
 0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/31045/carne-bovina-coxao-mole-reserva-resfriada-venda-500g",
@@ -41799,7 +41788,7 @@
 [
 "31050",
 "Carne Bovina Contra File Reserva Resfriada Venda 500g",
-34.95,
+37.45,
 0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/31050/carne-bovina-contra-file-reserva-resfriada-venda-500g",
@@ -42061,28 +42050,6 @@
 "Açougue"
 ],
 [
-"29910",
-"Ração Pedigree Adulto 7+ Sabor Carne 100g",
-3.49,
-0,
-"7896029014981",
-"https://www.bramilemcasa.com.br/produtos/detalhe/29910/racao-pedigree-adulto-7-sabor-carne-100g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2bfae58c-9eab-4e78-aeb1-8612d4a801c3.jpg",
-"",
-"Açougue"
-],
-[
-"29924",
-"Racao Gatsy Ad 1kg Carne E Cereais",
-28.99,
-0,
-"7891000321089",
-"https://www.bramilemcasa.com.br/produtos/detalhe/29924/racao-gatsy-ad-1kg-carne-e-cereais",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/96ec5b09-40c7-4aee-93d6-a9fbbd9f9ff7.jpg",
-"",
-"Açougue"
-],
-[
 "29926",
 "Racao Alpo Filhote 1kg Carne Frango Cereais",
 21.99,
@@ -42217,8 +42184,8 @@
 [
 "19933",
 "Frango Moido Lar Congelado 375g",
-7.99,
 8.99,
+0,
 "7896419728863",
 "https://www.bramilemcasa.com.br/produtos/detalhe/19933/frango-moido-lar-congelado-375g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a0a2e7f9-741d-4cf8-90dd-34c9b1172768.jpg",
@@ -42256,6 +42223,28 @@
 "https://www.bramilemcasa.com.br/produtos/detalhe/27606/frango-passarinho-seara-temperado-iqf-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3f4b0e0f-eedb-46c0-a72e-de64723f90bc.jpg",
 "",
+"Açougue"
+],
+[
+"29721",
+"Frango Creave Temperado Resfriado 1kg",
+19.59,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29721/frango-creave-temperado-resfriado-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6c6cb729-9ed6-40d0-8eb3-9fe626b8c6c8.jpg",
+"kg",
+"Açougue"
+],
+[
+"29776",
+"Frango Passarinho Creave Temperado Resfriado 1kg",
+12.99,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/29776/frango-passarinho-creave-temperado-resfriado-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/61d21a4c-1a1f-46b8-b468-f87e8ea5fb70.jpg",
+"kg",
 "Açougue"
 ],
 [
@@ -42424,6 +42413,17 @@
 "Açougue"
 ],
 [
+"6174",
+"Coxa/sobrecoxa Frango Creave Resfriado 1kg",
+12.89,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/6174/coxasobrecoxa-frango-creave-resfriado-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bc390ad8-5421-4b0d-aea0-fec73e93c2ae.jpg",
+"kg",
+"Açougue"
+],
+[
 "7034",
 "Iscas De Frango Sadia Tradicional 300g",
 14.99,
@@ -42492,8 +42492,8 @@
 [
 "8644",
 "Drumet De Frango Congelado Bandeja 1kg",
-11.89,
 14.99,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/8644/drumet-de-frango-congelado-bandeja-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/18669c79-e8e1-4706-bef0-ba3fbd2e7aa4.jpg",
@@ -42613,8 +42613,8 @@
 [
 "12772",
 "Coxa De Frango Levida 1kg",
+11.99,
 13.99,
-0,
 "7898525450058",
 "https://www.bramilemcasa.com.br/produtos/detalhe/12772/coxa-de-frango-levida-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bd0a117a-45a5-49a8-a91b-7656a240f9cc.jpg",
@@ -42745,8 +42745,8 @@
 [
 "14671",
 "Peito De Frango Congelado 1,600kg",
-20.62,
 23.98,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/14671/peito-de-frango-congelado-1600kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/78f16675-3938-4f28-aae3-674e69a4d57e.jpg",
@@ -42776,6 +42776,28 @@
 "Açougue"
 ],
 [
+"15516",
+"File Peito Frango Creave Resfriado 1kg",
+23.89,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/15516/file-peito-frango-creave-resfriado-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/41b72ea8-2df4-4589-a123-46314805704e.jpg",
+"kg",
+"Açougue"
+],
+[
+"15522",
+"Asa Frango Creave Resfriada 1kg",
+14.89,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/15522/asa-frango-creave-resfriada-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/10a20f6b-1e25-4e9e-a975-ab76a4456345.jpg",
+"kg",
+"Açougue"
+],
+[
 "15523",
 "Coracao Frango Creave Resfriada 1kg",
 54.69,
@@ -42794,6 +42816,17 @@
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/15525/pe-frango-creave-resfriada-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6b1ef601-169d-4f13-acb8-315c6c90b0dd.jpg",
+"kg",
+"Açougue"
+],
+[
+"15526",
+"Moela Frango Creave Resfriada 1kg",
+16.89,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/15526/moela-frango-creave-resfriada-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fb730dd9-0590-4d37-8cae-68a567c33416.jpg",
 "kg",
 "Açougue"
 ],
@@ -42897,17 +42930,6 @@
 "Açougue"
 ],
 [
-"23791",
-"Empanado Frango Seara Isca 300g",
-13.99,
-15.9,
-"7894904284726",
-"https://www.bramilemcasa.com.br/produtos/detalhe/23791/empanado-frango-seara-isca-300g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9f5e13aa-25af-4b67-8ca4-5407ed9721f5.jpg",
-"",
-"Açougue"
-],
-[
 "23828",
 "Empanado Frango Seara File A Milanesa 400g",
 19.99,
@@ -42943,8 +42965,8 @@
 [
 "24600",
 "Coxa Frango Seara Congelada Iqf 1kg",
-11.99,
 13.99,
+0,
 "7894904197729",
 "https://www.bramilemcasa.com.br/produtos/detalhe/24600/coxa-frango-seara-congelada-iqf-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3efd7a23-aa38-46b4-9053-f076083a76ae.jpg",
@@ -42998,8 +43020,8 @@
 [
 "25546",
 "Coracao Frango Seara Bandeja 1kg",
-44.9,
 47.9,
+0,
 "7894904015429",
 "https://www.bramilemcasa.com.br/produtos/detalhe/25546/coracao-frango-seara-bandeja-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4792be67-abe6-4c5e-8ace-23d07448382a.jpg",
@@ -43031,8 +43053,8 @@
 [
 "26806",
 "Coxa Frango Seara Bdja 1kg",
-11.99,
 13.99,
+0,
 "7894904015221",
 "https://www.bramilemcasa.com.br/produtos/detalhe/26806/coxa-frango-seara-bdja-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5a0ed769-ee08-45d6-884b-786568b1a780.jpg",
@@ -43058,6 +43080,17 @@
 "7896419730194",
 "https://www.bramilemcasa.com.br/produtos/detalhe/27787/coxinha-asa-frango-lar-temperado-700g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bfac5b63-988d-4542-ad67-5bf97eed1094.jpg",
+"",
+"Açougue"
+],
+[
+"28223",
+"Coxa Frango Seara Dagranja Iqf 1kg",
+14.99,
+0,
+"7894904685653",
+"https://www.bramilemcasa.com.br/produtos/detalhe/28223/coxa-frango-seara-dagranja-iqf-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/146cba03-db65-499b-92af-f0d3ebb45412.jpg",
 "",
 "Açougue"
 ],
@@ -43306,8 +43339,8 @@
 [
 "13281",
 "Coxa, Sobrecoxa E Dorso Congelado 1kg",
-7.69,
 9.99,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/13281/coxa-sobrecoxa-e-dorso-congelado-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ed3caf39-cabe-42b4-b6de-f2864ad49fae.jpg",
@@ -44393,17 +44426,6 @@
 "Peixaria"
 ],
 [
-"27115",
-"File Merluza Seara Iqf 500g",
-32.9,
-0,
-"7894904259106",
-"https://www.bramilemcasa.com.br/produtos/detalhe/27115/file-merluza-seara-iqf-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4a2ba36e-cb22-4135-a38f-f716c08b4fe5.jpg",
-"",
-"Peixaria"
-],
-[
 "16566",
 "Camarao Cinza Inteiro Frescatto Pre-cozido 400g",
 29.9,
@@ -44503,6 +44525,17 @@
 "Peixaria"
 ],
 [
+"21969",
+"Peixe Namorado Fresco 1kg",
+38.9,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/21969/peixe-namorado-fresco-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5432e063-6cc0-45ae-ab2d-4a0bbd949fbf.jpg",
+"kg",
+"Peixaria"
+],
+[
 "23889",
 "File Peixe Polaca Buona Pesca 500g",
 24.9,
@@ -44569,21 +44602,10 @@
 "Hortifruti"
 ],
 [
-"6306",
-"Batata Congelada Prime Fries 2kg",
-26.9,
-0,
-"7898623590038",
-"https://www.bramilemcasa.com.br/produtos/detalhe/6306/batata-congelada-prime-fries-2kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5357af9e-e2ed-47f3-bf68-fb7239f53958.jpg",
-"",
-"Hortifruti"
-],
-[
 "10422",
 "Batata Lavada Grauda 1kg",
-7.99,
 8.99,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/10422/batata-lavada-grauda-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b42fb087-9468-41a5-9c8e-38b79eef5215.jpg",
@@ -44637,8 +44659,8 @@
 [
 "19481",
 "Batata Ondulada Rufles Churrasco 115g",
+11.99,
 15.99,
-0,
 "7892840818142",
 "https://www.bramilemcasa.com.br/produtos/detalhe/19481/batata-ondulada-rufles-churrasco-115g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/99a2d2c6-8649-4102-ab70-3046d9bc3ec0.jpg",
@@ -44708,17 +44730,6 @@
 "7896419730705",
 "https://www.bramilemcasa.com.br/produtos/detalhe/25652/batata-congelada-lar-15-kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/49472e01-2360-4951-b943-b27d1dfba785.jpg",
-"",
-"Hortifruti"
-],
-[
-"25944",
-"Batata Congelada Easychef 2kg",
-26.9,
-0,
-"7896807416099",
-"https://www.bramilemcasa.com.br/produtos/detalhe/25944/batata-congelada-easychef-2kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fcd48a5e-cb51-447b-b4f9-7cd16c0ee739.jpg",
 "",
 "Hortifruti"
 ],
@@ -45022,8 +45033,8 @@
 [
 "3029",
 "Geleia Queensberry De Framboesa Diet 280g",
+24.9,
 28.9,
-0,
 "7896214533013",
 "https://www.bramilemcasa.com.br/produtos/detalhe/3029/geleia-queensberry-de-framboesa-diet-280g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/275296eb-1cd1-4fda-b56d-a83f376b635e.jpg",
@@ -45033,8 +45044,8 @@
 [
 "3077",
 "Geleia Queensberry Damasco Diet 280g",
+24.9,
 28.9,
-0,
 "7896214533051",
 "https://www.bramilemcasa.com.br/produtos/detalhe/3077/geleia-queensberry-damasco-diet-280g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ba07eadc-a591-4c53-ba8e-14c8ce8db3d6.jpg",
@@ -45583,8 +45594,8 @@
 [
 "14421",
 "Geleia Queensberry De Morango Diet 280g",
+24.9,
 28.9,
-0,
 "7896214533006",
 "https://www.bramilemcasa.com.br/produtos/detalhe/14421/geleia-queensberry-de-morango-diet-280g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/48e2c350-b3e7-428a-aed5-176d0c04ae54.jpg",
@@ -46342,8 +46353,8 @@
 [
 "33303",
 "Geleia Dans 250gr Morango",
+15.9,
 17.99,
-0,
 "7897292800295",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33303/geleia-dans-250gr-morango",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9641a30f-a5ca-461a-9ae7-28412c77e787.jpg",
@@ -46353,8 +46364,8 @@
 [
 "33304",
 "Geleia Dans 250gr Abacaxi",
+15.9,
 17.99,
-0,
 "7897292800332",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33304/geleia-dans-250gr-abacaxi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/15dcaa84-47a7-4689-885c-5590053e7890.jpg",
@@ -46364,8 +46375,8 @@
 [
 "33306",
 "Geleia Dans 250gr Uva",
+15.9,
 17.99,
-0,
 "7897292800288",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33306/geleia-dans-250gr-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fdc0c59c-da4c-44ba-b861-911b7a79438c.jpg",
@@ -46375,8 +46386,8 @@
 [
 "33307",
 "Geleia Dans 250gr Goiaba",
+15.9,
 17.99,
-0,
 "7897292800189",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33307/geleia-dans-250gr-goiaba",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/15a612c1-0efa-40b1-b3f3-bd4e37075494.jpg",
@@ -46386,8 +46397,8 @@
 [
 "33308",
 "Geleia Dans 250gr Damasco",
+15.9,
 17.99,
-0,
 "7897292800301",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33308/geleia-dans-250gr-damasco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/df7fa18f-5983-41cb-af52-dd0ac668771e.jpg",
@@ -46397,8 +46408,8 @@
 [
 "33311",
 "Geleia Dans 250gr Amora",
+15.9,
 17.99,
-0,
 "7897292800448",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33311/geleia-dans-250gr-amora",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/11ead717-1839-4883-9f45-48ebe051721a.jpg",
@@ -46408,8 +46419,8 @@
 [
 "33314",
 "Geleia Dans 250gr Ameixa",
+15.9,
 17.99,
-0,
 "7897292800325",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33314/geleia-dans-250gr-ameixa",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6ea4d149-fe04-48a7-bee5-3633eaa57d6e.jpg",
@@ -46419,8 +46430,8 @@
 [
 "33315",
 "Geleia Dans 250gr Laranja",
+15.9,
 17.99,
-0,
 "7897292800318",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33315/geleia-dans-250gr-laranja",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aea1385f-8b6c-44bc-9594-10267e33c85a.jpg",
@@ -46430,8 +46441,8 @@
 [
 "33317",
 "Geleia Dans 250gr Framboesa",
+15.9,
 17.99,
-0,
 "7897292800264",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33317/geleia-dans-250gr-framboesa",
 "",
@@ -46463,8 +46474,8 @@
 [
 "33534",
 "Geleia Queensberry Frutas Vermelhas Diet 280g",
+24.9,
 28.9,
-0,
 "7896214533075",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33534/geleia-queensberry-frutas-vermelhas-diet-280g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e5972b80-e393-48af-b694-ee11f7962beb.jpg",
@@ -46914,8 +46925,8 @@
 [
 "62",
 "Alho Granel Bandeja 250g",
-3.75,
 6.23,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/62/alho-granel-bandeja-250g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/be0cd189-1e5d-4f58-aef5-8a65aff62002.jpg",
@@ -47299,8 +47310,8 @@
 [
 "14759",
 "Banana Dagua Bandeja 800g",
-3.19,
 4.79,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/14759/banana-dagua-bandeja-800g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/09081641-89a0-41d1-940e-917f03c01975.jpg",
@@ -47365,8 +47376,8 @@
 [
 "12520",
 "Laranja Pera Bandeja 1kg",
-3.99,
 5.99,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/12520/laranja-pera-bandeja-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9fab09cd-1e65-43c3-a5bc-576516b1708f.jpg",
@@ -47992,22 +48003,11 @@
 [
 "2997",
 "Maçã Gala Bandeja 600g",
-5.99,
 9.59,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/2997/maca-gala-bandeja-600g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8b5af539-41a7-42fc-8cb2-d1a47d47a430.jpg",
-"kg",
-"Hortifruti"
-],
-[
-"12195",
-"Maçã Fuji 600g",
-5.99,
-9.59,
-"",
-"https://www.bramilemcasa.com.br/produtos/detalhe/12195/maca-fuji-600g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5ce2e182-568b-4397-abe5-ec88eddaa182.jpg",
 "kg",
 "Hortifruti"
 ],
@@ -48322,8 +48322,8 @@
 [
 "14799",
 "Limao Tahiti Bandeja 500g (aproximadamente 6 Unids)",
-2.5,
 6.0,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/14799/limao-tahiti-bandeja-500g-aproximadamente-6-unids",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/de80f0c3-a18b-410b-a791-3f1df2b4cb3d.jpg",
@@ -48591,6 +48591,17 @@
 "7891098041074",
 "https://www.bramilemcasa.com.br/produtos/detalhe/15714/cha-limao-leao-ice-tea-pet-zero-450ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/79c8e191-f5b6-4d86-9c41-66b2008d3bf8.jpg",
+"",
+"Hortifruti"
+],
+[
+"16499",
+"Cha Twinings Limao E Gengibre 10g",
+24.99,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/16499/cha-twinings-limao-e-gengibre-10g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d934e391-8deb-44a2-8a0b-25b429978571.jpg",
 "",
 "Hortifruti"
 ],
@@ -49246,8 +49257,8 @@
 [
 "12391",
 "Melância Bandeja 2kg (aproximadamente 1 Unid)",
-7.98,
 9.98,
+0,
 "",
 "https://www.bramilemcasa.com.br/produtos/detalhe/12391/melancia-bandeja-2kg-aproximadamente-1-unid",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5a216a31-4f37-44d5-bbd5-b6efb259f721.jpg",
@@ -53292,17 +53303,6 @@
 "Bebidas"
 ],
 [
-"21501",
-"Refresco Fresh Caju 15g",
-1.69,
-0,
-"7622210569912",
-"https://www.bramilemcasa.com.br/produtos/detalhe/21501/refresco-fresh-caju-15g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/918b4117-f2cd-4b64-9d9c-0ed4bf07b267.jpg",
-"",
-"Bebidas"
-],
-[
 "21575",
 "Nectar Almond Breeze Amendoa Zero 1l",
 19.99,
@@ -53321,17 +53321,6 @@
 "7622210571724",
 "https://www.bramilemcasa.com.br/produtos/detalhe/21932/refresco-tang-morango-18g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8918b3c7-335f-49ad-8f72-97edf8a7052b.jpg",
-"",
-"Bebidas"
-],
-[
-"22014",
-"Refresco Fresh Morango 15g",
-1.69,
-0,
-"7622210569820",
-"https://www.bramilemcasa.com.br/produtos/detalhe/22014/refresco-fresh-morango-15g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/86fb1a36-5d3c-44c2-a805-53223da616fb.jpg",
 "",
 "Bebidas"
 ],
@@ -54260,17 +54249,6 @@
 "Bebidas"
 ],
 [
-"22044",
-"Agua Sanitaria Triex Branca 5l",
-18.99,
-0,
-"7896527702670",
-"https://www.bramilemcasa.com.br/produtos/detalhe/22044/agua-sanitaria-triex-branca-5l",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a01a40fb-bd14-48d6-b7a6-0c2812ae6fbc.jpg",
-"",
-"Bebidas"
-],
-[
 "25025",
 "Agua Coco Kero Coco 200ml",
 3.99,
@@ -54322,17 +54300,6 @@
 "7898293100070",
 "https://www.bramilemcasa.com.br/produtos/detalhe/25422/agua-sanitaria-pro-water-5l",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ef150995-34ca-4b98-b113-9f5886851ccc.jpg",
-"",
-"Bebidas"
-],
-[
-"29899",
-"Agua Micelar Monange Acido Hialuronico 200ml",
-35.99,
-0,
-"7896235354345",
-"https://www.bramilemcasa.com.br/produtos/detalhe/29899/agua-micelar-monange-acido-hialuronico-200ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bdeece00-1d34-4aeb-b91c-76b10094b08e.jpg",
 "",
 "Bebidas"
 ],
@@ -54458,6 +54425,17 @@
 "Limpeza"
 ],
 [
+"9041",
+"Sabão Pastoso Barra 500g",
+7.99,
+0,
+"7897510301481",
+"https://www.bramilemcasa.com.br/produtos/detalhe/9041/sabao-pastoso-barra-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c0dfe3dc-c0b8-11e7-a6aa-063e6e4e9f3a.jpg",
+"",
+"Limpeza"
+],
+[
 "9165",
 "Sabao De Coco Ruth Pasta Care 500g",
 12.99,
@@ -54465,6 +54443,28 @@
 "7896060401467",
 "https://www.bramilemcasa.com.br/produtos/detalhe/9165/sabao-de-coco-ruth-pasta-care-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/78f2035f-4183-4d29-8d06-3950d06a2e8e.jpg",
+"",
+"Limpeza"
+],
+[
+"10859",
+"Sabao De Coco Barra Pastoso 500g",
+7.99,
+0,
+"7897510300101",
+"https://www.bramilemcasa.com.br/produtos/detalhe/10859/sabao-de-coco-barra-pastoso-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bc9609fd-c0b8-11e7-a6aa-063e6e4e9f3a.jpg",
+"",
+"Limpeza"
+],
+[
+"10860",
+"Sabao De Coco Barra 100g",
+2.98,
+0,
+"",
+"https://www.bramilemcasa.com.br/produtos/detalhe/10860/sabao-de-coco-barra-100g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bc6ff7f5-c0b8-11e7-a6aa-063e6e4e9f3a.jpg",
 "",
 "Limpeza"
 ],
@@ -55580,17 +55580,6 @@
 "Limpeza"
 ],
 [
-"7739",
-"Adocante Liquido Adocyl Sucralose 80ml",
-10.99,
-0,
-"7896094914070",
-"https://www.bramilemcasa.com.br/produtos/detalhe/7739/adocante-liquido-adocyl-sucralose-80ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/390b7220-3906-4993-bd05-02a799c3ec2f.jpg",
-"",
-"Limpeza"
-],
-[
 "7777",
 "Adocante Liquido Adocyl Stevia 80ml",
 13.49,
@@ -55690,17 +55679,6 @@
 "Limpeza"
 ],
 [
-"17208",
-"Adocante Liquido Zero Cal Sucralose 50% Desconto 2x100ml",
-28.9,
-0,
-"7896094912779",
-"https://www.bramilemcasa.com.br/produtos/detalhe/17208/adocante-liquido-zero-cal-sucralose-50-desconto-2x100ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/656d750c-2acc-46dd-81ba-3a094e45eb16.jpg",
-"",
-"Limpeza"
-],
-[
 "17757",
 "Adocante Liquido Zero Stevia 2x80ml",
 24.9,
@@ -55719,17 +55697,6 @@
 "7891035024252",
 "https://www.bramilemcasa.com.br/produtos/detalhe/17761/inseticida-sbp-eletrico-liquido-refil-3x35ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b6ea6ba1-2612-421d-9a8a-74b7dc25b8ee.jpg",
-"",
-"Limpeza"
-],
-[
-"18079",
-"Sabonete Palmolive Liquido Jasmine Para As Maos Cacau 900ml",
-24.99,
-0,
-"7509546666808",
-"https://www.bramilemcasa.com.br/produtos/detalhe/18079/sabonete-palmolive-liquido-jasmine-para-as-maos-cacau-900ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/63fd96f2-caaa-4bdf-80d0-f00fe4f380f5.jpg",
 "",
 "Limpeza"
 ],
@@ -55763,17 +55730,6 @@
 "7896018700338",
 "https://www.bramilemcasa.com.br/produtos/detalhe/20974/sabonete-huggies-liquido-extra-suave-200ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a595051a-3304-4ef0-9072-25ea80dcd0fb.jpg",
-"",
-"Limpeza"
-],
-[
-"21325",
-"Sabonete Sensus Liquido Hidrate 440ml",
-12.99,
-0,
-"7896012102954",
-"https://www.bramilemcasa.com.br/produtos/detalhe/21325/sabonete-sensus-liquido-hidrate-440ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/60c248af-d31a-4ebe-b46f-1f94d4f2bf5d.jpg",
 "",
 "Limpeza"
 ],
@@ -56456,17 +56412,6 @@
 "7896098909850",
 "https://www.bramilemcasa.com.br/produtos/detalhe/27906/lava-roupas-tixan-primavera-sache-24kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dba852c6-097c-40d1-a416-7b76fff7ba64.jpg",
-"",
-"Limpeza"
-],
-[
-"28508",
-"Lava Roupas Tixan Ype Maciez 2,2kg",
-25.9,
-0,
-"7896098903933",
-"https://www.bramilemcasa.com.br/produtos/detalhe/28508/lava-roupas-tixan-ype-maciez-22kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/70916775-8ac9-4500-a89d-7bf0d03b00f2.jpg",
 "",
 "Limpeza"
 ],
@@ -58095,17 +58040,6 @@
 "7896056401044",
 "https://www.bramilemcasa.com.br/produtos/detalhe/10233/desinfetante-urca-pinho-2l",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/46d038a4-8bcb-4eaf-92c2-0667c8d79df4.jpg",
-"",
-"Limpeza"
-],
-[
-"10234",
-"Desinfetante Urca Eucalipto 2l",
-7.99,
-0,
-"7896056401051",
-"https://www.bramilemcasa.com.br/produtos/detalhe/10234/desinfetante-urca-eucalipto-2l",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b43dc86c-3944-4499-b4e7-7935bd0d7e1e.jpg",
 "",
 "Limpeza"
 ],
@@ -59859,6 +59793,17 @@
 "Limpeza"
 ],
 [
+"19271",
+"Removedor Faisca Legitimo Flower 500ml",
+22.99,
+0,
+"7897510301795",
+"https://www.bramilemcasa.com.br/produtos/detalhe/19271/removedor-faisca-legitimo-flower-500ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/07c62389-7559-4924-9eec-013d41797ccc.jpg",
+"",
+"Limpeza"
+],
+[
 "21018",
 "Limpador Ype Perfumado Jardim Secreto 1l",
 8.99,
@@ -60904,17 +60849,6 @@
 "Limpeza"
 ],
 [
-"11810",
-"Esponja De Aco Limppano Inox",
-9.99,
-0,
-"7896021623679",
-"https://www.bramilemcasa.com.br/produtos/detalhe/11810/esponja-de-aco-limppano-inox",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/40dd18f7-c3fe-45d9-8fe3-4b1bd9a17955.jpg",
-"",
-"Limpeza"
-],
-[
 "13886",
 "Esponja Bettanin Esfrebom Leve 4 Pague 3",
 10.99,
@@ -61049,7 +60983,7 @@
 [
 "33187",
 "Esponja 3m Scoth Brite Limpeza Pesada Edição Especial",
-5.99,
+4.99,
 0,
 "7891040370122",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33187/esponja-3m-scoth-brite-limpeza-pesada-edicao-especial",
@@ -62781,17 +62715,6 @@
 "7509546653143",
 "https://www.bramilemcasa.com.br/produtos/detalhe/17297/escova-dental-colgate-media-colors-limpeza-efetiva-com-5un",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f4d579b4-6090-49bd-8d5c-464338a1a867.jpg",
-"",
-"Higiene"
-],
-[
-"17706",
-"Escova Dental Jade 742 Pro Slim Macia Com 2un",
-16.99,
-0,
-"7897217403921",
-"https://www.bramilemcasa.com.br/produtos/detalhe/17706/escova-dental-jade-742-pro-slim-macia-com-2un",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/60fdd3af-368b-4dd6-838e-6200f2bcfd6b.jpg",
 "",
 "Higiene"
 ],
@@ -66976,6 +66899,28 @@
 "Higiene"
 ],
 [
+"3208",
+"Desodorante Aerosol Active Emot 150ml",
+17.99,
+0,
+"7791293032443",
+"https://www.bramilemcasa.com.br/produtos/detalhe/3208/desodorante-aerosol-active-emot-150ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1b5e4aa4-6adb-49b7-88b1-a60a1208f3d8.jpg",
+"",
+"Higiene"
+],
+[
+"3247",
+"Desodorante Rexona Aerosol Sem Perfume 150ml",
+17.99,
+0,
+"7791293032368",
+"https://www.bramilemcasa.com.br/produtos/detalhe/3247/desodorante-rexona-aerosol-sem-perfume-150ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/66ec9ee4-0e5f-455d-a200-6ba0c0622e9c.jpg",
+"",
+"Higiene"
+],
+[
 "3282",
 "Desodorante Rexona Aerosol Cotton Dry 150g",
 17.99,
@@ -68116,17 +68061,6 @@
 "7891035524271",
 "https://www.bramilemcasa.com.br/produtos/detalhe/3397/desodorante-sanitario-harpic-pinho-pedra-20g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5ae40d31-a47d-405f-b5e1-3ea30684fd11.jpg",
-"",
-"Higiene"
-],
-[
-"23896",
-"Desodorante Sanitario Harpic 50% Na 2ªunidade Com 2 Un",
-5.99,
-0,
-"7891035002359",
-"https://www.bramilemcasa.com.br/produtos/detalhe/23896/desodorante-sanitario-harpic-50-na-2ªunidade-com-2-un",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e6c92c9e-1293-4a6e-bd01-a19bc0fbefb2.jpg",
 "",
 "Higiene"
 ],
@@ -70507,28 +70441,6 @@
 "Baby"
 ],
 [
-"29891",
-"Bifinhos Keldog 60gr Churrasco",
-4.49,
-0,
-"7896273809418",
-"https://www.bramilemcasa.com.br/produtos/detalhe/29891/bifinhos-keldog-60gr-churrasco",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a00ea968-9574-41f1-aefd-e182c40d6d6a.jpg",
-"",
-"Baby"
-],
-[
-"29896",
-"Bifinho Keldog Ancho Angus 60g",
-6.49,
-0,
-"7896273809265",
-"https://www.bramilemcasa.com.br/produtos/detalhe/29896/bifinho-keldog-ancho-angus-60g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d7c4258c-5d2c-4b8c-a1a8-2181f992acdd.jpg",
-"",
-"Baby"
-],
-[
 "30151",
 "Hidrat Labial Carmed Acai 10gr",
 23.59,
@@ -71207,6 +71119,39 @@
 "7896872473614",
 "https://www.bramilemcasa.com.br/produtos/detalhe/33397/vela-art-latex-vulcao-ouro",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8c1e7f83-ae11-4b15-8b57-f1b99b2f1284.jpg",
+"",
+"Baby"
+],
+[
+"33399",
+"Vela Art Latex Estrelar Incolor",
+4.99,
+0,
+"7896872473577",
+"https://www.bramilemcasa.com.br/produtos/detalhe/33399/vela-art-latex-estrelar-incolor",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f01b968c-7db5-4c62-93a9-c5b7b9b96799.jpg",
+"",
+"Baby"
+],
+[
+"33402",
+"Balao Art Latex 7 Buffet C/50 Rosa Claro",
+16.99,
+0,
+"7896872429208",
+"https://www.bramilemcasa.com.br/produtos/detalhe/33402/balao-art-latex-7-buffet-c50-rosa-claro",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ab5ef5b2-6660-4745-b277-973f8f83446d.jpg",
+"",
+"Baby"
+],
+[
+"33404",
+"Balao Art Latex 7 Buffet C/50 Branco",
+16.99,
+0,
+"7896872429055",
+"https://www.bramilemcasa.com.br/produtos/detalhe/33404/balao-art-latex-7-buffet-c50-branco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/83a3fb66-090f-45f4-8df8-c3accc32778e.jpg",
 "",
 "Baby"
 ],
