@@ -1,19 +1,13 @@
 {
 "semana":{
-"inicio":"2026-11-29",
-"fim":"2026-12-05"
+"inicio":"2026-12-06",
+"fim":"2026-12-12"
 },
 "produtos":[
 {
 "produto":"GASOLINA COMUM",
 "unidade":"R$ / litro",
 "historico":[
-{
-"semana":"2026-09-27",
-"menor":6.66,
-"media":6.901,
-"maior":6.99
-},
 {
 "semana":"2026-10-04",
 "menor":6.79,
@@ -67,6 +61,12 @@
 "menor":6.74,
 "media":6.922,
 "maior":7.09
+},
+{
+"semana":"2026-12-06",
+"menor":6.74,
+"media":6.935,
+"maior":7.09
 }
 ],
 "postos":[
@@ -76,7 +76,7 @@
 "endereco":"AVENIDA NOSSA SENHORA DO AMPARO, 875",
 "bandeira":"RAIZEN",
 "preco":6.74,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE GASOLINA BARRETO E SILVA LTDA",
@@ -84,15 +84,7 @@
 "endereco":"RODOVIA LUCIO MEIRA, 299",
 "bandeira":"BRANCA",
 "preco":6.79,
-"data":"2026-11-30"
-},
-{
-"posto":"POSTO CONFORTO DE V.R. LTDA",
-"bairro":"CONFORTO",
-"endereco":"RUA NOSSA SENHORA DA CONCEICAO, 87",
-"bandeira":"RAIZEN",
-"preco":6.84,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"R 2 POSTO DE ABASTECIMENTO DE GÁS VEICULAR",
@@ -100,7 +92,7 @@
 "endereco":"AVENIDA DAURO PEIXOTO ARAGAO, 8600",
 "bandeira":"BRANCA",
 "preco":6.89,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO VOLTACO DE VOLTA REDONDA LTDA",
@@ -108,7 +100,7 @@
 "endereco":"RUA CESAR SALAMONTE, 43",
 "bandeira":"VIBRA",
 "preco":6.89,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE GASOLINA CAMURI LTDA.",
@@ -116,15 +108,15 @@
 "endereco":"RUA FERNANDO FERRARI, 898",
 "bandeira":"IPIRANGA",
 "preco":6.94,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
-"posto":"POSTO NOVA VR LIMITADA",
-"bairro":"VILA MURY",
-"endereco":"AVENIDA ALMIRANTE ADALBERTO DE BARROS NUNES, 1954",
-"bandeira":"IPIRANGA",
-"preco":6.94,
-"data":"2026-11-09"
+"posto":"POSTO CONFORTO DE V.R. LTDA",
+"bairro":"CONFORTO",
+"endereco":"RUA NOSSA SENHORA DA CONCEICAO, 87",
+"bandeira":"RAIZEN",
+"preco":6.98,
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO A P SÁVIO GAMA",
@@ -132,7 +124,7 @@
 "endereco":"AVENIDA SAVIO COTA DE ALMEIDA GAMA, 633",
 "bandeira":"IPIRANGA",
 "preco":6.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO VINI LTDA",
@@ -140,7 +132,7 @@
 "endereco":"AVENIDA SAVIO COTA DE ALMEIDA GAMA, 1313",
 "bandeira":"VIBRA",
 "preco":6.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE COMBUSTIVEIS PARES RETIRO LTDA",
@@ -151,12 +143,20 @@
 "data":"2026-11-30"
 },
 {
+"posto":"POSTO NOVA VR LIMITADA",
+"bairro":"VILA MURY",
+"endereco":"AVENIDA ALMIRANTE ADALBERTO DE BARROS NUNES, 1954",
+"bandeira":"IPIRANGA",
+"preco":6.99,
+"data":"2026-12-07"
+},
+{
 "posto":"POSTO DE COMBUSTIVEL GUSTAVO LIRA LTDA",
 "bairro":"SAO JOAO",
 "endereco":"RUA GUSTAVO LIRA, 128",
 "bandeira":"BRANCA",
 "preco":6.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO RODOVIA DO ACO LTDA",
@@ -164,7 +164,7 @@
 "endereco":"RUA 719, 150",
 "bandeira":"BRANCA",
 "preco":7.09,
-"data":"2026-11-30"
+"data":"2026-12-07"
 }
 ]
 },
@@ -172,12 +172,6 @@
 "produto":"GASOLINA ADITIVADA",
 "unidade":"R$ / litro",
 "historico":[
-{
-"semana":"2026-09-27",
-"menor":6.79,
-"media":6.999,
-"maior":7.19
-},
 {
 "semana":"2026-10-04",
 "menor":6.84,
@@ -231,6 +225,12 @@
 "menor":6.79,
 "media":7.009,
 "maior":7.19
+},
+{
+"semana":"2026-12-06",
+"menor":6.79,
+"media":7.026,
+"maior":7.19
 }
 ],
 "postos":[
@@ -240,7 +240,7 @@
 "endereco":"RODOVIA LUCIO MEIRA, 299",
 "bandeira":"BRANCA",
 "preco":6.79,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"R 2 POSTO DE ABASTECIMENTO DE GÁS VEICULAR",
@@ -248,7 +248,7 @@
 "endereco":"AVENIDA DAURO PEIXOTO ARAGAO, 8600",
 "bandeira":"BRANCA",
 "preco":6.89,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO VOLTACO DE VOLTA REDONDA LTDA",
@@ -256,15 +256,7 @@
 "endereco":"RUA CESAR SALAMONTE, 43",
 "bandeira":"VIBRA",
 "preco":6.89,
-"data":"2026-11-30"
-},
-{
-"posto":"POSTO CONFORTO DE V.R. LTDA",
-"bairro":"CONFORTO",
-"endereco":"RUA NOSSA SENHORA DA CONCEICAO, 87",
-"bandeira":"RAIZEN",
-"preco":6.95,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO VINI LTDA",
@@ -272,7 +264,7 @@
 "endereco":"AVENIDA SAVIO COTA DE ALMEIDA GAMA, 1313",
 "bandeira":"VIBRA",
 "preco":6.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE COMBUSTIVEL GUSTAVO LIRA LTDA",
@@ -280,7 +272,7 @@
 "endereco":"RUA GUSTAVO LIRA, 128",
 "bandeira":"BRANCA",
 "preco":6.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO SUINA",
@@ -288,7 +280,7 @@
 "endereco":"AVENIDA NOSSA SENHORA DO AMPARO, 875",
 "bandeira":"RAIZEN",
 "preco":7.04,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE GASOLINA CAMURI LTDA.",
@@ -296,7 +288,15 @@
 "endereco":"RUA FERNANDO FERRARI, 898",
 "bandeira":"IPIRANGA",
 "preco":7.09,
-"data":"2026-11-30"
+"data":"2026-12-07"
+},
+{
+"posto":"POSTO CONFORTO DE V.R. LTDA",
+"bairro":"CONFORTO",
+"endereco":"RUA NOSSA SENHORA DA CONCEICAO, 87",
+"bandeira":"RAIZEN",
+"preco":7.09,
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE COMBUSTIVEIS PARES RETIRO LTDA",
@@ -312,7 +312,7 @@
 "endereco":"AVENIDA ALMIRANTE ADALBERTO DE BARROS NUNES, 1954",
 "bandeira":"IPIRANGA",
 "preco":7.14,
-"data":"2026-11-09"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO A P SÁVIO GAMA",
@@ -320,7 +320,7 @@
 "endereco":"AVENIDA SAVIO COTA DE ALMEIDA GAMA, 633",
 "bandeira":"IPIRANGA",
 "preco":7.19,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO RODOVIA DO ACO LTDA",
@@ -328,7 +328,7 @@
 "endereco":"RUA 719, 150",
 "bandeira":"BRANCA",
 "preco":7.19,
-"data":"2026-11-30"
+"data":"2026-12-07"
 }
 ]
 },
@@ -336,12 +336,6 @@
 "produto":"ETANOL",
 "unidade":"R$ / litro",
 "historico":[
-{
-"semana":"2026-09-27",
-"menor":4.66,
-"media":4.971,
-"maior":5.29
-},
 {
 "semana":"2026-10-04",
 "menor":4.69,
@@ -395,6 +389,12 @@
 "menor":4.89,
 "media":5.15,
 "maior":5.39
+},
+{
+"semana":"2026-12-06",
+"menor":4.98,
+"media":5.179,
+"maior":5.39
 }
 ],
 "postos":[
@@ -403,8 +403,8 @@
 "bairro":"CONFORTO",
 "endereco":"RUA NOSSA SENHORA DA CONCEICAO, 87",
 "bandeira":"RAIZEN",
-"preco":4.89,
-"data":"2026-11-30"
+"preco":4.98,
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO VOLTACO DE VOLTA REDONDA LTDA",
@@ -412,31 +412,15 @@
 "endereco":"RUA CESAR SALAMONTE, 43",
 "bandeira":"VIBRA",
 "preco":4.99,
-"data":"2026-11-30"
-},
-{
-"posto":"POSTO NOVA VR LIMITADA",
-"bairro":"VILA MURY",
-"endereco":"AVENIDA ALMIRANTE ADALBERTO DE BARROS NUNES, 1954",
-"bandeira":"IPIRANGA",
-"preco":4.99,
-"data":"2026-11-09"
+"data":"2026-12-07"
 },
 {
 "posto":"R 2 POSTO DE ABASTECIMENTO DE GÁS VEICULAR",
 "bairro":"TRES POCOS",
 "endereco":"AVENIDA DAURO PEIXOTO ARAGAO, 8600",
 "bandeira":"BRANCA",
-"preco":5.09,
-"data":"2026-11-30"
-},
-{
-"posto":"POSTO DE GASOLINA BARRETO E SILVA LTDA",
-"bairro":"SAO LUIZ",
-"endereco":"RODOVIA LUCIO MEIRA, 299",
-"bandeira":"BRANCA",
-"preco":5.09,
-"data":"2026-11-30"
+"preco":5.19,
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE GASOLINA CAMURI LTDA.",
@@ -444,7 +428,7 @@
 "endereco":"RUA FERNANDO FERRARI, 898",
 "bandeira":"IPIRANGA",
 "preco":5.19,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO VINI LTDA",
@@ -452,7 +436,7 @@
 "endereco":"AVENIDA SAVIO COTA DE ALMEIDA GAMA, 1313",
 "bandeira":"VIBRA",
 "preco":5.19,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE COMBUSTIVEIS PARES RETIRO LTDA",
@@ -463,12 +447,28 @@
 "data":"2026-11-30"
 },
 {
+"posto":"POSTO NOVA VR LIMITADA",
+"bairro":"VILA MURY",
+"endereco":"AVENIDA ALMIRANTE ADALBERTO DE BARROS NUNES, 1954",
+"bandeira":"IPIRANGA",
+"preco":5.19,
+"data":"2026-12-07"
+},
+{
 "posto":"POSTO DE COMBUSTIVEL GUSTAVO LIRA LTDA",
 "bairro":"SAO JOAO",
 "endereco":"RUA GUSTAVO LIRA, 128",
 "bandeira":"BRANCA",
 "preco":5.19,
-"data":"2026-11-30"
+"data":"2026-12-07"
+},
+{
+"posto":"POSTO DE GASOLINA BARRETO E SILVA LTDA",
+"bairro":"SAO LUIZ",
+"endereco":"RODOVIA LUCIO MEIRA, 299",
+"bandeira":"BRANCA",
+"preco":5.19,
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO RODOVIA DO ACO LTDA",
@@ -476,7 +476,7 @@
 "endereco":"RUA 719, 150",
 "bandeira":"BRANCA",
 "preco":5.29,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO SUINA",
@@ -484,7 +484,7 @@
 "endereco":"AVENIDA NOSSA SENHORA DO AMPARO, 875",
 "bandeira":"RAIZEN",
 "preco":5.39,
-"data":"2026-11-30"
+"data":"2026-12-07"
 }
 ]
 },
@@ -492,12 +492,6 @@
 "produto":"DIESEL S10",
 "unidade":"R$ / litro",
 "historico":[
-{
-"semana":"2026-09-27",
-"menor":6.89,
-"media":7.231,
-"maior":7.49
-},
 {
 "semana":"2026-10-04",
 "menor":6.99,
@@ -551,6 +545,12 @@
 "menor":6.99,
 "media":7.228,
 "maior":7.49
+},
+{
+"semana":"2026-12-06",
+"menor":6.99,
+"media":7.257,
+"maior":7.49
 }
 ],
 "postos":[
@@ -560,7 +560,7 @@
 "endereco":"RUA CESAR SALAMONTE, 43",
 "bandeira":"VIBRA",
 "preco":6.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE GASOLINA BARRETO E SILVA LTDA",
@@ -568,7 +568,7 @@
 "endereco":"RODOVIA LUCIO MEIRA, 299",
 "bandeira":"BRANCA",
 "preco":6.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO RODOVIA DO ACO LTDA",
@@ -576,7 +576,7 @@
 "endereco":"RUA 719, 150",
 "bandeira":"BRANCA",
 "preco":7.09,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO VINI LTDA",
@@ -584,7 +584,7 @@
 "endereco":"AVENIDA SAVIO COTA DE ALMEIDA GAMA, 1313",
 "bandeira":"VIBRA",
 "preco":7.19,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE COMBUSTIVEIS PARES RETIRO LTDA",
@@ -600,7 +600,7 @@
 "endereco":"AVENIDA ALMIRANTE ADALBERTO DE BARROS NUNES, 1954",
 "bandeira":"IPIRANGA",
 "preco":7.29,
-"data":"2026-11-09"
+"data":"2026-12-07"
 },
 {
 "posto":"R 2 POSTO DE ABASTECIMENTO DE GÁS VEICULAR",
@@ -608,7 +608,7 @@
 "endereco":"AVENIDA DAURO PEIXOTO ARAGAO, 8600",
 "bandeira":"BRANCA",
 "preco":7.39,
-"data":"2026-11-23"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO SUINA",
@@ -616,7 +616,7 @@
 "endereco":"AVENIDA NOSSA SENHORA DO AMPARO, 875",
 "bandeira":"RAIZEN",
 "preco":7.39,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO CONFORTO DE V.R. LTDA",
@@ -624,7 +624,7 @@
 "endereco":"RUA NOSSA SENHORA DA CONCEICAO, 87",
 "bandeira":"RAIZEN",
 "preco":7.49,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE COMBUSTIVEL GUSTAVO LIRA LTDA",
@@ -632,7 +632,7 @@
 "endereco":"RUA GUSTAVO LIRA, 128",
 "bandeira":"BRANCA",
 "preco":7.49,
-"data":"2026-11-30"
+"data":"2026-12-07"
 }
 ]
 },
@@ -640,12 +640,6 @@
 "produto":"GNV",
 "unidade":"R$ / m³",
 "historico":[
-{
-"semana":"2026-09-27",
-"menor":4.89,
-"media":4.89,
-"maior":4.89
-},
 {
 "semana":"2026-10-04",
 "menor":4.89,
@@ -699,6 +693,12 @@
 "menor":4.99,
 "media":4.99,
 "maior":4.99
+},
+{
+"semana":"2026-12-06",
+"menor":4.99,
+"media":4.99,
+"maior":4.99
 }
 ],
 "postos":[
@@ -708,7 +708,7 @@
 "endereco":"AVENIDA DAURO PEIXOTO ARAGAO, 8600",
 "bandeira":"BRANCA",
 "preco":4.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO A P SÁVIO GAMA",
@@ -716,15 +716,7 @@
 "endereco":"AVENIDA SAVIO COTA DE ALMEIDA GAMA, 633",
 "bandeira":"IPIRANGA",
 "preco":4.99,
-"data":"2026-11-30"
-},
-{
-"posto":"POSTO DE GASOLINA BARRETO E SILVA LTDA",
-"bairro":"SAO LUIZ",
-"endereco":"RODOVIA LUCIO MEIRA, 299",
-"bandeira":"BRANCA",
-"preco":4.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO CONFORTO DE V.R. LTDA",
@@ -732,7 +724,7 @@
 "endereco":"RUA NOSSA SENHORA DA CONCEICAO, 87",
 "bandeira":"RAIZEN",
 "preco":4.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO NOVA VR LIMITADA",
@@ -740,7 +732,15 @@
 "endereco":"AVENIDA ALMIRANTE ADALBERTO DE BARROS NUNES, 1954",
 "bandeira":"IPIRANGA",
 "preco":4.99,
-"data":"2026-11-09"
+"data":"2026-12-07"
+},
+{
+"posto":"POSTO DE GASOLINA BARRETO E SILVA LTDA",
+"bairro":"SAO LUIZ",
+"endereco":"RODOVIA LUCIO MEIRA, 299",
+"bandeira":"BRANCA",
+"preco":4.99,
+"data":"2026-12-07"
 }
 ]
 },
@@ -748,12 +748,6 @@
 "produto":"GLP",
 "unidade":"R$ / 13 kg",
 "historico":[
-{
-"semana":"2026-09-27",
-"menor":104.9,
-"media":107.468,
-"maior":109.99
-},
 {
 "semana":"2026-10-04",
 "menor":98.99,
@@ -807,40 +801,30 @@
 "menor":89.99,
 "media":101.831,
 "maior":109.99
+},
+{
+"semana":"2026-12-06",
+"menor":94.9,
+"media":104.956,
+"maior":109.99
 }
 ],
 "postos":[
 {
-"posto":"JOIL DE S. GUERRA - ME",
-"bairro":"CENTRO",
-"endereco":"AVENIDA GETÚLIO VARGAS, 15",
+"posto":"RAF CHAMA AZUL COMERCIO DE GLP EIRELI",
+"bairro":"CONFORTO",
+"endereco":"R DUZENTOS E QUARENTA E NOVE, 2",
 "bandeira":"ULTRAGAZ",
-"preco":89.99,
-"data":"2026-11-30"
+"preco":94.9,
+"data":"2026-12-09"
 },
 {
 "posto":"M C RIBEIRO COMERCIO DE GAS LTDA",
 "bairro":"SANTO AGOSTINHO",
 "endereco":"RUA BOA VISTA, 15",
 "bandeira":"COPA ENERGIA",
-"preco":94.9,
-"data":"2026-11-30"
-},
-{
-"posto":"AGM GUERRA ME",
-"bairro":"VILA MURY",
-"endereco":"AVENIDA OSVALDO CRUZ, 126",
-"bandeira":"ULTRAGAZ",
-"preco":99.9,
-"data":"2026-12-02"
-},
-{
-"posto":"RAF CHAMA AZUL COMERCIO DE GLP EIRELI",
-"bairro":"CONFORTO",
-"endereco":"R DUZENTOS E QUARENTA E NOVE, 2",
-"bandeira":"ULTRAGAZ",
-"preco":99.9,
-"data":"2026-12-02"
+"preco":94.99,
+"data":"2026-12-07"
 },
 {
 "posto":"GAS SAO GERALDO LTDA",
@@ -848,7 +832,23 @@
 "endereco":"RUA CAPITAO BENEDITO LOPES BRAGANCA, 241",
 "bandeira":"SUPERGASBRAS ENERGIA",
 "preco":99.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
+},
+{
+"posto":"VR COMERCIO DE GLP EIRELI",
+"bairro":"SANTO AGOSTINHO",
+"endereco":"RUA BARTOLOMEU BUENO DA RIBEIRA, 277",
+"bandeira":"SUPERGASBRAS ENERGIA",
+"preco":109.9,
+"data":"2026-12-07"
+},
+{
+"posto":"AGM GUERRA ME",
+"bairro":"VILA MURY",
+"endereco":"AVENIDA OSVALDO CRUZ, 126",
+"bandeira":"ULTRAGAZ",
+"preco":109.9,
+"data":"2026-12-07"
 },
 {
 "posto":"G L DAMASCENO LTDA.",
@@ -856,7 +856,7 @@
 "endereco":"AV. WALDIR SOBREIRA PIRES, 727",
 "bandeira":"SUPERGASBRAS ENERGIA",
 "preco":109.99,
-"data":"2026-11-30"
+"data":"2026-12-08"
 },
 {
 "posto":"VMC COMERCIO DE GAS E AGUA LTDA",
@@ -864,15 +864,15 @@
 "endereco":"RUA 758, 712",
 "bandeira":"CONSIGAZ",
 "preco":109.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
-"posto":"VR COMERCIO DE GLP EIRELI",
-"bairro":"SANTO AGOSTINHO",
-"endereco":"RUA BARTOLOMEU BUENO DA RIBEIRA, 277",
-"bandeira":"SUPERGASBRAS ENERGIA",
+"posto":"JOIL DE S. GUERRA - ME",
+"bairro":"CENTRO",
+"endereco":"AVENIDA GETÚLIO VARGAS, 15",
+"bandeira":"ULTRAGAZ",
 "preco":109.99,
-"data":"2026-11-30"
+"data":"2026-12-07"
 }
 ]
 },
@@ -880,12 +880,6 @@
 "produto":"DIESEL S500",
 "unidade":"R$ / litro",
 "historico":[
-{
-"semana":"2026-09-27",
-"menor":6.49,
-"media":6.873,
-"maior":7.14
-},
 {
 "semana":"2026-10-04",
 "menor":6.99,
@@ -939,6 +933,12 @@
 "menor":6.79,
 "media":7.04,
 "maior":7.19
+},
+{
+"semana":"2026-12-06",
+"menor":6.79,
+"media":7.078,
+"maior":7.19
 }
 ],
 "postos":[
@@ -948,7 +948,7 @@
 "endereco":"RODOVIA LUCIO MEIRA, 299",
 "bandeira":"BRANCA",
 "preco":6.79,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO DE GASOLINA CAMURI LTDA.",
@@ -956,7 +956,7 @@
 "endereco":"RUA FERNANDO FERRARI, 898",
 "bandeira":"IPIRANGA",
 "preco":7.14,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO SUINA",
@@ -964,7 +964,7 @@
 "endereco":"AVENIDA NOSSA SENHORA DO AMPARO, 875",
 "bandeira":"RAIZEN",
 "preco":7.19,
-"data":"2026-11-30"
+"data":"2026-12-07"
 },
 {
 "posto":"POSTO NOVA VR LIMITADA",
@@ -972,10 +972,10 @@
 "endereco":"AVENIDA ALMIRANTE ADALBERTO DE BARROS NUNES, 1954",
 "bandeira":"IPIRANGA",
 "preco":7.19,
-"data":"2026-11-09"
+"data":"2026-12-07"
 }
 ]
 }
 ],
-"atualizado":"2026-12-10T21:54-03:00"
+"atualizado":"2026-12-11T22:01-03:00"
 }
