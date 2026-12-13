@@ -5,7 +5,7 @@
 "site":"https://www.spanionline.com.br/",
 "loja":"Volta Redonda",
 "endereco":"Rodovia dos Metalúrgicos, 1033, São Geraldo",
-"atualizado":"2026-12-12T20:49-03:00",
+"atualizado":"2026-12-13T20:35-03:00",
 "itens":[
 [
 "3032",
@@ -2457,17 +2457,6 @@
 "7896213006358",
 "https://www.spanionline.com.br/produtos/detalhe/9291/biscoito-vitarella-tradicional-350g-maria",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7f739959-bbdc-4ab1-b901-27e46b6b1d45.jpg",
-"",
-"Mercearia"
-],
-[
-"9292",
-"Biscoito Vitarella Tradicional 350g Maizena",
-5.49,
-5.89,
-"7896213006396",
-"https://www.spanionline.com.br/produtos/detalhe/9292/biscoito-vitarella-tradicional-350g-maizena",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e01f26fa-5f7e-42b0-a691-4aefa979b47f.jpg",
 "",
 "Mercearia"
 ],
@@ -5552,17 +5541,6 @@
 "Mercearia"
 ],
 [
-"2370",
-"Costela Suina Congelada Seara Gourmet 1kg Com Molho Barbecue",
-85.9,
-0,
-"7894904070565",
-"https://www.spanionline.com.br/produtos/detalhe/2370/costela-suina-congelada-seara-gourmet-1kg-com-molho-barbecue",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/551cab4c-94e6-43dd-93c9-85b7927197fd.jpg",
-"",
-"Mercearia"
-],
-[
 "5127",
 "Ração Úmida Friskies Para Gatos Adultos Sachê Sabor Atum Ao Molho 85g",
 3.09,
@@ -5603,6 +5581,17 @@
 "7891000115787",
 "https://www.spanionline.com.br/produtos/detalhe/10463/racao-friskies-85g-molho-cordeiro",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dde67b4f-1d8f-468f-a023-a41239d74240.jpg",
+"",
+"Mercearia"
+],
+[
+"11395",
+"Faroeste Burguer 145g X Burg C/molho Especial",
+11.9,
+0,
+"7891164026950",
+"https://www.spanionline.com.br/produtos/detalhe/11395/faroeste-burguer-145g-x-burg-cmolho-especial",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b663df30-1bbb-493b-b271-2a1401940cfa.jpg",
 "",
 "Mercearia"
 ],
@@ -14363,6 +14352,17 @@
 "Mercearia"
 ],
 [
+"2261",
+"Sorvete Em Pó Dr. Oetker 150g Chocolate",
+8.79,
+9.69,
+"7891048054123",
+"https://www.spanionline.com.br/produtos/detalhe/2261/sorvete-em-po-dr-oetker-150g-chocolate",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/56c51a4a-c0b9-11e7-a6aa-063e6e4e9f3a.jpg",
+"",
+"Mercearia"
+],
+[
 "3921",
 "Amendoim Dori 500g Cob. Chocolate",
 15.99,
@@ -14649,6 +14649,17 @@
 "Mercearia"
 ],
 [
+"8196",
+"Sorvete Kibon Chocolate 1.5l",
+29.9,
+0,
+"7891150077263",
+"https://www.spanionline.com.br/produtos/detalhe/8196/sorvete-kibon-chocolate-15l",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/56ba0064-207a-4943-9229-b7f6a1e5bb91.jpg",
+"",
+"Mercearia"
+],
+[
 "8221",
 "Confeito De Chocolate Dr.oetker 80g Pepita",
 5.99,
@@ -14847,6 +14858,17 @@
 "Mercearia"
 ],
 [
+"10891",
+"Sorvete Nestlé 1.5l Tradicional Chocolate",
+21.9,
+23.9,
+"7899975802466",
+"https://www.spanionline.com.br/produtos/detalhe/10891/sorvete-nestle-15l-tradicional-chocolate",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e30f035f-3138-4757-ab33-f3ca91af8c9d.jpg",
+"",
+"Mercearia"
+],
+[
 "10966",
 "Cereal Matinal Chocolate Kellogg`s Choco Krispis 200g",
 9.79,
@@ -14986,6 +15008,28 @@
 "7896058599411",
 "https://www.spanionline.com.br/produtos/detalhe/13314/confeito-disqueti-dori-100g-chocolate-branco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6ebef1db-a530-43cc-9ff6-43e826cbd080.jpg",
+"",
+"Mercearia"
+],
+[
+"13931",
+"Chocottone Bauducco 400g Gotas De Chocolate",
+21.9,
+23.9,
+"7891962027395",
+"https://www.spanionline.com.br/produtos/detalhe/13931/chocottone-bauducco-400g-gotas-de-chocolate",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d050fdfa-9797-4509-b264-b370425cdc3e.jpg",
+"",
+"Mercearia"
+],
+[
+"14521",
+"Multipack Sorvete Nestle Kit Kat 244g Chocolate",
+33.9,
+0,
+"7899975802992",
+"https://www.spanionline.com.br/produtos/detalhe/14521/multipack-sorvete-nestle-kit-kat-244g-chocolate",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/527fc5ac-aea1-428a-a8af-c248606b077c.jpg",
 "",
 "Mercearia"
 ],
@@ -15958,17 +16002,6 @@
 "Laticínios"
 ],
 [
-"14654",
-"Bala Butter Toffees 400g Leite",
-19.99,
-0,
-"7891118027262",
-"https://www.spanionline.com.br/produtos/detalhe/14654/bala-butter-toffees-400g-leite",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/11ee9b13-3749-4d53-8d62-6ad1131a0eb6.jpg",
-"",
-"Laticínios"
-],
-[
 "14739",
 "Creme De Leite Glória 200g Leve Homogeneizado",
 2.59,
@@ -15998,6 +16031,17 @@
 "0618231762644",
 "https://www.spanionline.com.br/produtos/detalhe/15365/licor-fino-de-leite-ballena-750ml-morango",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/91061fee-4716-4927-b22d-7bc1d8a5b1b3.jpg",
+"",
+"Laticínios"
+],
+[
+"15665",
+"Panetone Recheado Santa Edwiges 500g Doce De Leite",
+28.9,
+29.9,
+"7896064205276",
+"https://www.spanionline.com.br/produtos/detalhe/15665/panetone-recheado-santa-edwiges-500g-doce-de-leite",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5bcb4280-bd4a-4be7-a8ee-fca3c845457f.jpg",
 "",
 "Laticínios"
 ],
@@ -16915,17 +16959,6 @@
 "Laticínios"
 ],
 [
-"2563",
-"Pack Creme Dental Colgate 90g Tripla Ação Com 4 Unidades",
-15.9,
-17.9,
-"7509546679174",
-"https://www.spanionline.com.br/produtos/detalhe/2563/pack-creme-dental-colgate-90g-tripla-acao-com-4-unidades",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d3c69324-025a-465b-9e18-f233028bb61b.jpg",
-"",
-"Laticínios"
-],
-[
 "3374",
 "Sopão Kitano 196g Galinha",
 10.99,
@@ -16933,39 +16966,6 @@
 "7891095003884",
 "https://www.spanionline.com.br/produtos/detalhe/3374/sopao-kitano-196g-galinha",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bb3694ac-227c-42a2-8e16-5dee5d1282b6.jpg",
-"",
-"Laticínios"
-],
-[
-"6015",
-"Antiséptico Bucal Plax Leve 500ml Pague 350ml Fresh Mint",
-19.9,
-21.49,
-"7891024131183",
-"https://www.spanionline.com.br/produtos/detalhe/6015/antiseptico-bucal-plax-leve-500ml-pague-350ml-fresh-mint",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ad11725e-7c22-48e6-a75e-2f9f56a91663.jpg",
-"",
-"Laticínios"
-],
-[
-"6018",
-"Antisséptico Colgate Total 1l Clean Mint",
-33.9,
-0,
-"7891024028841",
-"https://www.spanionline.com.br/produtos/detalhe/6018/antisseptico-colgate-total-1l-clean-mint",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d255d212-f8a7-4007-962f-8f8122dcd919.jpg",
-"",
-"Laticínios"
-],
-[
-"6022",
-"Antisséptico Bucal Listerine Leve 500ml Pague 350ml Cool Mint Sem Álcool",
-17.9,
-19.49,
-"7891010974312",
-"https://www.spanionline.com.br/produtos/detalhe/6022/antisseptico-bucal-listerine-leve-500ml-pague-350ml-cool-mint-sem-alcool",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/33a1f7e9-c0ba-11e7-a6aa-063e6e4e9f3a.jpg",
 "",
 "Laticínios"
 ],
@@ -16992,39 +16992,6 @@
 "Laticínios"
 ],
 [
-"11519",
-"Antiséptico Bucal Plax Leve 500ml Pague 350ml Ice",
-19.9,
-21.49,
-"7891024136133",
-"https://www.spanionline.com.br/produtos/detalhe/11519/antiseptico-bucal-plax-leve-500ml-pague-350ml-ice",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/32ddbdab-c9c0-49d4-8ff4-d1f70a394c76.jpg",
-"",
-"Laticínios"
-],
-[
-"12254",
-"Antisséptico Bucal Listerine Leve 500ml Pague 350ml Melancia",
-17.9,
-19.49,
-"7891010256050",
-"https://www.spanionline.com.br/produtos/detalhe/12254/antisseptico-bucal-listerine-leve-500ml-pague-350ml-melancia",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b87e7065-397e-4cec-bc6a-8be14d9be640.jpg",
-"",
-"Laticínios"
-],
-[
-"12291",
-"Antisséptico Plax 2l Ice Fusion",
-55.79,
-60.29,
-"7509546663050",
-"https://www.spanionline.com.br/produtos/detalhe/12291/antisseptico-plax-2l-ice-fusion",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a6be63d8-be57-46da-8112-5ddc8dc78fd3.jpg",
-"",
-"Laticínios"
-],
-[
 "13123",
 "Sopão Kisabor 150g Galinha Com Legumes",
 6.09,
@@ -17047,79 +17014,46 @@
 "Laticínios"
 ],
 [
-"13932",
-"Pack Creme Dental Colgate Sensitive Pro Alívio 70g C/3 Extreme",
-20.09,
-21.79,
-"7509546694573",
-"https://www.spanionline.com.br/produtos/detalhe/13932/pack-creme-dental-colgate-sensitive-pro-alivio-70g-c3-extreme",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/801afa89-08d4-44dd-8228-2a6e2b795fb5.jpg",
+"2263",
+"Sorvete Em Pó Dr. Oetker 150g Creme",
+8.79,
+9.69,
+"7891048054109",
+"https://www.spanionline.com.br/produtos/detalhe/2263/sorvete-em-po-dr-oetker-150g-creme",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/47670718-7b74-4540-b509-985aa702aca0.jpg",
 "",
 "Laticínios"
 ],
 [
-"14099",
-"Antisséptico Bucal Listerine Leve 500ml Pague 350ml Cool Mint",
+"2563",
+"Pack Creme Dental Colgate 90g Tripla Ação Com 4 Unidades",
+15.9,
 17.9,
-19.49,
-"7891010256753",
-"https://www.spanionline.com.br/produtos/detalhe/14099/antisseptico-bucal-listerine-leve-500ml-pague-350ml-cool-mint",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4da58317-941e-4aec-bcf1-47a0341dfbaf.jpg",
+"7509546679174",
+"https://www.spanionline.com.br/produtos/detalhe/2563/pack-creme-dental-colgate-90g-tripla-acao-com-4-unidades",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d3c69324-025a-465b-9e18-f233028bb61b.jpg",
 "",
 "Laticínios"
 ],
 [
-"14100",
-"Antisséptico Bucal Listerine 250ml Cool Mint",
-13.99,
-14.99,
-"7891010256746",
-"https://www.spanionline.com.br/produtos/detalhe/14100/antisseptico-bucal-listerine-250ml-cool-mint",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cdcd1831-36e5-499d-be43-b0f676b88d92.jpg",
-"",
-"Laticínios"
-],
-[
-"14101",
-"Antisséptico Listerine 1l Cool Mint",
-29.99,
-33.49,
-"7891010256760",
-"https://www.spanionline.com.br/produtos/detalhe/14101/antisseptico-listerine-1l-cool-mint",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/634ce40e-37d1-4910-a7eb-6c9fd1958b5e.jpg",
-"",
-"Laticínios"
-],
-[
-"14102",
-"Antisséptico Bucal Listerine 1l Cool Mint Sem Álcool",
-29.99,
-33.49,
-"7891010256777",
-"https://www.spanionline.com.br/produtos/detalhe/14102/antisseptico-bucal-listerine-1l-cool-mint-sem-alcool",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0e1758a3-a5b6-4be4-9e52-b11f3ae49d07.jpg",
-"",
-"Laticínios"
-],
-[
-"14103",
-"Antisséptico Bucal Listerine 1,5l Cool Mint",
-42.9,
+"5853",
+"Sorvete Kibon Cremosíssimo Creme 1.5l",
+29.9,
 0,
-"7702031244462",
-"https://www.spanionline.com.br/produtos/detalhe/14103/antisseptico-bucal-listerine-15l-cool-mint",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/471518c8-6003-40a1-a578-816ddfe81331.jpg",
+"7891150050235",
+"https://www.spanionline.com.br/produtos/detalhe/5853/sorvete-kibon-cremosissimo-creme-15l",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/957b5b61-ca62-4c28-9251-5256b734d79f.jpg",
 "",
 "Laticínios"
 ],
 [
-"14528",
-"Antisséptico Plax 2l Odor Control",
-44.9,
-48.49,
-"7509546699547",
-"https://www.spanionline.com.br/produtos/detalhe/14528/antisseptico-plax-2l-odor-control",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5cc36817-ed8c-4978-a614-ea7784eccd91.jpg",
+"5869",
+"Sorvete Nestlé 1.5l Tradicional Creme",
+21.9,
+23.9,
+"7891000120507",
+"https://www.spanionline.com.br/produtos/detalhe/5869/sorvete-nestle-15l-tradicional-creme",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b7b667d9-9922-4cf4-8030-0ba477ae750e.jpg",
 "",
 "Laticínios"
 ],
@@ -17153,6 +17087,28 @@
 "8410221110150",
 "https://www.spanionline.com.br/produtos/detalhe/12113/licor-creme-original-700ml-diego-zamora-43",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4c17514b-cb95-4595-ab3e-f8eb86dcd2ba.jpg",
+"",
+"Laticínios"
+],
+[
+"13932",
+"Pack Creme Dental Colgate Sensitive Pro Alívio 70g C/3 Extreme",
+20.09,
+21.79,
+"7509546694573",
+"https://www.spanionline.com.br/produtos/detalhe/13932/pack-creme-dental-colgate-sensitive-pro-alivio-70g-c3-extreme",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/801afa89-08d4-44dd-8228-2a6e2b795fb5.jpg",
+"",
+"Laticínios"
+],
+[
+"14527",
+"Sorvete Nobrelli 1.3l Creme",
+17.9,
+0,
+"7899975802756",
+"https://www.spanionline.com.br/produtos/detalhe/14527/sorvete-nobrelli-13l-creme",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/538171ec-f136-460b-a82a-ec277debfb0b.jpg",
 "",
 "Laticínios"
 ],
@@ -18565,17 +18521,6 @@
 "Laticínios"
 ],
 [
-"7841",
-"Iogurte Líquido Itambé 1150g Vitamina",
-12.99,
-0,
-"7896051124030",
-"https://www.spanionline.com.br/produtos/detalhe/7841/iogurte-liquido-itambe-1150g-vitamina",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7a83dc5b-828f-4f39-beab-37486804e7af.jpg",
-"",
-"Laticínios"
-],
-[
 "8845",
 "Iogurte Grego Vigor 90g Zero Gorduras Tradicional",
 3.79,
@@ -19555,46 +19500,13 @@
 "Laticínios"
 ],
 [
-"5803",
-"Requeijão Copo Pedra Selada 200g Tradicional",
-7.59,
-8.2,
-"78930599",
-"https://www.spanionline.com.br/produtos/detalhe/5803/requeijao-copo-pedra-selada-200g-tradicional",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/50ce9b99-00f8-489c-9921-ba6b7147dbd2.jpg",
-"",
-"Laticínios"
-],
-[
-"13343",
-"Requeijão Cremoso Pote 400g Tirolez",
-17.9,
-0,
-"7896030521690",
-"https://www.spanionline.com.br/produtos/detalhe/13343/requeijao-cremoso-pote-400g-tirolez",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5b11fd8d-5689-4d56-ba3d-b00188e4086c.jpg",
-"",
-"Laticínios"
-],
-[
-"12141",
-"Requeijão Cremoso Pote 400g Vigor Light",
-17.89,
-0,
-"7896625211395",
-"https://www.spanionline.com.br/produtos/detalhe/12141/requeijao-cremoso-pote-400g-vigor-light",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f8572ba3-0670-4940-b7e7-424326c0c0ef.jpg",
-"",
-"Laticínios"
-],
-[
-"12140",
-"Requeijão Cremoso Pote 400g Vigor Tradicional",
-17.99,
-19.29,
-"7896625211401",
-"https://www.spanionline.com.br/produtos/detalhe/12140/requeijao-cremoso-pote-400g-vigor-tradicional",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/54744df9-f0a1-4941-b474-32e72b9f0f4f.jpg",
+"5797",
+"Requeijão Copo Danone Tradicional 200g",
+6.99,
+8.63,
+"7891025699880",
+"https://www.spanionline.com.br/produtos/detalhe/5797/requeijao-copo-danone-tradicional-200g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fcd70320-63fb-431a-baae-bba98da9a49a.jpg",
 "",
 "Laticínios"
 ],
@@ -19709,6 +19621,17 @@
 "Laticínios"
 ],
 [
+"5803",
+"Requeijão Copo Pedra Selada 200g Tradicional",
+7.59,
+8.2,
+"78930599",
+"https://www.spanionline.com.br/produtos/detalhe/5803/requeijao-copo-pedra-selada-200g-tradicional",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/50ce9b99-00f8-489c-9921-ba6b7147dbd2.jpg",
+"",
+"Laticínios"
+],
+[
 "5802",
 "Requeijão De Copo Pedra Selada 200g Light",
 7.39,
@@ -19716,17 +19639,6 @@
 "78930605",
 "https://www.spanionline.com.br/produtos/detalhe/5802/requeijao-de-copo-pedra-selada-200g-light",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a9a7d2ec-eed4-454d-ad3f-cf13f427766c.jpg",
-"",
-"Laticínios"
-],
-[
-"5797",
-"Requeijão Copo Danone Tradicional 200g",
-6.99,
-8.63,
-"7891025699880",
-"https://www.spanionline.com.br/produtos/detalhe/5797/requeijao-copo-danone-tradicional-200g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fcd70320-63fb-431a-baae-bba98da9a49a.jpg",
 "",
 "Laticínios"
 ],
@@ -19786,6 +19698,28 @@
 "Laticínios"
 ],
 [
+"13343",
+"Requeijão Cremoso Pote 400g Tirolez",
+17.9,
+0,
+"7896030521690",
+"https://www.spanionline.com.br/produtos/detalhe/13343/requeijao-cremoso-pote-400g-tirolez",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5b11fd8d-5689-4d56-ba3d-b00188e4086c.jpg",
+"",
+"Laticínios"
+],
+[
+"12140",
+"Requeijão Cremoso Pote 400g Vigor Tradicional",
+17.99,
+19.29,
+"7896625211401",
+"https://www.spanionline.com.br/produtos/detalhe/12140/requeijao-cremoso-pote-400g-vigor-tradicional",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/54744df9-f0a1-4941-b474-32e72b9f0f4f.jpg",
+"",
+"Laticínios"
+],
+[
 "15200",
 "Requeijão Catupity Copotradicional 400g",
 18.99,
@@ -19793,6 +19727,17 @@
 "7896353303393",
 "https://www.spanionline.com.br/produtos/detalhe/15200/requeijao-catupity-copotradicional-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c6b8ca47-f948-4eda-91da-d96564c76b53.jpg",
+"",
+"Laticínios"
+],
+[
+"12141",
+"Requeijão Cremoso Pote 400g Vigor Light",
+17.89,
+0,
+"7896625211395",
+"https://www.spanionline.com.br/produtos/detalhe/12141/requeijao-cremoso-pote-400g-vigor-light",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f8572ba3-0670-4940-b7e7-424326c0c0ef.jpg",
 "",
 "Laticínios"
 ],
@@ -19815,6 +19760,17 @@
 "7896825400872",
 "https://www.spanionline.com.br/produtos/detalhe/14271/cobertura-bisnaga-milk-prata-18kg-requeijao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0f9a5b26-83d6-478d-bfcf-fca57eaacbd2.jpg",
+"",
+"Laticínios"
+],
+[
+"11398",
+"Faroeste Burguer 145g X Bacon C/requeijão",
+11.9,
+0,
+"7891164026943",
+"https://www.spanionline.com.br/produtos/detalhe/11398/faroeste-burguer-145g-x-bacon-crequeijao",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c63532fa-9718-481b-8bc3-7dcdae876f10.jpg",
 "",
 "Laticínios"
 ],
@@ -19940,17 +19896,6 @@
 "Laticínios"
 ],
 [
-"15232",
-"Ovos Iana Brancos Grandes Bandeja C/30",
-18.99,
-0,
-"7897542800037",
-"https://www.spanionline.com.br/produtos/detalhe/15232/ovos-iana-brancos-grandes-bandeja-c30",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cb996290-b38f-4fe2-b7a0-49cbdfc604bb.jpg",
-"",
-"Laticínios"
-],
-[
 "15233",
 "Ovos Iana Branco Extra Bandeja C/20",
 12.59,
@@ -19969,17 +19914,6 @@
 "7897542830614",
 "https://www.spanionline.com.br/produtos/detalhe/15234/ovos-iana-brancos-grande-bandeja-c12",
 "",
-"",
-"Laticínios"
-],
-[
-"15235",
-"Ovos Vermelhos Extra Iana C/20",
-13.99,
-0,
-"7897542830591",
-"https://www.spanionline.com.br/produtos/detalhe/15235/ovos-vermelhos-extra-iana-c20",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/734cab58-6ab1-4793-8f91-63aee83ed90a.jpg",
 "",
 "Laticínios"
 ],
@@ -20325,13 +20259,13 @@
 "Açougue"
 ],
 [
-"13705",
-"Frango Meio Da Asa Congelada Seara 1kg",
-32.9,
+"14029",
+"Frango Filé Sassami Adoro Congelado Iqf 1kg",
+29.9,
 0,
-"7894904958610",
-"https://www.spanionline.com.br/produtos/detalhe/13705/frango-meio-da-asa-congelada-seara-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7098fceb-d18c-45c4-9016-4b2d51e2eb7b.jpg",
+"7897560935995",
+"https://www.spanionline.com.br/produtos/detalhe/14029/frango-file-sassami-adoro-congelado-iqf-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/12578b46-d4c4-4c0b-abec-db4bf3b8888f.jpg",
 "",
 "Açougue"
 ],
@@ -20391,17 +20325,6 @@
 "Açougue"
 ],
 [
-"12361",
-"Frango À Passarinho Adoro Temperado Congelado 1kg",
-11.9,
-0,
-"7897560912491",
-"https://www.spanionline.com.br/produtos/detalhe/12361/frango-a-passarinho-adoro-temperado-congelado-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d72e8307-aedb-4921-a86c-44f9c0ec4e15.jpg",
-"",
-"Açougue"
-],
-[
 "12787",
 "Frango Asa Resfriado 500g",
 10.55,
@@ -20435,6 +20358,17 @@
 "Açougue"
 ],
 [
+"13705",
+"Frango Meio Da Asa Congelada Seara 1kg",
+32.9,
+0,
+"7894904958610",
+"https://www.spanionline.com.br/produtos/detalhe/13705/frango-meio-da-asa-congelada-seara-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7098fceb-d18c-45c4-9016-4b2d51e2eb7b.jpg",
+"",
+"Açougue"
+],
+[
 "1086",
 "Frango Filé De Peito Seara Bandeja 1kg",
 20.9,
@@ -20442,17 +20376,6 @@
 "7894904015108",
 "https://www.spanionline.com.br/produtos/detalhe/1086/frango-file-de-peito-seara-bandeja-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f0d74e9c-392a-40bb-a672-15c32722e2b7.jpg",
-"",
-"Açougue"
-],
-[
-"14029",
-"Frango Filé Sassami Adoro Congelado Iqf 1kg",
-29.9,
-0,
-"7897560935995",
-"https://www.spanionline.com.br/produtos/detalhe/14029/frango-file-sassami-adoro-congelado-iqf-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/12578b46-d4c4-4c0b-abec-db4bf3b8888f.jpg",
 "",
 "Açougue"
 ],
@@ -20589,13 +20512,13 @@
 "Açougue"
 ],
 [
-"1120",
-"Frango Sobrecoxa Aurora Zip 1kg",
-18.9,
+"1117",
+"Frango Passarinho Aurora 1kg",
+16.9,
 0,
-"7891164016715",
-"https://www.spanionline.com.br/produtos/detalhe/1120/frango-sobrecoxa-aurora-zip-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aeaff39c-2a12-40d5-a14d-c75f7903c086.jpg",
+"7891164163709",
+"https://www.spanionline.com.br/produtos/detalhe/1117/frango-passarinho-aurora-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c61b0bd8-d926-4d8e-a1c1-14b7e6438ea0.jpg",
 "",
 "Açougue"
 ],
@@ -20611,17 +20534,6 @@
 "Açougue"
 ],
 [
-"1117",
-"Frango Passarinho Aurora 1kg",
-16.9,
-0,
-"7891164163709",
-"https://www.spanionline.com.br/produtos/detalhe/1117/frango-passarinho-aurora-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c61b0bd8-d926-4d8e-a1c1-14b7e6438ea0.jpg",
-"",
-"Açougue"
-],
-[
 "13899",
 "Empanado Aurora Tirinhas De Frango 900g",
 23.9,
@@ -20629,6 +20541,17 @@
 "7891164110772",
 "https://www.spanionline.com.br/produtos/detalhe/13899/empanado-aurora-tirinhas-de-frango-900g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/13002428-e93c-48c7-b02c-dc2bf2caeff2.jpg",
+"",
+"Açougue"
+],
+[
+"1237",
+"Ravioli Massa Mezzani 400g De Frango",
+12.69,
+0,
+"7896216100510",
+"https://www.spanionline.com.br/produtos/detalhe/1237/ravioli-massa-mezzani-400g-de-frango",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6a065df5-5f2d-4ed5-95eb-3df07b89ddb8.jpg",
 "",
 "Açougue"
 ],
@@ -20674,17 +20597,6 @@
 "https://www.spanionline.com.br/produtos/detalhe/1129/linguica-de-frango-aurora-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/56a9fd14-accf-4126-a441-27adafdea0a1.jpg",
 "kg",
-"Açougue"
-],
-[
-"1626",
-"Empanado Steak De Frango Seara 7,2kg Caixa",
-159.0,
-0,
-"7894904928507",
-"https://www.spanionline.com.br/produtos/detalhe/1626/empanado-steak-de-frango-seara-72kg-caixa",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d8395af2-4700-4b0e-a073-7e0c42743f3c.jpg",
-"",
 "Açougue"
 ],
 [
@@ -20776,6 +20688,17 @@
 "Açougue"
 ],
 [
+"11637",
+"Empanado De Frango Filezinho Seara 400g",
+19.9,
+0,
+"7894904285570",
+"https://www.spanionline.com.br/produtos/detalhe/11637/empanado-de-frango-filezinho-seara-400g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/38436bd9-101d-4776-8b0a-67bbeebe0c9a.jpg",
+"",
+"Açougue"
+],
+[
 "2362",
 "Capeletti Massa Mezzani 400g Frango",
 12.9,
@@ -20809,24 +20732,13 @@
 "Açougue"
 ],
 [
-"10886",
-"Coxinha Asa De Frango Seara Congelado 1kg",
-19.85,
-20.9,
-"7894904769858",
-"https://www.spanionline.com.br/produtos/detalhe/10886/coxinha-asa-de-frango-seara-congelado-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/76c5a944-5d9a-4858-8155-ff32cbe346bd.jpg",
-"",
-"Açougue"
-],
-[
-"1237",
-"Ravioli Massa Mezzani 400g De Frango",
-12.69,
+"1626",
+"Empanado Steak De Frango Seara 7,2kg Caixa",
+159.0,
 0,
-"7896216100510",
-"https://www.spanionline.com.br/produtos/detalhe/1237/ravioli-massa-mezzani-400g-de-frango",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6a065df5-5f2d-4ed5-95eb-3df07b89ddb8.jpg",
+"7894904928507",
+"https://www.spanionline.com.br/produtos/detalhe/1626/empanado-steak-de-frango-seara-72kg-caixa",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d8395af2-4700-4b0e-a073-7e0c42743f3c.jpg",
 "",
 "Açougue"
 ],
@@ -20838,17 +20750,6 @@
 "7894904284726",
 "https://www.spanionline.com.br/produtos/detalhe/11642/empanado-isca-de-frango-seara-300g-tradicional",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/eff51203-aa1e-4036-a41a-dc0cd7e362f7.jpg",
-"",
-"Açougue"
-],
-[
-"11637",
-"Empanado De Frango Filezinho Seara 400g",
-19.9,
-0,
-"7894904285570",
-"https://www.spanionline.com.br/produtos/detalhe/11637/empanado-de-frango-filezinho-seara-400g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/38436bd9-101d-4776-8b0a-67bbeebe0c9a.jpg",
 "",
 "Açougue"
 ],
@@ -20893,6 +20794,17 @@
 "7894904219070",
 "https://www.spanionline.com.br/produtos/detalhe/10887/meio-da-asa-de-frango-seara-congelada-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d13d3c30-953e-42a3-938b-fc3b60a9623d.jpg",
+"",
+"Açougue"
+],
+[
+"10886",
+"Coxinha Asa De Frango Seara Congelado 1kg",
+19.85,
+20.9,
+"7894904769858",
+"https://www.spanionline.com.br/produtos/detalhe/10886/coxinha-asa-de-frango-seara-congelado-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/76c5a944-5d9a-4858-8155-ff32cbe346bd.jpg",
 "",
 "Açougue"
 ],
@@ -22558,17 +22470,6 @@
 "Hortifruti"
 ],
 [
-"12384",
-"Cebola Saco C/ 2kg",
-19.9,
-0,
-"7898920298552",
-"https://www.spanionline.com.br/produtos/detalhe/12384/cebola-saco-c-2kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cc8fbcad-7ff8-458b-baa4-5e5e7cf7c064.jpg",
-"",
-"Hortifruti"
-],
-[
 "12858",
 "Cebola Roxa 500g",
 6.89,
@@ -22580,6 +22481,17 @@
 "Hortifruti"
 ],
 [
+"12384",
+"Cebola Saco C/ 2kg",
+19.9,
+0,
+"7898920298552",
+"https://www.spanionline.com.br/produtos/detalhe/12384/cebola-saco-c-2kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cc8fbcad-7ff8-458b-baa4-5e5e7cf7c064.jpg",
+"",
+"Hortifruti"
+],
+[
 "14173",
 "Anéis De Cebola Congelado Bem Brasil 1.05kg",
 33.9,
@@ -22587,6 +22499,17 @@
 "7898921567794",
 "https://www.spanionline.com.br/produtos/detalhe/14173/aneis-de-cebola-congelado-bem-brasil-105kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0d3f7807-60c1-4960-a246-109c4cdb2d7e.jpg",
+"",
+"Hortifruti"
+],
+[
+"11397",
+"Faroeste Burguer 145g Cheddar C/cebola Caramelizada",
+11.9,
+0,
+"7891164026974",
+"https://www.spanionline.com.br/produtos/detalhe/11397/faroeste-burguer-145g-cheddar-ccebola-caramelizada",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/03adae93-a008-4651-ab17-2d89f70e48f5.jpg",
 "",
 "Hortifruti"
 ],
@@ -22697,17 +22620,6 @@
 "7898249830518",
 "https://www.spanionline.com.br/produtos/detalhe/15244/alface-americano-bola-agro-paquy",
 "",
-"",
-"Hortifruti"
-],
-[
-"15245",
-"Alface Crespa Hidro Agro Paquy",
-3.69,
-0,
-"7898249830501",
-"https://www.spanionline.com.br/produtos/detalhe/15245/alface-crespa-hidro-agro-paquy",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/257ff6bd-c876-4111-9d60-a3f74aba9b8c.jpg",
 "",
 "Hortifruti"
 ],
@@ -22965,13 +22877,13 @@
 "Hortifruti"
 ],
 [
-"3774",
-"Refrigerante Sukita 2l Laranja",
-6.49,
-6.79,
-"7891149440801",
-"https://www.spanionline.com.br/produtos/detalhe/3774/refrigerante-sukita-2l-laranja",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/872d0c3b-c0b6-11e7-a6aa-063e6e4e9f3a.jpg",
+"3812",
+"Suco Del Valle 1l Laranja",
+7.99,
+8.49,
+"7898341430111",
+"https://www.spanionline.com.br/produtos/detalhe/3812/suco-del-valle-1l-laranja",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/12b83a35-6d75-4f52-b7bc-4a4eba145ea9.jpg",
 "",
 "Hortifruti"
 ],
@@ -23053,13 +22965,13 @@
 "Hortifruti"
 ],
 [
-"3812",
-"Suco Del Valle 1l Laranja",
-7.99,
-8.49,
-"7898341430111",
-"https://www.spanionline.com.br/produtos/detalhe/3812/suco-del-valle-1l-laranja",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/12b83a35-6d75-4f52-b7bc-4a4eba145ea9.jpg",
+"3774",
+"Refrigerante Sukita 2l Laranja",
+6.49,
+6.79,
+"7891149440801",
+"https://www.spanionline.com.br/produtos/detalhe/3774/refrigerante-sukita-2l-laranja",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/872d0c3b-c0b6-11e7-a6aa-063e6e4e9f3a.jpg",
 "",
 "Hortifruti"
 ],
@@ -23154,7 +23066,7 @@
 [
 "7769",
 "Sabonete Flor De Ypê 85g Suave Maça E Framboesa",
-1.19,
+1.29,
 1.49,
 "7896098902233",
 "https://www.spanionline.com.br/produtos/detalhe/7769/sabonete-flor-de-ype-85g-suave-maca-e-framboesa",
@@ -23856,6 +23768,17 @@
 "Hortifruti"
 ],
 [
+"12254",
+"Antisséptico Bucal Listerine Leve 500ml Pague 350ml Melancia",
+17.9,
+19.49,
+"7891010256050",
+"https://www.spanionline.com.br/produtos/detalhe/12254/antisseptico-bucal-listerine-leve-500ml-pague-350ml-melancia",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b87e7065-397e-4cec-bc6a-8be14d9be640.jpg",
+"",
+"Hortifruti"
+],
+[
 "12020",
 "Água De Coco Sococo 200ml Melancia",
 1.99,
@@ -23933,17 +23856,6 @@
 "Hortifruti"
 ],
 [
-"2757",
-"Uva Thompson Bandeja 500g",
-9.9,
-0,
-"7908046707736",
-"https://www.spanionline.com.br/produtos/detalhe/2757/uva-thompson-bandeja-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3096368e-422a-48cb-a7c2-a504349d0d30.jpg",
-"",
-"Hortifruti"
-],
-[
 "15719",
 "Uva Passa Clara Frunut 200g",
 12.9,
@@ -23951,6 +23863,17 @@
 "7898689481585",
 "https://www.spanionline.com.br/produtos/detalhe/15719/uva-passa-clara-frunut-200g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d7fe9259-e4f7-487f-b479-f6e2d663e785.jpg",
+"",
+"Hortifruti"
+],
+[
+"2757",
+"Uva Thompson Bandeja 500g",
+9.9,
+0,
+"7908046707736",
+"https://www.spanionline.com.br/produtos/detalhe/2757/uva-thompson-bandeja-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3096368e-422a-48cb-a7c2-a504349d0d30.jpg",
 "",
 "Hortifruti"
 ],
@@ -23977,13 +23900,13 @@
 "Hortifruti"
 ],
 [
-"12313",
-"Suco Del Valle Frut 1,5l Uva",
-7.29,
-7.89,
-"7894900550061",
-"https://www.spanionline.com.br/produtos/detalhe/12313/suco-del-valle-frut-15l-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e8f482d7-61d8-464b-84c6-adf218f3a543.jpg",
+"12069",
+"Refresco Frisco 18g Uva",
+0.75,
+0.79,
+"7896045112104",
+"https://www.spanionline.com.br/produtos/detalhe/12069/refresco-frisco-18g-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/364a1e4d-4309-4ec5-b7cc-36cfa00742a0.jpg",
 "",
 "Hortifruti"
 ],
@@ -24065,17 +23988,6 @@
 "Hortifruti"
 ],
 [
-"12069",
-"Refresco Frisco 18g Uva",
-0.75,
-0.79,
-"7896045112104",
-"https://www.spanionline.com.br/produtos/detalhe/12069/refresco-frisco-18g-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/364a1e4d-4309-4ec5-b7cc-36cfa00742a0.jpg",
-"",
-"Hortifruti"
-],
-[
 "12223",
 "Hidrotônico Powerade 500ml Uva",
 4.49,
@@ -24083,6 +23995,17 @@
 "7894900501001",
 "https://www.spanionline.com.br/produtos/detalhe/12223/hidrotonico-powerade-500ml-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/de448ed9-4779-4cde-b9a4-9cf4da4f01ab.jpg",
+"",
+"Hortifruti"
+],
+[
+"12313",
+"Suco Del Valle Frut 1,5l Uva",
+7.29,
+7.89,
+"7894900550061",
+"https://www.spanionline.com.br/produtos/detalhe/12313/suco-del-valle-frut-15l-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e8f482d7-61d8-464b-84c6-adf218f3a543.jpg",
 "",
 "Hortifruti"
 ],
@@ -24098,17 +24021,6 @@
 "Hortifruti"
 ],
 [
-"14924",
-"Refresco Maguary 1l Uva",
-5.49,
-5.99,
-"7896005404195",
-"https://www.spanionline.com.br/produtos/detalhe/14924/refresco-maguary-1l-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a82508c1-9c0d-40e5-a712-0538ab26622e.jpg",
-"",
-"Hortifruti"
-],
-[
 "15303",
 "Shampoo 352ml + Condicionador 200ml Skala Uva",
 12.9,
@@ -24116,17 +24028,6 @@
 "7897042020324",
 "https://www.spanionline.com.br/produtos/detalhe/15303/shampoo-352ml--condicionador-200ml-skala-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e936dee1-523e-41f7-bcf3-0b6666878a67.jpg",
-"",
-"Hortifruti"
-],
-[
-"15132",
-"Suco Aurora Integral 200ml Uva Tinto",
-3.49,
-3.69,
-"7891141029318",
-"https://www.spanionline.com.br/produtos/detalhe/15132/suco-aurora-integral-200ml-uva-tinto",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ffc23712-1f7d-421a-b25e-2e8f5fde23d8.jpg",
 "",
 "Hortifruti"
 ],
@@ -24142,24 +24043,24 @@
 "Hortifruti"
 ],
 [
-"3875",
-"Suco Misto Fruit Shoot 150ml Uva",
-1.29,
-1.39,
-"7896000597250",
-"https://www.spanionline.com.br/produtos/detalhe/3875/suco-misto-fruit-shoot-150ml-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fdfac67d-b86c-4b70-93f1-edad21ec1261.jpg",
+"14924",
+"Refresco Maguary 1l Uva",
+5.49,
+5.99,
+"7896005404195",
+"https://www.spanionline.com.br/produtos/detalhe/14924/refresco-maguary-1l-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a82508c1-9c0d-40e5-a712-0538ab26622e.jpg",
 "",
 "Hortifruti"
 ],
 [
-"3830",
-"Suco Integral Casa De Bento 1l Uva",
-19.9,
-20.9,
-"7891141023910",
-"https://www.spanionline.com.br/produtos/detalhe/3830/suco-integral-casa-de-bento-1l-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4f2e5641-bf44-48e4-b889-0899ac7aa84d.jpg",
+"15132",
+"Suco Aurora Integral 200ml Uva Tinto",
+3.49,
+3.69,
+"7891141029318",
+"https://www.spanionline.com.br/produtos/detalhe/15132/suco-aurora-integral-200ml-uva-tinto",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ffc23712-1f7d-421a-b25e-2e8f5fde23d8.jpg",
 "",
 "Hortifruti"
 ],
@@ -24263,6 +24164,28 @@
 "Hortifruti"
 ],
 [
+"3830",
+"Suco Integral Casa De Bento 1l Uva",
+19.9,
+20.9,
+"7891141023910",
+"https://www.spanionline.com.br/produtos/detalhe/3830/suco-integral-casa-de-bento-1l-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4f2e5641-bf44-48e4-b889-0899ac7aa84d.jpg",
+"",
+"Hortifruti"
+],
+[
+"3875",
+"Suco Misto Fruit Shoot 150ml Uva",
+1.29,
+1.39,
+"7896000597250",
+"https://www.spanionline.com.br/produtos/detalhe/3875/suco-misto-fruit-shoot-150ml-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fdfac67d-b86c-4b70-93f1-edad21ec1261.jpg",
+"",
+"Hortifruti"
+],
+[
 "3891",
 "Suco Kapo 200ml Uva",
 2.49,
@@ -24296,13 +24219,13 @@
 "Hortifruti"
 ],
 [
-"2126",
-"Luva Multiuso Limppano Média",
-14.9,
+"2124",
+"Luva Multiuso Condor Grande",
+15.9,
 0,
-"7896021624539",
-"https://www.spanionline.com.br/produtos/detalhe/2126/luva-multiuso-limppano-media",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/048ce4af-501a-4665-8ed8-0c5c3a6e5ae0.jpg",
+"7891055126400",
+"https://www.spanionline.com.br/produtos/detalhe/2124/luva-multiuso-condor-grande",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/07dc93e7-a1a4-4cd1-a460-606dc6d762c0.jpg",
 "",
 "Hortifruti"
 ],
@@ -24318,13 +24241,13 @@
 "Hortifruti"
 ],
 [
-"2124",
-"Luva Multiuso Condor Grande",
-15.9,
+"2126",
+"Luva Multiuso Limppano Média",
+14.9,
 0,
-"7891055126400",
-"https://www.spanionline.com.br/produtos/detalhe/2124/luva-multiuso-condor-grande",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/07dc93e7-a1a4-4cd1-a460-606dc6d762c0.jpg",
+"7896021624539",
+"https://www.spanionline.com.br/produtos/detalhe/2126/luva-multiuso-limppano-media",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/048ce4af-501a-4665-8ed8-0c5c3a6e5ae0.jpg",
 "",
 "Hortifruti"
 ],
@@ -24336,17 +24259,6 @@
 "7891055126301",
 "https://www.spanionline.com.br/produtos/detalhe/2123/luva-multi-uso-condor-media",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ecafd9c0-639c-40e9-a811-c460770ffb68.jpg",
-"",
-"Hortifruti"
-],
-[
-"9829",
-"Luva Latéx Danny Silver Grip Azul G",
-8.9,
-9.79,
-"7896353873285",
-"https://www.spanionline.com.br/produtos/detalhe/9829/luva-latex-danny-silver-grip-azul-g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/da356315-c049-4616-be51-f45e01ca2431.jpg",
 "",
 "Hortifruti"
 ],
@@ -24402,6 +24314,17 @@
 "7896353873261",
 "https://www.spanionline.com.br/produtos/detalhe/9828/luva-latex-danny-silver-grip-azul-p",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/833ff3a6-b7cf-4812-8545-0dea4a8e460b.jpg",
+"",
+"Hortifruti"
+],
+[
+"9829",
+"Luva Latéx Danny Silver Grip Azul G",
+8.9,
+9.79,
+"7896353873285",
+"https://www.spanionline.com.br/produtos/detalhe/9829/luva-latex-danny-silver-grip-azul-g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/da356315-c049-4616-be51-f45e01ca2431.jpg",
 "",
 "Hortifruti"
 ],
@@ -25715,46 +25638,24 @@
 "Bebidas"
 ],
 [
-"9069",
-"Sabão Em Barra Ypê Glicerinado Neutro C/5 Unidades De 160g",
-13.95,
-14.95,
-"7896098905906",
-"https://www.spanionline.com.br/produtos/detalhe/9069/sabao-em-barra-ype-glicerinado-neutro-c5-unidades-de-160g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/847ff686-c6c0-4f8c-aac3-606be12a5658.jpg",
+"1343",
+"Sabão Em Pasta Urca 500g",
+8.9,
+9.9,
+"7896056400047",
+"https://www.spanionline.com.br/produtos/detalhe/1343/sabao-em-pasta-urca-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e85e1aff-b271-480c-952b-8b0f7e314f9c.jpg",
 "",
 "Limpeza"
 ],
 [
-"9070",
-"Sabão Em Barra Ypê Neutro 160g Glicerinado",
-2.79,
-2.99,
-"7896098905913",
-"https://www.spanionline.com.br/produtos/detalhe/9070/sabao-em-barra-ype-neutro-160g-glicerinado",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/347a1e9c-04dd-4b82-bade-5af6c1b15934.jpg",
-"",
-"Limpeza"
-],
-[
-"9071",
-"Sabão Barra Ypê Multiativo Glicerinado 5x160g",
-14.9,
-15.9,
-"7896098905937",
-"https://www.spanionline.com.br/produtos/detalhe/9071/sabao-barra-ype-multiativo-glicerinado-5x160g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0d269ae4-e1a5-46a0-9825-12540da45121.jpg",
-"",
-"Limpeza"
-],
-[
-"11012",
-"Sabão Em Pó Lava Roupas Concentrado Tixan Ypê 4kg",
-37.6,
-0,
-"7896098909881",
-"https://www.spanionline.com.br/produtos/detalhe/11012/sabao-em-po-lava-roupas-concentrado-tixan-ype-4kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7ef9a9df-9a61-4bec-9622-477b4e664b87.jpg",
+"14986",
+"Sabão Em Barra Ypê 160g Coco",
+3.19,
+4.39,
+"7896098905999",
+"https://www.spanionline.com.br/produtos/detalhe/14986/sabao-em-barra-ype-160g-coco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1ea0d514-7be3-4e51-9f32-043c382241d1.jpg",
 "",
 "Limpeza"
 ],
@@ -25770,13 +25671,101 @@
 "Limpeza"
 ],
 [
-"14986",
-"Sabão Em Barra Ypê 160g Coco",
-3.19,
-4.39,
-"7896098905999",
-"https://www.spanionline.com.br/produtos/detalhe/14986/sabao-em-barra-ype-160g-coco",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1ea0d514-7be3-4e51-9f32-043c382241d1.jpg",
+"12481",
+"Sabão Em Barra Urca 180g Coco",
+3.59,
+3.9,
+"7896056407121",
+"https://www.spanionline.com.br/produtos/detalhe/12481/sabao-em-barra-urca-180g-coco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d389f15e-f59f-490e-a762-93a6a6489447.jpg",
+"",
+"Limpeza"
+],
+[
+"12480",
+"Sabão Em Barra Ufe 180g Coco",
+5.29,
+5.99,
+"7896056407077",
+"https://www.spanionline.com.br/produtos/detalhe/12480/sabao-em-barra-ufe-180g-coco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c1f1eccf-48a5-481e-a727-3e8b53ab3751.jpg",
+"",
+"Limpeza"
+],
+[
+"12479",
+"Sabão Em Barra Urca 5x180g Coco",
+14.9,
+15.9,
+"7896056407107",
+"https://www.spanionline.com.br/produtos/detalhe/12479/sabao-em-barra-urca-5x180g-coco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/793972e7-7ea2-49fd-8ece-dc528b35cfaf.jpg",
+"",
+"Limpeza"
+],
+[
+"11012",
+"Sabão Em Pó Lava Roupas Concentrado Tixan Ypê 4kg",
+37.6,
+0,
+"7896098909881",
+"https://www.spanionline.com.br/produtos/detalhe/11012/sabao-em-po-lava-roupas-concentrado-tixan-ype-4kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7ef9a9df-9a61-4bec-9622-477b4e664b87.jpg",
+"",
+"Limpeza"
+],
+[
+"9071",
+"Sabão Barra Ypê Multiativo Glicerinado 5x160g",
+14.9,
+15.9,
+"7896098905937",
+"https://www.spanionline.com.br/produtos/detalhe/9071/sabao-barra-ype-multiativo-glicerinado-5x160g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0d269ae4-e1a5-46a0-9825-12540da45121.jpg",
+"",
+"Limpeza"
+],
+[
+"9070",
+"Sabão Em Barra Ypê Neutro 160g Glicerinado",
+2.79,
+2.99,
+"7896098905913",
+"https://www.spanionline.com.br/produtos/detalhe/9070/sabao-em-barra-ype-neutro-160g-glicerinado",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/347a1e9c-04dd-4b82-bade-5af6c1b15934.jpg",
+"",
+"Limpeza"
+],
+[
+"9069",
+"Sabão Em Barra Ypê Glicerinado Neutro C/5 Unidades De 160g",
+13.95,
+14.95,
+"7896098905906",
+"https://www.spanionline.com.br/produtos/detalhe/9069/sabao-em-barra-ype-glicerinado-neutro-c5-unidades-de-160g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/847ff686-c6c0-4f8c-aac3-606be12a5658.jpg",
+"",
+"Limpeza"
+],
+[
+"1342",
+"Sabão Em Pasta Ufe 500g",
+12.39,
+13.39,
+"7896060401467",
+"https://www.spanionline.com.br/produtos/detalhe/1342/sabao-em-pasta-ufe-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5b0cfea1-b077-4b5f-bf48-8deddacab792.jpg",
+"",
+"Limpeza"
+],
+[
+"12478",
+"Sabão Em Barra Ufe 5x180g Coco",
+22.9,
+24.9,
+"7896056407084",
+"https://www.spanionline.com.br/produtos/detalhe/12478/sabao-em-barra-ufe-5x180g-coco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/621c6e2a-3531-4002-af72-bdc07433a0db.jpg",
 "",
 "Limpeza"
 ],
@@ -27970,270 +27959,6 @@
 "Limpeza"
 ],
 [
-"521",
-"Desinfetante Pinho Sol 1.75l Tradicional",
-21.49,
-23.49,
-"7891024037362",
-"https://www.spanionline.com.br/produtos/detalhe/521/desinfetante-pinho-sol-175l-tradicional",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3e3c5829-d25a-4a47-bf52-9c2c50d9949d.jpg",
-"",
-"Limpeza"
-],
-[
-"525",
-"Desinfetante Pinho Sol 500ml Original",
-8.98,
-9.9,
-"7891024194102",
-"https://www.spanionline.com.br/produtos/detalhe/525/desinfetante-pinho-sol-500ml-original",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e98bf04b-f29d-43de-a656-40725feacd68.jpg",
-"",
-"Limpeza"
-],
-[
-"531",
-"Desinfetante Sanol 2l Floral",
-6.89,
-7.89,
-"7896183300173",
-"https://www.spanionline.com.br/produtos/detalhe/531/desinfetante-sanol-2l-floral",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bd580c5d-3c6f-4cec-a5f4-ae0ae3818cf7.jpg",
-"",
-"Limpeza"
-],
-[
-"532",
-"Desinfetante Sanol 2l Lavanda",
-6.89,
-7.89,
-"7896183301019",
-"https://www.spanionline.com.br/produtos/detalhe/532/desinfetante-sanol-2l-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f5bfce0d-2a29-4feb-9e17-6946f1f257ec.jpg",
-"",
-"Limpeza"
-],
-[
-"533",
-"Desinfetante Sanol 2l Talco",
-6.89,
-7.89,
-"7896183302429",
-"https://www.spanionline.com.br/produtos/detalhe/533/desinfetante-sanol-2l-talco",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/df8e1a43-cb27-419f-b850-adc7f24f20f7.jpg",
-"",
-"Limpeza"
-],
-[
-"534",
-"Desinfetante Sanol 5l Eucalipto",
-16.49,
-0,
-"7896183305109",
-"https://www.spanionline.com.br/produtos/detalhe/534/desinfetante-sanol-5l-eucalipto",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e59b5809-ea4b-4be5-be01-cbed8bfd066a.jpg",
-"",
-"Limpeza"
-],
-[
-"536",
-"Desinfetante Sanol 5l Lavanda",
-16.49,
-0,
-"7896183308667",
-"https://www.spanionline.com.br/produtos/detalhe/536/desinfetante-sanol-5l-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8c7dbd45-52a1-4f1f-8215-18b14d311015.jpg",
-"",
-"Limpeza"
-],
-[
-"539",
-"Desinfetante Urca 2l Eucalipto",
-6.69,
-7.1,
-"7896056404724",
-"https://www.spanionline.com.br/produtos/detalhe/539/desinfetante-urca-2l-eucalipto",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b43dc86c-3944-4499-b4e7-7935bd0d7e1e.jpg",
-"",
-"Limpeza"
-],
-[
-"540",
-"Desinfetante Urca 2l Floral Brisa",
-6.69,
-7.1,
-"7896056402485",
-"https://www.spanionline.com.br/produtos/detalhe/540/desinfetante-urca-2l-floral-brisa",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5358fb1c-542e-449e-b16b-dd3036d687c7.jpg",
-"",
-"Limpeza"
-],
-[
-"541",
-"Desinfetante Urca 2l Eucalipto Fresh",
-6.69,
-7.1,
-"7896056402478",
-"https://www.spanionline.com.br/produtos/detalhe/541/desinfetante-urca-2l-eucalipto-fresh",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ce6c62d1-522e-436e-b417-51741dcf3f92.jpg",
-"",
-"Limpeza"
-],
-[
-"542",
-"Desinfetante Urca 2l Lavanda",
-6.69,
-7.1,
-"7896056401549",
-"https://www.spanionline.com.br/produtos/detalhe/542/desinfetante-urca-2l-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b92801a1-cec6-463c-8381-766b51eab387.jpg",
-"",
-"Limpeza"
-],
-[
-"543",
-"Desinfetante Urca 2l Tradicional",
-6.69,
-7.1,
-"7896056401044",
-"https://www.spanionline.com.br/produtos/detalhe/543/desinfetante-urca-2l-tradicional",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5f1546b2-b4b4-45af-94dc-4880c16a3e60.jpg",
-"",
-"Limpeza"
-],
-[
-"544",
-"Desinfetante Pinho Urca 500ml Floral",
-2.69,
-2.96,
-"7896056402690",
-"https://www.spanionline.com.br/produtos/detalhe/544/desinfetante-pinho-urca-500ml-floral",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/16a5a178-01d3-43ca-8bcb-19b35353a599.jpg",
-"",
-"Limpeza"
-],
-[
-"546",
-"Desinfetante Urca Pinho 500ml Tradicional",
-2.69,
-2.96,
-"7896056401525",
-"https://www.spanionline.com.br/produtos/detalhe/546/desinfetante-urca-pinho-500ml-tradicional",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b943040a-3c99-4b0d-81e2-b585793cae0d.jpg",
-"",
-"Limpeza"
-],
-[
-"547",
-"Desinfetante Urca 5l Lavanda",
-13.9,
-0,
-"7896056402744",
-"https://www.spanionline.com.br/produtos/detalhe/547/desinfetante-urca-5l-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3b92d0aa-a7af-45c2-90cf-2d809e0c0bef.jpg",
-"",
-"Limpeza"
-],
-[
-"549",
-"Desinfetante Ypê Bak 500ml Lavanda",
-4.29,
-4.79,
-"7896098903629",
-"https://www.spanionline.com.br/produtos/detalhe/549/desinfetante-ype-bak-500ml-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e78790cd-52fb-4c43-a367-a3c0c0b547e5.jpg",
-"",
-"Limpeza"
-],
-[
-"550",
-"Desinfetante Ypê Bak 5l Lavanda",
-29.9,
-0,
-"7896098903520",
-"https://www.spanionline.com.br/produtos/detalhe/550/desinfetante-ype-bak-5l-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d68e5856-85a3-483f-9d5e-f45ab23a94f0.jpg",
-"",
-"Limpeza"
-],
-[
-"3273",
-"Desinfetante Lysoform 1l Original",
-16.9,
-17.9,
-"7897000800548",
-"https://www.spanionline.com.br/produtos/detalhe/3273/desinfetante-lysoform-1l-original",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f8da0546-7654-4536-ac28-090bafc8e5d2.jpg",
-"",
-"Limpeza"
-],
-[
-"3275",
-"Desinfetante Lysoform 5l Original",
-40.9,
-58.9,
-"7897000800432",
-"https://www.spanionline.com.br/produtos/detalhe/3275/desinfetante-lysoform-5l-original",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b4265f51-337d-4fa7-9a25-8cd4000f2bd0.jpg",
-"",
-"Limpeza"
-],
-[
-"7693",
-"Desinfetante Sanol 1l Força Bruta",
-10.99,
-11.99,
-"7896183312770",
-"https://www.spanionline.com.br/produtos/detalhe/7693/desinfetante-sanol-1l-forca-bruta",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c6a27a41-00d8-4f29-a03b-a878cb8eb2b4.jpg",
-"",
-"Limpeza"
-],
-[
-"7880",
-"Desinfetante Pinho Sol 1.75l Naturals Lavanda",
-21.49,
-23.49,
-"7509546662794",
-"https://www.spanionline.com.br/produtos/detalhe/7880/desinfetante-pinho-sol-175l-naturals-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cff4d8aa-00f9-47e5-ba55-36e019d7b4c8.jpg",
-"",
-"Limpeza"
-],
-[
-"7884",
-"Desinfetante Pinho Sol 1.75l Lavanda",
-21.49,
-23.49,
-"7891024037379",
-"https://www.spanionline.com.br/produtos/detalhe/7884/desinfetante-pinho-sol-175l-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/817009e0-82d1-48f6-828d-458974e51273.jpg",
-"",
-"Limpeza"
-],
-[
-"8368",
-"Desinfetante Triex 500ml Aromas Do Pinho",
-2.49,
-2.85,
-"7896527700133",
-"https://www.spanionline.com.br/produtos/detalhe/8368/desinfetante-triex-500ml-aromas-do-pinho",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/53e1f82f-3e6b-45ef-bd1b-ff5eada99075.jpg",
-"",
-"Limpeza"
-],
-[
-"8369",
-"Desinfetante Triex 500ml Flores Da Primavera",
-2.49,
-2.85,
-"7896527700560",
-"https://www.spanionline.com.br/produtos/detalhe/8369/desinfetante-triex-500ml-flores-da-primavera",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3d34386d-b948-464b-ad34-806b58da6b84.jpg",
-"",
-"Limpeza"
-],
-[
 "8371",
 "Desinfetante Triex 500ml Lavandas Do Campo",
 2.49,
@@ -28340,6 +28065,17 @@
 "7896098903698",
 "https://www.spanionline.com.br/produtos/detalhe/10942/desinfetante-ype-bak-2l-lavanda",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9e19eb18-a39e-4d49-ac14-9b82bf4b6ff1.jpg",
+"",
+"Limpeza"
+],
+[
+"521",
+"Desinfetante Pinho Sol 1.75l Tradicional",
+21.49,
+23.49,
+"7891024037362",
+"https://www.spanionline.com.br/produtos/detalhe/521/desinfetante-pinho-sol-175l-tradicional",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3e3c5829-d25a-4a47-bf52-9c2c50d9949d.jpg",
 "",
 "Limpeza"
 ],
@@ -28465,13 +28201,255 @@
 "Limpeza"
 ],
 [
-"13843",
-"Limpador Banheiro Desinfetante Pato 750ml Oferta Especial Marine",
-14.9,
-16.39,
-"7894650013571",
-"https://www.spanionline.com.br/produtos/detalhe/13843/limpador-banheiro-desinfetante-pato-750ml-oferta-especial-marine",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cc4c5ac1-e593-4ac2-a2fa-cf71a9b1a1ae.jpg",
+"8368",
+"Desinfetante Triex 500ml Aromas Do Pinho",
+2.49,
+2.85,
+"7896527700133",
+"https://www.spanionline.com.br/produtos/detalhe/8368/desinfetante-triex-500ml-aromas-do-pinho",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/53e1f82f-3e6b-45ef-bd1b-ff5eada99075.jpg",
+"",
+"Limpeza"
+],
+[
+"525",
+"Desinfetante Pinho Sol 500ml Original",
+8.98,
+9.9,
+"7891024194102",
+"https://www.spanionline.com.br/produtos/detalhe/525/desinfetante-pinho-sol-500ml-original",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e98bf04b-f29d-43de-a656-40725feacd68.jpg",
+"",
+"Limpeza"
+],
+[
+"531",
+"Desinfetante Sanol 2l Floral",
+6.89,
+7.89,
+"7896183300173",
+"https://www.spanionline.com.br/produtos/detalhe/531/desinfetante-sanol-2l-floral",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bd580c5d-3c6f-4cec-a5f4-ae0ae3818cf7.jpg",
+"",
+"Limpeza"
+],
+[
+"532",
+"Desinfetante Sanol 2l Lavanda",
+6.89,
+7.89,
+"7896183301019",
+"https://www.spanionline.com.br/produtos/detalhe/532/desinfetante-sanol-2l-lavanda",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f5bfce0d-2a29-4feb-9e17-6946f1f257ec.jpg",
+"",
+"Limpeza"
+],
+[
+"533",
+"Desinfetante Sanol 2l Talco",
+6.89,
+7.89,
+"7896183302429",
+"https://www.spanionline.com.br/produtos/detalhe/533/desinfetante-sanol-2l-talco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/df8e1a43-cb27-419f-b850-adc7f24f20f7.jpg",
+"",
+"Limpeza"
+],
+[
+"534",
+"Desinfetante Sanol 5l Eucalipto",
+16.49,
+0,
+"7896183305109",
+"https://www.spanionline.com.br/produtos/detalhe/534/desinfetante-sanol-5l-eucalipto",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e59b5809-ea4b-4be5-be01-cbed8bfd066a.jpg",
+"",
+"Limpeza"
+],
+[
+"536",
+"Desinfetante Sanol 5l Lavanda",
+16.49,
+0,
+"7896183308667",
+"https://www.spanionline.com.br/produtos/detalhe/536/desinfetante-sanol-5l-lavanda",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8c7dbd45-52a1-4f1f-8215-18b14d311015.jpg",
+"",
+"Limpeza"
+],
+[
+"539",
+"Desinfetante Urca 2l Eucalipto",
+6.69,
+7.1,
+"7896056404724",
+"https://www.spanionline.com.br/produtos/detalhe/539/desinfetante-urca-2l-eucalipto",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b43dc86c-3944-4499-b4e7-7935bd0d7e1e.jpg",
+"",
+"Limpeza"
+],
+[
+"540",
+"Desinfetante Urca 2l Floral Brisa",
+6.69,
+7.1,
+"7896056402485",
+"https://www.spanionline.com.br/produtos/detalhe/540/desinfetante-urca-2l-floral-brisa",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5358fb1c-542e-449e-b16b-dd3036d687c7.jpg",
+"",
+"Limpeza"
+],
+[
+"541",
+"Desinfetante Urca 2l Eucalipto Fresh",
+6.69,
+7.1,
+"7896056402478",
+"https://www.spanionline.com.br/produtos/detalhe/541/desinfetante-urca-2l-eucalipto-fresh",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ce6c62d1-522e-436e-b417-51741dcf3f92.jpg",
+"",
+"Limpeza"
+],
+[
+"542",
+"Desinfetante Urca 2l Lavanda",
+6.69,
+7.1,
+"7896056401549",
+"https://www.spanionline.com.br/produtos/detalhe/542/desinfetante-urca-2l-lavanda",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b92801a1-cec6-463c-8381-766b51eab387.jpg",
+"",
+"Limpeza"
+],
+[
+"544",
+"Desinfetante Pinho Urca 500ml Floral",
+2.69,
+2.96,
+"7896056402690",
+"https://www.spanionline.com.br/produtos/detalhe/544/desinfetante-pinho-urca-500ml-floral",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/16a5a178-01d3-43ca-8bcb-19b35353a599.jpg",
+"",
+"Limpeza"
+],
+[
+"8369",
+"Desinfetante Triex 500ml Flores Da Primavera",
+2.49,
+2.85,
+"7896527700560",
+"https://www.spanionline.com.br/produtos/detalhe/8369/desinfetante-triex-500ml-flores-da-primavera",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3d34386d-b948-464b-ad34-806b58da6b84.jpg",
+"",
+"Limpeza"
+],
+[
+"7884",
+"Desinfetante Pinho Sol 1.75l Lavanda",
+21.49,
+23.49,
+"7891024037379",
+"https://www.spanionline.com.br/produtos/detalhe/7884/desinfetante-pinho-sol-175l-lavanda",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/817009e0-82d1-48f6-828d-458974e51273.jpg",
+"",
+"Limpeza"
+],
+[
+"7880",
+"Desinfetante Pinho Sol 1.75l Naturals Lavanda",
+21.49,
+23.49,
+"7509546662794",
+"https://www.spanionline.com.br/produtos/detalhe/7880/desinfetante-pinho-sol-175l-naturals-lavanda",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cff4d8aa-00f9-47e5-ba55-36e019d7b4c8.jpg",
+"",
+"Limpeza"
+],
+[
+"7693",
+"Desinfetante Sanol 1l Força Bruta",
+10.99,
+11.99,
+"7896183312770",
+"https://www.spanionline.com.br/produtos/detalhe/7693/desinfetante-sanol-1l-forca-bruta",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c6a27a41-00d8-4f29-a03b-a878cb8eb2b4.jpg",
+"",
+"Limpeza"
+],
+[
+"3275",
+"Desinfetante Lysoform 5l Original",
+40.9,
+58.9,
+"7897000800432",
+"https://www.spanionline.com.br/produtos/detalhe/3275/desinfetante-lysoform-5l-original",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b4265f51-337d-4fa7-9a25-8cd4000f2bd0.jpg",
+"",
+"Limpeza"
+],
+[
+"3273",
+"Desinfetante Lysoform 1l Original",
+16.9,
+17.9,
+"7897000800548",
+"https://www.spanionline.com.br/produtos/detalhe/3273/desinfetante-lysoform-1l-original",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f8da0546-7654-4536-ac28-090bafc8e5d2.jpg",
+"",
+"Limpeza"
+],
+[
+"550",
+"Desinfetante Ypê Bak 5l Lavanda",
+29.9,
+0,
+"7896098903520",
+"https://www.spanionline.com.br/produtos/detalhe/550/desinfetante-ype-bak-5l-lavanda",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d68e5856-85a3-483f-9d5e-f45ab23a94f0.jpg",
+"",
+"Limpeza"
+],
+[
+"549",
+"Desinfetante Ypê Bak 500ml Lavanda",
+4.29,
+4.79,
+"7896098903629",
+"https://www.spanionline.com.br/produtos/detalhe/549/desinfetante-ype-bak-500ml-lavanda",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e78790cd-52fb-4c43-a367-a3c0c0b547e5.jpg",
+"",
+"Limpeza"
+],
+[
+"547",
+"Desinfetante Urca 5l Lavanda",
+13.9,
+0,
+"7896056402744",
+"https://www.spanionline.com.br/produtos/detalhe/547/desinfetante-urca-5l-lavanda",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3b92d0aa-a7af-45c2-90cf-2d809e0c0bef.jpg",
+"",
+"Limpeza"
+],
+[
+"546",
+"Desinfetante Urca Pinho 500ml Tradicional",
+2.69,
+2.96,
+"7896056401525",
+"https://www.spanionline.com.br/produtos/detalhe/546/desinfetante-urca-pinho-500ml-tradicional",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b943040a-3c99-4b0d-81e2-b585793cae0d.jpg",
+"",
+"Limpeza"
+],
+[
+"543",
+"Desinfetante Urca 2l Tradicional",
+6.69,
+7.1,
+"7896056401044",
+"https://www.spanionline.com.br/produtos/detalhe/543/desinfetante-urca-2l-tradicional",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5f1546b2-b4b4-45af-94dc-4880c16a3e60.jpg",
 "",
 "Limpeza"
 ],
@@ -28487,79 +28465,13 @@
 "Limpeza"
 ],
 [
-"2997",
-"Gel Adesivo Sanitário Pato 38g Refil Com 6 Discos Citrus",
-15.9,
-17.55,
-"7894650002674",
-"https://www.spanionline.com.br/produtos/detalhe/2997/gel-adesivo-sanitario-pato-38g-refil-com-6-discos-citrus",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/13db4460-aec7-4dcc-88a2-7faf47af8a1e.jpg",
-"",
-"Limpeza"
-],
-[
-"2998",
-"Gel Adesivo Sanitário Pato 38g Refil Com 6 Discos Marine",
-15.9,
-17.55,
-"7894650002667",
-"https://www.spanionline.com.br/produtos/detalhe/2998/gel-adesivo-sanitario-pato-38g-refil-com-6-discos-marine",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ca129d01-17e3-435e-b907-66a8e3343688.jpg",
-"",
-"Limpeza"
-],
-[
-"13453",
-"Higienizador Sanitário Lipex Marine P/caixa Acoplada 50g",
-7.99,
-8.99,
-"7896671000233",
-"https://www.spanionline.com.br/produtos/detalhe/13453/higienizador-sanitario-lipex-marine-pcaixa-acoplada-50g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5084fe6b-a921-4e6a-a230-2ea3cbe6c41d.jpg",
-"",
-"Limpeza"
-],
-[
-"13855",
-"Gel Adesivo Sanitário Pato 38g Refil Com 6 Discos Lavanda",
-15.9,
-17.55,
-"7894650012345",
-"https://www.spanionline.com.br/produtos/detalhe/13855/gel-adesivo-sanitario-pato-38g-refil-com-6-discos-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a1f6ef40-0333-42b5-a6b3-7db035e31119.jpg",
-"",
-"Limpeza"
-],
-[
-"13856",
-"Lysoform Aerossol Superfícies 360ml Citrus Spray",
-24.9,
-35.9,
-"7894650007099",
-"https://www.spanionline.com.br/produtos/detalhe/13856/lysoform-aerossol-superficies-360ml-citrus-spray",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f8e9fcce-4341-4858-a037-127cad187da7.jpg",
-"",
-"Limpeza"
-],
-[
-"14742",
-"Desinf Lysoform 2l, Lavanda",
-27.9,
-29.9,
-"7894650009925",
-"https://www.spanionline.com.br/produtos/detalhe/14742/desinf-lysoform-2l-lavanda",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2fc2fa94-a2dc-4076-a716-ef3315b30e83.jpg",
-"",
-"Limpeza"
-],
-[
-"14743",
-"Desinf Lysoform 2l, Citrus",
-27.9,
-29.9,
-"7894650010013",
-"https://www.spanionline.com.br/produtos/detalhe/14743/desinf-lysoform-2l-citrus",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/769384dc-a0df-4a7c-8ab5-abbfeb4c9295.jpg",
+"13843",
+"Limpador Banheiro Desinfetante Pato 750ml Oferta Especial Marine",
+14.9,
+16.39,
+"7894650013571",
+"https://www.spanionline.com.br/produtos/detalhe/13843/limpador-banheiro-desinfetante-pato-750ml-oferta-especial-marine",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cc4c5ac1-e593-4ac2-a2fa-cf71a9b1a1ae.jpg",
 "",
 "Limpeza"
 ],
@@ -30973,17 +30885,6 @@
 "Limpeza"
 ],
 [
-"12707",
-"Sabonete Barra Hidratante Farnese 180g Puro E Hidratante",
-2.49,
-3.89,
-"7897751900238",
-"https://www.spanionline.com.br/produtos/detalhe/12707/sabonete-barra-hidratante-farnese-180g-puro-e-hidratante",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8e014da1-a156-48ba-b523-6991b2ad8f4b.jpg",
-"",
-"Limpeza"
-],
-[
 "12711",
 "Sabonete Barra Hidratante Farnese 85g Frutas Vermelhas",
 0.99,
@@ -32161,6 +32062,61 @@
 "Higiene"
 ],
 [
+"6015",
+"Antiséptico Bucal Plax Leve 500ml Pague 350ml Fresh Mint",
+19.9,
+21.49,
+"7891024131183",
+"https://www.spanionline.com.br/produtos/detalhe/6015/antiseptico-bucal-plax-leve-500ml-pague-350ml-fresh-mint",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ad11725e-7c22-48e6-a75e-2f9f56a91663.jpg",
+"",
+"Higiene"
+],
+[
+"6018",
+"Antisséptico Colgate Total 1l Clean Mint",
+33.9,
+0,
+"7891024028841",
+"https://www.spanionline.com.br/produtos/detalhe/6018/antisseptico-colgate-total-1l-clean-mint",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d255d212-f8a7-4007-962f-8f8122dcd919.jpg",
+"",
+"Higiene"
+],
+[
+"6022",
+"Antisséptico Bucal Listerine Leve 500ml Pague 350ml Cool Mint Sem Álcool",
+17.9,
+19.49,
+"7891010974312",
+"https://www.spanionline.com.br/produtos/detalhe/6022/antisseptico-bucal-listerine-leve-500ml-pague-350ml-cool-mint-sem-alcool",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/33a1f7e9-c0ba-11e7-a6aa-063e6e4e9f3a.jpg",
+"",
+"Higiene"
+],
+[
+"11519",
+"Antiséptico Bucal Plax Leve 500ml Pague 350ml Ice",
+19.9,
+21.49,
+"7891024136133",
+"https://www.spanionline.com.br/produtos/detalhe/11519/antiseptico-bucal-plax-leve-500ml-pague-350ml-ice",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/32ddbdab-c9c0-49d4-8ff4-d1f70a394c76.jpg",
+"",
+"Higiene"
+],
+[
+"12291",
+"Antisséptico Plax 2l Ice Fusion",
+55.79,
+60.29,
+"7509546663050",
+"https://www.spanionline.com.br/produtos/detalhe/12291/antisseptico-plax-2l-ice-fusion",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a6be63d8-be57-46da-8112-5ddc8dc78fd3.jpg",
+"",
+"Higiene"
+],
+[
 "12292",
 "Antisséptico Plax 500ml Controle Odor",
 14.9,
@@ -32183,6 +32139,61 @@
 "Higiene"
 ],
 [
+"14099",
+"Antisséptico Bucal Listerine Leve 500ml Pague 350ml Cool Mint",
+17.9,
+19.49,
+"7891010256753",
+"https://www.spanionline.com.br/produtos/detalhe/14099/antisseptico-bucal-listerine-leve-500ml-pague-350ml-cool-mint",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4da58317-941e-4aec-bcf1-47a0341dfbaf.jpg",
+"",
+"Higiene"
+],
+[
+"14100",
+"Antisséptico Bucal Listerine 250ml Cool Mint",
+13.99,
+14.99,
+"7891010256746",
+"https://www.spanionline.com.br/produtos/detalhe/14100/antisseptico-bucal-listerine-250ml-cool-mint",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cdcd1831-36e5-499d-be43-b0f676b88d92.jpg",
+"",
+"Higiene"
+],
+[
+"14101",
+"Antisséptico Listerine 1l Cool Mint",
+29.99,
+33.49,
+"7891010256760",
+"https://www.spanionline.com.br/produtos/detalhe/14101/antisseptico-listerine-1l-cool-mint",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/634ce40e-37d1-4910-a7eb-6c9fd1958b5e.jpg",
+"",
+"Higiene"
+],
+[
+"14102",
+"Antisséptico Bucal Listerine 1l Cool Mint Sem Álcool",
+29.99,
+33.49,
+"7891010256777",
+"https://www.spanionline.com.br/produtos/detalhe/14102/antisseptico-bucal-listerine-1l-cool-mint-sem-alcool",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0e1758a3-a5b6-4be4-9e52-b11f3ae49d07.jpg",
+"",
+"Higiene"
+],
+[
+"14103",
+"Antisséptico Bucal Listerine 1,5l Cool Mint",
+42.9,
+0,
+"7702031244462",
+"https://www.spanionline.com.br/produtos/detalhe/14103/antisseptico-bucal-listerine-15l-cool-mint",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/471518c8-6003-40a1-a578-816ddfe81331.jpg",
+"",
+"Higiene"
+],
+[
 "14374",
 "Antisséptico Bucal Plax Colgate 1l Ice Infinity",
 19.9,
@@ -32190,6 +32201,17 @@
 "7891024027370",
 "https://www.spanionline.com.br/produtos/detalhe/14374/antisseptico-bucal-plax-colgate-1l-ice-infinity",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f468bdb4-9d28-4c64-a502-77db859c2db6.jpg",
+"",
+"Higiene"
+],
+[
+"14528",
+"Antisséptico Plax 2l Odor Control",
+44.9,
+48.49,
+"7509546699547",
+"https://www.spanionline.com.br/produtos/detalhe/14528/antisseptico-plax-2l-odor-control",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5cc36817-ed8c-4978-a614-ea7784eccd91.jpg",
 "",
 "Higiene"
 ],
@@ -32592,7 +32614,7 @@
 [
 "7767",
 "Sabonete Flor De Ypê 85g Suave Gardênia E Argan",
-1.19,
+1.29,
 1.49,
 "7896098902219",
 "https://www.spanionline.com.br/produtos/detalhe/7767/sabonete-flor-de-ype-85g-suave-gardenia-e-argan",
@@ -32603,7 +32625,7 @@
 [
 "7768",
 "Sabonete Flor De Ypê 85g Suave Frésia E Pêssego",
-1.19,
+1.29,
 1.49,
 "7896098902226",
 "https://www.spanionline.com.br/produtos/detalhe/7768/sabonete-flor-de-ype-85g-suave-fresia-e-pessego",
@@ -32614,7 +32636,7 @@
 [
 "7770",
 "Sabonete Flor De Ypê 85g Suave Coco E Alecrim",
-1.19,
+1.29,
 1.49,
 "7896098902257",
 "https://www.spanionline.com.br/produtos/detalhe/7770/sabonete-flor-de-ype-85g-suave-coco-e-alecrim",
@@ -32625,22 +32647,11 @@
 [
 "7772",
 "Sabonete Flor De Ypê 85g Suave La Damasco",
-1.19,
+1.29,
 1.49,
 "7896098902240",
 "https://www.spanionline.com.br/produtos/detalhe/7772/sabonete-flor-de-ype-85g-suave-la-damasco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bfb48fe3-345d-460d-b517-0aa55e2f4810.jpg",
-"",
-"Higiene"
-],
-[
-"7773",
-"Sabonete Flor De Ypê 85g B Amendoas",
-1.19,
-1.49,
-"7896098902271",
-"https://www.spanionline.com.br/produtos/detalhe/7773/sabonete-flor-de-ype-85g-b-amendoas",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dca29c1d-f01d-4e6b-b0e2-a9d6339aec93.jpg",
 "",
 "Higiene"
 ],
