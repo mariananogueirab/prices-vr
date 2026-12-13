@@ -5,7 +5,7 @@
 "site":"https://www.spanionline.com.br/",
 "loja":"Volta Redonda",
 "endereco":"Rodovia dos Metalúrgicos, 1033, São Geraldo",
-"atualizado":"2026-12-11T22:18-03:00",
+"atualizado":"2026-12-12T20:49-03:00",
 "itens":[
 [
 "3032",
@@ -3057,7 +3057,7 @@
 [
 "12081",
 "Salsicha Hot Dog Congelada Rezende 5kg",
-52.47,
+59.84,
 0,
 "",
 "https://www.spanionline.com.br/produtos/detalhe/12081/salsicha-hot-dog-congelada-rezende-5kg",
@@ -7246,17 +7246,6 @@
 "Mercearia"
 ],
 [
-"11237",
-"Pão De Mel Bolamel 400g Achocolatado",
-8.9,
-9.79,
-"7896372400172",
-"https://www.spanionline.com.br/produtos/detalhe/11237/pao-de-mel-bolamel-400g-achocolatado",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5ba7daf8-f5c5-46c1-9077-4bbd1c608401.jpg",
-"",
-"Mercearia"
-],
-[
 "14758",
 "Bisc Marilan Amant 280g, Chocolate",
 6.99,
@@ -7400,6 +7389,17 @@
 "Mercearia"
 ],
 [
+"7560",
+"Cacau Em Pó 100% Dr.oetker 150g",
+25.9,
+28.49,
+"7891048000427",
+"https://www.spanionline.com.br/produtos/detalhe/7560/cacau-em-po-100-droetker-150g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6f6d3a0d-6b2c-41e9-a28e-812c5189426c.jpg",
+"",
+"Mercearia"
+],
+[
 "10717",
 "Chocolate Em Pó Solúvel Mavalério 1.01kg Com 32% De Cacau",
 42.9,
@@ -7429,17 +7429,6 @@
 "7898080640970",
 "https://www.spanionline.com.br/produtos/detalhe/13560/chocolate-em-po-soluvel-200g-32",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5fbe7d68-6515-4e3f-b8e9-9d2a2ad1bd00.jpg",
-"",
-"Mercearia"
-],
-[
-"7560",
-"Cacau Em Pó 100% Dr.oetker 150g",
-25.9,
-28.49,
-"7891048000427",
-"https://www.spanionline.com.br/produtos/detalhe/7560/cacau-em-po-100-droetker-150g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6f6d3a0d-6b2c-41e9-a28e-812c5189426c.jpg",
 "",
 "Mercearia"
 ],
@@ -9492,8 +9481,8 @@
 [
 "2171",
 "Filtro De Papel 3 Corações 102 C/30",
-3.39,
-0,
+3.89,
+4.19,
 "7896005803714",
 "https://www.spanionline.com.br/produtos/detalhe/2171/filtro-de-papel-3-coracoes-102-c30",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a4aca677-dfbc-4927-a0d0-7a1681091c63.jpg",
@@ -9503,8 +9492,8 @@
 [
 "2172",
 "Filtro De Papel 3 Corações 103 C/30",
-3.69,
-0,
+3.89,
+4.19,
 "7896005803721",
 "https://www.spanionline.com.br/produtos/detalhe/2172/filtro-de-papel-3-coracoes-103-c30",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b17aa613-d963-4c9c-ae10-05334e64f875.jpg",
@@ -19128,8 +19117,8 @@
 [
 "13485",
 "Iogurte Líquido Parcialmente Desnatado Danone 1250g Vitamina",
+17.49,
 18.49,
-0,
 "7891025121916",
 "https://www.spanionline.com.br/produtos/detalhe/13485/iogurte-liquido-parcialmente-desnatado-danone-1250g-vitamina",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c71c5118-9e1c-4814-b2c9-62ce4b756b64.jpg",
@@ -19139,8 +19128,8 @@
 [
 "13486",
 "Iogurte Líquido Parcialmente Desnatado Danone 1250g Morango",
+17.49,
 18.49,
-0,
 "7891025121923",
 "https://www.spanionline.com.br/produtos/detalhe/13486/iogurte-liquido-parcialmente-desnatado-danone-1250g-morango",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ef760a0a-ae84-49cf-9a57-4088bb7407c4.jpg",
@@ -19150,8 +19139,8 @@
 [
 "13487",
 "Iogurte Líquido Parcialmente Desnatado Danone 1250g Coco",
+17.49,
 18.49,
-0,
 "7891025121909",
 "https://www.spanionline.com.br/produtos/detalhe/13487/iogurte-liquido-parcialmente-desnatado-danone-1250g-coco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7ff2fce8-8731-4e6d-b334-f42afffef9f8.jpg",
@@ -19469,8 +19458,8 @@
 [
 "15073",
 "Iorgute Liquido Zero Danone 1200g Morango",
+17.49,
 18.99,
-0,
 "7891025125372",
 "https://www.spanionline.com.br/produtos/detalhe/15073/iorgute-liquido-zero-danone-1200g-morango",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0ea20f46-17ec-4794-9851-261b8e4e2437.jpg",
@@ -19480,8 +19469,8 @@
 [
 "15074",
 "Iorgute Líquido Zero Danone 1200g Batido",
+17.49,
 18.99,
-0,
 "7891025125365",
 "https://www.spanionline.com.br/produtos/detalhe/15074/iorgute-liquido-zero-danone-1200g-batido",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2fb748d8-57b8-4f47-8c4b-f3a81ea9bbc6.jpg",
@@ -19964,8 +19953,8 @@
 [
 "15233",
 "Ovos Iana Branco Extra Bandeja C/20",
-10.91,
 12.59,
+0,
 "7897542820226",
 "https://www.spanionline.com.br/produtos/detalhe/15233/ovos-iana-branco-extra-bandeja-c20",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c94dca31-8a2e-4a2e-8b39-a22c8230b325.jpg",
@@ -21526,7 +21515,7 @@
 [
 "12762",
 "Filé De Tilápia Sem Pele Seara Congelado 600g",
-31.9,
+33.9,
 0,
 "7894904611355",
 "https://www.spanionline.com.br/produtos/detalhe/12762/file-de-tilapia-sem-pele-seara-congelado-600g",
@@ -23922,17 +23911,6 @@
 "Hortifruti"
 ],
 [
-"12354",
-"Uva Duvale Sem Semente Vitória Bandeja 500g",
-9.89,
-0,
-"7898996572853",
-"https://www.spanionline.com.br/produtos/detalhe/12354/uva-duvale-sem-semente-vitoria-bandeja-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b3f1d112-a3e2-4ff7-a729-65b3f21e3989.jpg",
-"",
-"Hortifruti"
-],
-[
 "5886",
 "Uva Passa Branca 100g",
 8.11,
@@ -23944,17 +23922,6 @@
 "Hortifruti"
 ],
 [
-"12449",
-"Uva Niagara 500g",
-7.9,
-0,
-"7898967276001",
-"https://www.spanionline.com.br/produtos/detalhe/12449/uva-niagara-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8ee025da-5b2b-4449-a36d-dc6ded052731.jpg",
-"",
-"Hortifruti"
-],
-[
 "15715",
 "Uva Passa Escura Frunut 200g",
 12.9,
@@ -23962,17 +23929,6 @@
 "7898689481592",
 "https://www.spanionline.com.br/produtos/detalhe/15715/uva-passa-escura-frunut-200g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b08716ad-8430-469e-9554-04132508edd4.jpg",
-"",
-"Hortifruti"
-],
-[
-"15719",
-"Uva Passa Clara Frunut 200g",
-12.9,
-14.98,
-"7898689481585",
-"https://www.spanionline.com.br/produtos/detalhe/15719/uva-passa-clara-frunut-200g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d7fe9259-e4f7-487f-b479-f6e2d663e785.jpg",
 "",
 "Hortifruti"
 ],
@@ -23988,57 +23944,57 @@
 "Hortifruti"
 ],
 [
-"12069",
-"Refresco Frisco 18g Uva",
-0.75,
-0.79,
-"7896045112104",
-"https://www.spanionline.com.br/produtos/detalhe/12069/refresco-frisco-18g-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/364a1e4d-4309-4ec5-b7cc-36cfa00742a0.jpg",
+"15719",
+"Uva Passa Clara Frunut 200g",
+12.9,
+14.98,
+"7898689481585",
+"https://www.spanionline.com.br/produtos/detalhe/15719/uva-passa-clara-frunut-200g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d7fe9259-e4f7-487f-b479-f6e2d663e785.jpg",
 "",
 "Hortifruti"
 ],
 [
-"12056",
-"Suco Aurora 1,5l Uva Tinto",
-15.9,
-18.9,
-"7891141036170",
-"https://www.spanionline.com.br/produtos/detalhe/12056/suco-aurora-15l-uva-tinto",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ed8e62af-712d-4833-abde-bc2b659b99a3.jpg",
+"12449",
+"Uva Niagara 500g",
+7.9,
+0,
+"7898967276001",
+"https://www.spanionline.com.br/produtos/detalhe/12449/uva-niagara-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8ee025da-5b2b-4449-a36d-dc6ded052731.jpg",
 "",
 "Hortifruti"
 ],
 [
-"12055",
-"Suco Aurora 1,5l Uva Branca",
-15.9,
-18.9,
-"7891141036194",
-"https://www.spanionline.com.br/produtos/detalhe/12055/suco-aurora-15l-uva-branca",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dd500f85-3e79-4a8e-8570-84994ef7524a.jpg",
+"12354",
+"Uva Duvale Sem Semente Vitória Bandeja 500g",
+9.89,
+0,
+"7898996572853",
+"https://www.spanionline.com.br/produtos/detalhe/12354/uva-duvale-sem-semente-vitoria-bandeja-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b3f1d112-a3e2-4ff7-a729-65b3f21e3989.jpg",
 "",
 "Hortifruti"
 ],
 [
-"12019",
-"Água De Coco Sococo 200ml Uva",
-1.99,
-2.15,
-"7896004402093",
-"https://www.spanionline.com.br/produtos/detalhe/12019/agua-de-coco-sococo-200ml-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5bdc3cb8-1e03-4f25-b2a8-b276ad4dab31.jpg",
+"12313",
+"Suco Del Valle Frut 1,5l Uva",
+7.29,
+7.89,
+"7894900550061",
+"https://www.spanionline.com.br/produtos/detalhe/12313/suco-del-valle-frut-15l-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e8f482d7-61d8-464b-84c6-adf218f3a543.jpg",
 "",
 "Hortifruti"
 ],
 [
-"11888",
-"Chiclete Buzzy Crocrante 40x4,3g Uva",
-6.39,
-7.09,
-"7891151036221",
-"https://www.spanionline.com.br/produtos/detalhe/11888/chiclete-buzzy-crocrante-40x43g-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/94b65036-ba59-4ca7-8afb-7c829c3b56e6.jpg",
+"7118",
+"Keep Cooler Classic 275ml Uva",
+5.99,
+6.69,
+"7891141023019",
+"https://www.spanionline.com.br/produtos/detalhe/7118/keep-cooler-classic-275ml-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/611591e6-19ff-4054-8b28-1f0d913759b1.jpg",
 "",
 "Hortifruti"
 ],
@@ -24076,6 +24032,50 @@
 "Hortifruti"
 ],
 [
+"12019",
+"Água De Coco Sococo 200ml Uva",
+1.99,
+2.15,
+"7896004402093",
+"https://www.spanionline.com.br/produtos/detalhe/12019/agua-de-coco-sococo-200ml-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5bdc3cb8-1e03-4f25-b2a8-b276ad4dab31.jpg",
+"",
+"Hortifruti"
+],
+[
+"12055",
+"Suco Aurora 1,5l Uva Branca",
+15.9,
+18.9,
+"7891141036194",
+"https://www.spanionline.com.br/produtos/detalhe/12055/suco-aurora-15l-uva-branca",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dd500f85-3e79-4a8e-8570-84994ef7524a.jpg",
+"",
+"Hortifruti"
+],
+[
+"12056",
+"Suco Aurora 1,5l Uva Tinto",
+15.9,
+18.9,
+"7891141036170",
+"https://www.spanionline.com.br/produtos/detalhe/12056/suco-aurora-15l-uva-tinto",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ed8e62af-712d-4833-abde-bc2b659b99a3.jpg",
+"",
+"Hortifruti"
+],
+[
+"12069",
+"Refresco Frisco 18g Uva",
+0.75,
+0.79,
+"7896045112104",
+"https://www.spanionline.com.br/produtos/detalhe/12069/refresco-frisco-18g-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/364a1e4d-4309-4ec5-b7cc-36cfa00742a0.jpg",
+"",
+"Hortifruti"
+],
+[
 "12223",
 "Hidrotônico Powerade 500ml Uva",
 4.49,
@@ -24083,17 +24083,6 @@
 "7894900501001",
 "https://www.spanionline.com.br/produtos/detalhe/12223/hidrotonico-powerade-500ml-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/de448ed9-4779-4cde-b9a4-9cf4da4f01ab.jpg",
-"",
-"Hortifruti"
-],
-[
-"12313",
-"Suco Del Valle Frut 1,5l Uva",
-7.29,
-7.89,
-"7894900550061",
-"https://www.spanionline.com.br/produtos/detalhe/12313/suco-del-valle-frut-15l-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e8f482d7-61d8-464b-84c6-adf218f3a543.jpg",
 "",
 "Hortifruti"
 ],
@@ -24120,6 +24109,17 @@
 "Hortifruti"
 ],
 [
+"15303",
+"Shampoo 352ml + Condicionador 200ml Skala Uva",
+12.9,
+13.9,
+"7897042020324",
+"https://www.spanionline.com.br/produtos/detalhe/15303/shampoo-352ml--condicionador-200ml-skala-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e936dee1-523e-41f7-bcf3-0b6666878a67.jpg",
+"",
+"Hortifruti"
+],
+[
 "15132",
 "Suco Aurora Integral 200ml Uva Tinto",
 3.49,
@@ -24142,28 +24142,6 @@
 "Hortifruti"
 ],
 [
-"15303",
-"Shampoo 352ml + Condicionador 200ml Skala Uva",
-12.9,
-13.9,
-"7897042020324",
-"https://www.spanionline.com.br/produtos/detalhe/15303/shampoo-352ml--condicionador-200ml-skala-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e936dee1-523e-41f7-bcf3-0b6666878a67.jpg",
-"",
-"Hortifruti"
-],
-[
-"3660",
-"Isotônico Gatorade 500ml Uva",
-5.29,
-5.69,
-"7892840808051",
-"https://www.spanionline.com.br/produtos/detalhe/3660/isotonico-gatorade-500ml-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0ea44653-cdfe-465c-98d3-1280630f9efa.jpg",
-"",
-"Hortifruti"
-],
-[
 "3875",
 "Suco Misto Fruit Shoot 150ml Uva",
 1.29,
@@ -24171,28 +24149,6 @@
 "7896000597250",
 "https://www.spanionline.com.br/produtos/detalhe/3875/suco-misto-fruit-shoot-150ml-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fdfac67d-b86c-4b70-93f1-edad21ec1261.jpg",
-"",
-"Hortifruti"
-],
-[
-"3891",
-"Suco Kapo 200ml Uva",
-2.49,
-2.69,
-"7894900593709",
-"https://www.spanionline.com.br/produtos/detalhe/3891/suco-kapo-200ml-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a49a3cdd-2d71-4c28-905d-020afebe9249.jpg",
-"",
-"Hortifruti"
-],
-[
-"4009",
-"Bala Tribala Peccin 500g Uva",
-13.49,
-0,
-"7896306618710",
-"https://www.spanionline.com.br/produtos/detalhe/4009/bala-tribala-peccin-500g-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7c3334e1-bd58-4625-8f5c-a1dd093aa829.jpg",
 "",
 "Hortifruti"
 ],
@@ -24296,6 +24252,28 @@
 "Hortifruti"
 ],
 [
+"3660",
+"Isotônico Gatorade 500ml Uva",
+5.29,
+5.69,
+"7892840808051",
+"https://www.spanionline.com.br/produtos/detalhe/3660/isotonico-gatorade-500ml-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0ea44653-cdfe-465c-98d3-1280630f9efa.jpg",
+"",
+"Hortifruti"
+],
+[
+"3891",
+"Suco Kapo 200ml Uva",
+2.49,
+2.69,
+"7894900593709",
+"https://www.spanionline.com.br/produtos/detalhe/3891/suco-kapo-200ml-uva",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a49a3cdd-2d71-4c28-905d-020afebe9249.jpg",
+"",
+"Hortifruti"
+],
+[
 "4378",
 "Chiclete Arcor Poosh Com 40 Unidades Uva",
 6.29,
@@ -24314,17 +24292,6 @@
 "7891122113074",
 "https://www.spanionline.com.br/produtos/detalhe/5172/refresco-qualimax-1kg-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3e06959a-64a8-47c6-b360-daa2ee3d05f0.jpg",
-"",
-"Hortifruti"
-],
-[
-"7118",
-"Keep Cooler Classic 275ml Uva",
-5.99,
-6.69,
-"7891141023019",
-"https://www.spanionline.com.br/produtos/detalhe/7118/keep-cooler-classic-275ml-uva",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/611591e6-19ff-4054-8b28-1f0d913759b1.jpg",
 "",
 "Hortifruti"
 ],
@@ -25821,17 +25788,6 @@
 "7891035023514",
 "https://www.spanionline.com.br/produtos/detalhe/464/lava-loucas-secante-finish-250ml-abrilhantador",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5bd21d23-d597-40b9-848c-36237aa6204f.jpg",
-"",
-"Limpeza"
-],
-[
-"469",
-"Lava Roupa Pó Brilhante Sem Perfume 4kg Limpeza Profissional",
-43.79,
-0,
-"7891150068940",
-"https://www.spanionline.com.br/produtos/detalhe/469/lava-roupa-po-brilhante-sem-perfume-4kg-limpeza-profissional",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b96e91d5-167b-44aa-b7cb-ca975b335fce.jpg",
 "",
 "Limpeza"
 ],
@@ -33202,17 +33158,6 @@
 "7899706187367",
 "https://www.spanionline.com.br/produtos/detalhe/9474/shampoo-elseve-loreal-paris-400ml-hidra-hialuronico",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9ed77c81-a6cd-4fb5-b249-c0ee426a50a4.jpg",
-"",
-"Higiene"
-],
-[
-"10465",
-"Shampoo Sanol Dog Pelos Claros 500ml",
-22.9,
-24.9,
-"7896183300821",
-"https://www.spanionline.com.br/produtos/detalhe/10465/shampoo-sanol-dog-pelos-claros-500ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/430bd8cb-df33-4358-b887-34dca28aea0d.jpg",
 "",
 "Higiene"
 ],
