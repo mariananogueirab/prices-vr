@@ -5,7 +5,7 @@
 "site":"https://www.spanionline.com.br/",
 "loja":"Volta Redonda",
 "endereco":"Rodovia dos Metalúrgicos, 1033, São Geraldo",
-"atualizado":"2026-12-16T15:49-03:00",
+"atualizado":"2026-12-17T12:02-03:00",
 "itens":[
 [
 "3032",
@@ -1099,7 +1099,7 @@
 [
 "12726",
 "Bebida Proteica Yopro Energy Boost 250ml Café Expresso",
-8.49,
+6.49,
 8.99,
 "7891025124269",
 "https://www.spanionline.com.br/produtos/detalhe/12726/bebida-proteica-yopro-energy-boost-250ml-cafe-expresso",
@@ -1339,6 +1339,39 @@
 "Mercearia"
 ],
 [
+"14340",
+"Óleo Soya Tipo 1 900ml De Girassol",
+7.97,
+8.48,
+"7891080150463",
+"https://www.spanionline.com.br/produtos/detalhe/14340/oleo-soya-tipo-1-900ml-de-girassol",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/22c889c9-b305-4f54-b666-6d62b79062c6.jpg",
+"",
+"Mercearia"
+],
+[
+"14339",
+"Óleo Soya Tipo 1 900ml De Milho",
+11.39,
+11.99,
+"7891080150456",
+"https://www.spanionline.com.br/produtos/detalhe/14339/oleo-soya-tipo-1-900ml-de-milho",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ccb6f686-63d1-4320-81bf-3eca85927b8a.jpg",
+"",
+"Mercearia"
+],
+[
+"14338",
+"Óleo Soya Tipo 1 900ml De Canola",
+8.25,
+8.75,
+"7891080150449",
+"https://www.spanionline.com.br/produtos/detalhe/14338/oleo-soya-tipo-1-900ml-de-canola",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8a2e9876-3d86-4c38-89b9-2f2bf8d5c894.jpg",
+"",
+"Mercearia"
+],
+[
 "12039",
 "Óleo Composto Faisão Lata 500ml Tradicional",
 11.9,
@@ -1449,24 +1482,13 @@
 "Mercearia"
 ],
 [
-"8268",
-"Bebida Á Base De Soja Ades 1l Original",
-9.49,
-9.99,
-"7894900086003",
-"https://www.spanionline.com.br/produtos/detalhe/8268/bebida-a-base-de-soja-ades-1l-original",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/14ca20a5-4c34-4ce2-b931-89bd0d57eaed.jpg",
-"",
-"Mercearia"
-],
-[
-"9196",
-"Bebida Á Base De Soja Ades 200ml Maça",
+"13793",
+"Bebida Á Base De Soja Ades 200ml Morango",
 2.69,
 2.99,
-"7894900087079",
-"https://www.spanionline.com.br/produtos/detalhe/9196/bebida-a-base-de-soja-ades-200ml-maca",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/27f8e6fa-48a3-4382-b422-9fc995b617c5.jpg",
+"7894900087093",
+"https://www.spanionline.com.br/produtos/detalhe/13793/bebida-a-base-de-soja-ades-200ml-morango",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c62ad649-9b1f-4a5c-a65e-59e9f7e7bd86.jpg",
 "",
 "Mercearia"
 ],
@@ -1482,13 +1504,24 @@
 "Mercearia"
 ],
 [
-"13793",
-"Bebida Á Base De Soja Ades 200ml Morango",
+"9196",
+"Bebida Á Base De Soja Ades 200ml Maça",
 2.69,
 2.99,
-"7894900087093",
-"https://www.spanionline.com.br/produtos/detalhe/13793/bebida-a-base-de-soja-ades-200ml-morango",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c62ad649-9b1f-4a5c-a65e-59e9f7e7bd86.jpg",
+"7894900087079",
+"https://www.spanionline.com.br/produtos/detalhe/9196/bebida-a-base-de-soja-ades-200ml-maca",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/27f8e6fa-48a3-4382-b422-9fc995b617c5.jpg",
+"",
+"Mercearia"
+],
+[
+"8268",
+"Bebida Á Base De Soja Ades 1l Original",
+9.49,
+9.99,
+"7894900086003",
+"https://www.spanionline.com.br/produtos/detalhe/8268/bebida-a-base-de-soja-ades-1l-original",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/14ca20a5-4c34-4ce2-b931-89bd0d57eaed.jpg",
 "",
 "Mercearia"
 ],
@@ -1537,6 +1570,17 @@
 "Mercearia"
 ],
 [
+"8339",
+"Azeite 500g Pet Extra Virgem Cocinero",
+22.9,
+27.9,
+"7790070218216",
+"https://www.spanionline.com.br/produtos/detalhe/8339/azeite-500g-pet-extra-virgem-cocinero",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ca1e0f96-5e0c-4cc3-9c30-8b722f5218bc.jpg",
+"",
+"Mercearia"
+],
+[
 "4931",
 "Azeite Dende Cepêra 900ml",
 31.99,
@@ -1544,6 +1588,17 @@
 "7896025801080",
 "https://www.spanionline.com.br/produtos/detalhe/4931/azeite-dende-cepera-900ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/04972ee3-ca11-4e31-b2f0-01fd4ba5b607.jpg",
+"",
+"Mercearia"
+],
+[
+"2792",
+"Azeite Extra Virgem Andorinha Vidro 250ml",
+23.9,
+25.89,
+"5601216120053",
+"https://www.spanionline.com.br/produtos/detalhe/2792/azeite-extra-virgem-andorinha-vidro-250ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cd4f873e-5d71-4f06-9695-ac2cc234b409.jpg",
 "",
 "Mercearia"
 ],
@@ -1559,57 +1614,13 @@
 "Mercearia"
 ],
 [
-"2808",
-"Azeite Tradicional Andorinha Vidro 500ml",
-30.9,
-33.37,
-"5601216120114",
-"https://www.spanionline.com.br/produtos/detalhe/2808/azeite-tradicional-andorinha-vidro-500ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/28231705-cdce-46ea-9afa-0b2ded80c821.jpg",
-"",
-"Mercearia"
-],
-[
-"2809",
-"Azeite Tradicional Gallo Lata 200ml",
-16.9,
-18.29,
-"5601252231058",
-"https://www.spanionline.com.br/produtos/detalhe/2809/azeite-tradicional-gallo-lata-200ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c1cab7d6-53d7-416e-8d89-7d385fa17f51.jpg",
-"",
-"Mercearia"
-],
-[
-"8339",
-"Azeite 500g Pet Extra Virgem Cocinero",
-22.9,
-27.9,
-"7790070218216",
-"https://www.spanionline.com.br/produtos/detalhe/8339/azeite-500g-pet-extra-virgem-cocinero",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ca1e0f96-5e0c-4cc3-9c30-8b722f5218bc.jpg",
-"",
-"Mercearia"
-],
-[
-"2810",
-"Azeite Tradicional Gallo Lata 500ml",
-42.9,
-46.39,
-"5601252231287",
-"https://www.spanionline.com.br/produtos/detalhe/2810/azeite-tradicional-gallo-lata-500ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/da0614a0-c0b7-11e7-a6aa-063e6e4e9f3a.jpg",
-"",
-"Mercearia"
-],
-[
-"2811",
-"Azeite Tradicional Gallo Vidro 500ml",
-43.9,
-47.49,
-"7891042101670",
-"https://www.spanionline.com.br/produtos/detalhe/2811/azeite-tradicional-gallo-vidro-500ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dc67cf3b-c0b7-11e7-a6aa-063e6e4e9f3a.jpg",
+"12668",
+"Azeite De Oliva 250ml Andorinha Clássicos Vidro",
+20.9,
+22.59,
+"5601024826116",
+"https://www.spanionline.com.br/produtos/detalhe/12668/azeite-de-oliva-250ml-andorinha-classicos-vidro",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ab89ab5d-d944-43a8-b37a-d751c7c8ea8a.jpg",
 "",
 "Mercearia"
 ],
@@ -1658,46 +1669,57 @@
 "Mercearia"
 ],
 [
-"12668",
-"Azeite De Oliva 250ml Andorinha Clássicos Vidro",
-20.9,
-22.59,
-"5601024826116",
-"https://www.spanionline.com.br/produtos/detalhe/12668/azeite-de-oliva-250ml-andorinha-classicos-vidro",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ab89ab5d-d944-43a8-b37a-d751c7c8ea8a.jpg",
+"2808",
+"Azeite Tradicional Andorinha Vidro 500ml",
+30.9,
+33.37,
+"5601216120114",
+"https://www.spanionline.com.br/produtos/detalhe/2808/azeite-tradicional-andorinha-vidro-500ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/28231705-cdce-46ea-9afa-0b2ded80c821.jpg",
 "",
 "Mercearia"
 ],
 [
-"2792",
-"Azeite Extra Virgem Andorinha Vidro 250ml",
-23.9,
-25.89,
-"5601216120053",
-"https://www.spanionline.com.br/produtos/detalhe/2792/azeite-extra-virgem-andorinha-vidro-250ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cd4f873e-5d71-4f06-9695-ac2cc234b409.jpg",
+"2809",
+"Azeite Tradicional Gallo Lata 200ml",
+16.9,
+18.29,
+"5601252231058",
+"https://www.spanionline.com.br/produtos/detalhe/2809/azeite-tradicional-gallo-lata-200ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c1cab7d6-53d7-416e-8d89-7d385fa17f51.jpg",
 "",
 "Mercearia"
 ],
 [
-"12546",
-"Inseticida Aerosol Raid 420ml Multi Insetos Óleo De Eucalipto Embalagem Econômica",
-17.9,
-18.9,
-"7894650014141",
-"https://www.spanionline.com.br/produtos/detalhe/12546/inseticida-aerosol-raid-420ml-multi-insetos-oleo-de-eucalipto-embalagem-economica",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fe7a63a5-d10c-43c7-a2b7-9094c81cef2a.jpg",
+"2810",
+"Azeite Tradicional Gallo Lata 500ml",
+42.9,
+46.39,
+"5601252231287",
+"https://www.spanionline.com.br/produtos/detalhe/2810/azeite-tradicional-gallo-lata-500ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/da0614a0-c0b7-11e7-a6aa-063e6e4e9f3a.jpg",
 "",
 "Mercearia"
 ],
 [
-"6772",
-"Sabonete Pom Pom 70g Óleo De Amêndoas",
-3.09,
-3.49,
-"7896094905641",
-"https://www.spanionline.com.br/produtos/detalhe/6772/sabonete-pom-pom-70g-oleo-de-amendoas",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/18d8481b-2153-4a0d-8362-304cdfffc473.jpg",
+"2811",
+"Azeite Tradicional Gallo Vidro 500ml",
+43.9,
+47.49,
+"7891042101670",
+"https://www.spanionline.com.br/produtos/detalhe/2811/azeite-tradicional-gallo-vidro-500ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dc67cf3b-c0b7-11e7-a6aa-063e6e4e9f3a.jpg",
+"",
+"Mercearia"
+],
+[
+"2697",
+"Molho De Soja Yakissoba Predilecta 300g",
+5.99,
+6.29,
+"7896292307544",
+"https://www.spanionline.com.br/produtos/detalhe/2697/molho-de-soja-yakissoba-predilecta-300g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/06ae4bf8-65a2-4f64-a0f1-ec112312a95b.jpg",
 "",
 "Mercearia"
 ],
@@ -1779,13 +1801,13 @@
 "Mercearia"
 ],
 [
-"13596",
-"Atum Pescador Sólido 140g Óleo",
-9.29,
-9.99,
-"7896114990213",
-"https://www.spanionline.com.br/produtos/detalhe/13596/atum-pescador-solido-140g-oleo",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b6d37d03-29a0-4b30-a9ce-73268b6057e0.jpg",
+"6772",
+"Sabonete Pom Pom 70g Óleo De Amêndoas",
+3.09,
+3.49,
+"7896094905641",
+"https://www.spanionline.com.br/produtos/detalhe/6772/sabonete-pom-pom-70g-oleo-de-amendoas",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/18d8481b-2153-4a0d-8362-304cdfffc473.jpg",
 "",
 "Mercearia"
 ],
@@ -1801,17 +1823,6 @@
 "Mercearia"
 ],
 [
-"2697",
-"Molho De Soja Yakissoba Predilecta 300g",
-5.99,
-6.29,
-"7896292307544",
-"https://www.spanionline.com.br/produtos/detalhe/2697/molho-de-soja-yakissoba-predilecta-300g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/06ae4bf8-65a2-4f64-a0f1-ec112312a95b.jpg",
-"",
-"Mercearia"
-],
-[
 "11413",
 "Sabonete De Barra Palmolive Naturals Envoltório 150g Camélia Óleo Nutritivo",
 3.19,
@@ -1823,6 +1834,17 @@
 "Mercearia"
 ],
 [
+"12546",
+"Inseticida Aerosol Raid 420ml Multi Insetos Óleo De Eucalipto Embalagem Econômica",
+17.9,
+18.9,
+"7894650014141",
+"https://www.spanionline.com.br/produtos/detalhe/12546/inseticida-aerosol-raid-420ml-multi-insetos-oleo-de-eucalipto-embalagem-economica",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fe7a63a5-d10c-43c7-a2b7-9094c81cef2a.jpg",
+"",
+"Mercearia"
+],
+[
 "13594",
 "Atum Pescador Ralado 140g Óleo",
 7.49,
@@ -1830,6 +1852,17 @@
 "7896114990190",
 "https://www.spanionline.com.br/produtos/detalhe/13594/atum-pescador-ralado-140g-oleo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d0334359-15a4-4ede-ba17-723788efd850.jpg",
+"",
+"Mercearia"
+],
+[
+"13596",
+"Atum Pescador Sólido 140g Óleo",
+9.29,
+9.99,
+"7896114990213",
+"https://www.spanionline.com.br/produtos/detalhe/13596/atum-pescador-solido-140g-oleo",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b6d37d03-29a0-4b30-a9ce-73268b6057e0.jpg",
 "",
 "Mercearia"
 ],
@@ -2199,7 +2232,7 @@
 [
 "12972",
 "Salgadinho De Batata Elma Chips Ruffles 68g Sal",
-9.39,
+8.89,
 10.29,
 "7892840823054",
 "https://www.spanionline.com.br/produtos/detalhe/12972/salgadinho-de-batata-elma-chips-ruffles-68g-sal",
@@ -2802,6 +2835,17 @@
 "Mercearia"
 ],
 [
+"4875",
+"Salgadinho Ruffles 167g Tradicional",
+15.9,
+16.9,
+"7892840253646",
+"https://www.spanionline.com.br/produtos/detalhe/4875/salgadinho-ruffles-167g-tradicional",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4603e5c1-b2dd-43a9-88b7-7b8b7ce28514.jpg",
+"",
+"Mercearia"
+],
+[
 "7081",
 "Espumante Brasileiro Salton 750ml Brut",
 36.9,
@@ -3145,7 +3189,7 @@
 [
 "12970",
 "Salgadinho De Batata Elma Chips Lays 115g Sour Cream",
-13.9,
+13.49,
 14.9,
 "7892840823412",
 "https://www.spanionline.com.br/produtos/detalhe/12970/salgadinho-de-batata-elma-chips-lays-115g-sour-cream",
@@ -3156,7 +3200,7 @@
 [
 "12971",
 "Salgadinho De Batata Elma Chips Lays 115g Clássico",
-13.9,
+13.49,
 14.9,
 "7892840823405",
 "https://www.spanionline.com.br/produtos/detalhe/12971/salgadinho-de-batata-elma-chips-lays-115g-classico",
@@ -3167,7 +3211,7 @@
 [
 "12973",
 "Salgadinho De Batata Elma Chips Ruffles 68g Churrasco",
-9.39,
+8.89,
 10.29,
 "7892840823047",
 "https://www.spanionline.com.br/produtos/detalhe/12973/salgadinho-de-batata-elma-chips-ruffles-68g-churrasco",
@@ -3178,7 +3222,7 @@
 [
 "12974",
 "Salgadinho De Batata Elma Chips Ruffles 68g Cebola E Salsa",
-9.39,
+8.89,
 10.29,
 "7892840823030",
 "https://www.spanionline.com.br/produtos/detalhe/12974/salgadinho-de-batata-elma-chips-ruffles-68g-cebola-e-salsa",
@@ -3189,7 +3233,7 @@
 [
 "12976",
 "Salgadinho De Milho Elma Chips Doritos 120g Queijo Nacho",
-14.49,
+13.89,
 15.69,
 "7892840822446",
 "https://www.spanionline.com.br/produtos/detalhe/12976/salgadinho-de-milho-elma-chips-doritos-120g-queijo-nacho",
@@ -3387,7 +3431,7 @@
 [
 "13203",
 "Salgadinho De Milho Elma Chips Doritos 120g Sweet Chil",
-14.49,
+13.89,
 15.69,
 "7892840822729",
 "https://www.spanionline.com.br/produtos/detalhe/13203/salgadinho-de-milho-elma-chips-doritos-120g-sweet-chil",
@@ -3671,13 +3715,24 @@
 "Mercearia"
 ],
 [
-"11161",
-"Farinha Aveia Italac 165g",
-3.99,
-4.39,
-"7898080642806",
-"https://www.spanionline.com.br/produtos/detalhe/11161/farinha-aveia-italac-165g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a6a71d87-4533-408b-8b4c-4b6534298711.jpg",
+"1938",
+"Farinha De Aveia Quaker 165g Tradicional",
+5.99,
+6.59,
+"7892840815783",
+"https://www.spanionline.com.br/produtos/detalhe/1938/farinha-de-aveia-quaker-165g-tradicional",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/093e7080-093a-4d23-8abf-c4cc254a49c9.jpg",
+"",
+"Mercearia"
+],
+[
+"1713",
+"Farinha De Mandioca Yoki Branca 500g",
+6.09,
+6.79,
+"7891095300372",
+"https://www.spanionline.com.br/produtos/detalhe/1713/farinha-de-mandioca-yoki-branca-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b6886340-066f-4863-8e1c-d72cd9d92064.jpg",
 "",
 "Mercearia"
 ],
@@ -3759,24 +3814,24 @@
 "Mercearia"
 ],
 [
-"1938",
-"Farinha De Aveia Quaker 165g Tradicional",
-5.99,
-6.59,
-"7892840815783",
-"https://www.spanionline.com.br/produtos/detalhe/1938/farinha-de-aveia-quaker-165g-tradicional",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/093e7080-093a-4d23-8abf-c4cc254a49c9.jpg",
+"1710",
+"Farinha De Mandioca Torrada Pacha 500g",
+3.89,
+4.29,
+"7896602909109",
+"https://www.spanionline.com.br/produtos/detalhe/1710/farinha-de-mandioca-torrada-pacha-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0839aeed-244c-4304-b22a-7aaf87620ae2.jpg",
 "",
 "Mercearia"
 ],
 [
-"1713",
-"Farinha De Mandioca Yoki Branca 500g",
-6.09,
-6.79,
-"7891095300372",
-"https://www.spanionline.com.br/produtos/detalhe/1713/farinha-de-mandioca-yoki-branca-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b6886340-066f-4863-8e1c-d72cd9d92064.jpg",
+"9860",
+"Farinha De Rosca Yoki 4kg Un",
+63.3,
+0,
+"7891095911134",
+"https://www.spanionline.com.br/produtos/detalhe/9860/farinha-de-rosca-yoki-4kg-un",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/20b2ab11-6b80-4129-abf8-d432cf87af60.jpg",
 "",
 "Mercearia"
 ],
@@ -3858,24 +3913,13 @@
 "Mercearia"
 ],
 [
-"9860",
-"Farinha De Rosca Yoki 4kg Un",
-63.3,
+"1709",
+"Farinha De Mandioca Torrada Pacha 1kg",
+7.19,
 0,
-"7891095911134",
-"https://www.spanionline.com.br/produtos/detalhe/9860/farinha-de-rosca-yoki-4kg-un",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/20b2ab11-6b80-4129-abf8-d432cf87af60.jpg",
-"",
-"Mercearia"
-],
-[
-"1710",
-"Farinha De Mandioca Torrada Pacha 500g",
-3.89,
-4.29,
-"7896602909109",
-"https://www.spanionline.com.br/produtos/detalhe/1710/farinha-de-mandioca-torrada-pacha-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0839aeed-244c-4304-b22a-7aaf87620ae2.jpg",
+"7896602900236",
+"https://www.spanionline.com.br/produtos/detalhe/1709/farinha-de-mandioca-torrada-pacha-1kg",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ceeb8470-4484-41da-9109-cee8fe875a26.jpg",
 "",
 "Mercearia"
 ],
@@ -3946,17 +3990,6 @@
 "Mercearia"
 ],
 [
-"15226",
-"Farinha De Trigo Para Panificação Pacifico Saco 25kg",
-74.9,
-0,
-"7896425400432",
-"https://www.spanionline.com.br/produtos/detalhe/15226/farinha-de-trigo-para-panificacao-pacifico-saco-25kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/680da16c-cb6c-43c2-89fb-1ac33b55718b.jpg",
-"",
-"Mercearia"
-],
-[
 "15228",
 "Farinha De Trigo Tres Coroas 1kg",
 2.79,
@@ -3990,6 +4023,17 @@
 "Mercearia"
 ],
 [
+"11161",
+"Farinha Aveia Italac 165g",
+3.99,
+4.39,
+"7898080642806",
+"https://www.spanionline.com.br/produtos/detalhe/11161/farinha-aveia-italac-165g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a6a71d87-4533-408b-8b4c-4b6534298711.jpg",
+"",
+"Mercearia"
+],
+[
 "1704",
 "Farinha De Mandioca Crua Pacha 1kg",
 6.99,
@@ -4008,17 +4052,6 @@
 "7896602900557",
 "https://www.spanionline.com.br/produtos/detalhe/1705/farinha-de-mandioca-crua-pacha-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/90ac543a-51d0-4adf-9ccc-e9447a37b8c7.jpg",
-"",
-"Mercearia"
-],
-[
-"1709",
-"Farinha De Mandioca Torrada Pacha 1kg",
-7.19,
-0,
-"7896602900236",
-"https://www.spanionline.com.br/produtos/detalhe/1709/farinha-de-mandioca-torrada-pacha-1kg",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ceeb8470-4484-41da-9109-cee8fe875a26.jpg",
 "",
 "Mercearia"
 ],
@@ -4063,6 +4096,17 @@
 "7891095911295",
 "https://www.spanionline.com.br/produtos/detalhe/11999/grao-de-bico-yoki-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2cca899c-ed00-4ec6-a0de-d6b39a065b2b.jpg",
+"",
+"Mercearia"
+],
+[
+"1741",
+"Flocos De Milho Milharina Quaker 500g",
+4.69,
+5.29,
+"7894321632032",
+"https://www.spanionline.com.br/produtos/detalhe/1741/flocos-de-milho-milharina-quaker-500g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ef60ded4-46d1-407d-8c77-b78b66da370a.jpg",
 "",
 "Mercearia"
 ],
@@ -4184,17 +4228,6 @@
 "7891095300808",
 "https://www.spanionline.com.br/produtos/detalhe/189/pao-de-queijo-yoki-tradicional-250g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/56620b6d-df47-4970-9ec6-3266305a713a.jpg",
-"",
-"Mercearia"
-],
-[
-"1741",
-"Flocos De Milho Milharina Quaker 500g",
-4.69,
-5.29,
-"7894321632032",
-"https://www.spanionline.com.br/produtos/detalhe/1741/flocos-de-milho-milharina-quaker-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ef60ded4-46d1-407d-8c77-b78b66da370a.jpg",
 "",
 "Mercearia"
 ],
@@ -5939,7 +5972,7 @@
 [
 "1681",
 "Amido De Milho Maizena 500g",
-14.9,
+15.49,
 16.49,
 "7894000010021",
 "https://www.spanionline.com.br/produtos/detalhe/1681/amido-de-milho-maizena-500g",
@@ -5983,8 +6016,8 @@
 [
 "9616",
 "Amido De Milho Tecnutri 1kg",
-9.49,
 10.49,
+0,
 "7898286800017",
 "https://www.spanionline.com.br/produtos/detalhe/9616/amido-de-milho-tecnutri-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e1d38e7f-5339-485a-bda4-d1247269b2b5.jpg",
@@ -6071,7 +6104,7 @@
 [
 "4210",
 "Biscoito Panco Sequilinho 500g",
-14.9,
+13.89,
 15.9,
 "7891203021250",
 "https://www.spanionline.com.br/produtos/detalhe/4210/biscoito-panco-sequilinho-500g",
@@ -6434,7 +6467,7 @@
 [
 "7751",
 "Biscoito Piraque Recheado 160g Chocolate",
-3.39,
+2.95,
 3.69,
 "7896024760357",
 "https://www.spanionline.com.br/produtos/detalhe/7751/biscoito-piraque-recheado-160g-chocolate",
@@ -6445,7 +6478,7 @@
 [
 "7753",
 "Biscoito Piraque Recheado 160g Limão",
-3.39,
+2.95,
 3.69,
 "7896024760371",
 "https://www.spanionline.com.br/produtos/detalhe/7753/biscoito-piraque-recheado-160g-limao",
@@ -6456,7 +6489,7 @@
 [
 "7754",
 "Biscoito Piraque Recheado 160g Morango",
-3.39,
+2.95,
 3.69,
 "7896024760364",
 "https://www.spanionline.com.br/produtos/detalhe/7754/biscoito-piraque-recheado-160g-morango",
@@ -6577,7 +6610,7 @@
 [
 "9271",
 "Biscoito Adria Mousse 130g Chocolate",
-3.49,
+3.15,
 3.79,
 "7896085086496",
 "https://www.spanionline.com.br/produtos/detalhe/9271/biscoito-adria-mousse-130g-chocolate",
@@ -6588,7 +6621,7 @@
 [
 "9272",
 "Biscoito Adria Mousse 130g Morango E Chocolate",
-3.49,
+3.15,
 3.79,
 "7896085086519",
 "https://www.spanionline.com.br/produtos/detalhe/9272/biscoito-adria-mousse-130g-morango-e-chocolate",
@@ -6599,7 +6632,7 @@
 [
 "9273",
 "Biscoito Adria Mousse 130g Chocolate Meio Amargo",
-3.49,
+3.15,
 3.79,
 "7896085086526",
 "https://www.spanionline.com.br/produtos/detalhe/9273/biscoito-adria-mousse-130g-chocolate-meio-amargo",
@@ -6819,7 +6852,7 @@
 [
 "11976",
 "Biscoito Piraquê 175g Maizena",
-3.79,
+2.95,
 3.99,
 "7896024761651",
 "https://www.spanionline.com.br/produtos/detalhe/11976/biscoito-piraque-175g-maizena",
@@ -7248,7 +7281,7 @@
 [
 "4787",
 "Pão De Mel Panco 200g Coberto Chocolate",
-10.99,
+9.89,
 11.99,
 "7891203020260",
 "https://www.spanionline.com.br/produtos/detalhe/4787/pao-de-mel-panco-200g-coberto-chocolate",
@@ -7479,8 +7512,8 @@
 [
 "4971",
 "Chocolate Em Pó 32% De Cacau Qualimax 2kg",
-84.9,
 89.9,
+0,
 "7891122114347",
 "https://www.spanionline.com.br/produtos/detalhe/4971/chocolate-em-po-32-de-cacau-qualimax-2kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/089082d3-bc67-49c0-aec9-0d05821ae11c.jpg",
@@ -10438,8 +10471,8 @@
 [
 "12365",
 "Curau Qualimax C/leite 1kg",
-21.9,
 24.9,
+0,
 "7891122113357",
 "https://www.spanionline.com.br/produtos/detalhe/12365/curau-qualimax-cleite-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/57d79676-baac-4b7c-a5cb-a7f0438d688f.jpg",
@@ -10449,7 +10482,7 @@
 [
 "12731",
 "Bebida Proteica Yopro 250ml Morango",
-7.29,
+6.49,
 7.99,
 "7891025122067",
 "https://www.spanionline.com.br/produtos/detalhe/12731/bebida-proteica-yopro-250ml-morango",
@@ -10537,7 +10570,7 @@
 [
 "13866",
 "Bebida Proteica Yopro 250ml Doce De Leite Havanna",
-7.29,
+6.49,
 7.99,
 "7891025125013",
 "https://www.spanionline.com.br/produtos/detalhe/13866/bebida-proteica-yopro-250ml-doce-de-leite-havanna",
@@ -10548,7 +10581,7 @@
 [
 "13867",
 "Bebida Proteica Yopro 250ml Baunilha",
-7.29,
+6.49,
 7.99,
 "7891025124627",
 "https://www.spanionline.com.br/produtos/detalhe/13867/bebida-proteica-yopro-250ml-baunilha",
@@ -10592,7 +10625,7 @@
 [
 "15425",
 "Bebida Proteica Yopro 250ml Chocolate",
-7.29,
+6.49,
 7.99,
 "7891025115656",
 "https://www.spanionline.com.br/produtos/detalhe/15425/bebida-proteica-yopro-250ml-chocolate",
@@ -10603,7 +10636,7 @@
 [
 "15426",
 "Bebida Proteica Yopro 250ml Coco Com Batata Doce",
-7.29,
+6.49,
 7.99,
 "7891025115649",
 "https://www.spanionline.com.br/produtos/detalhe/15426/bebida-proteica-yopro-250ml-coco-com-batata-doce",
@@ -10718,6 +10751,17 @@
 "7898202612403",
 "https://www.spanionline.com.br/produtos/detalhe/2066/kit-garfo-e-faca-strawplast-c50-forte-branca",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/532dacb0-14c6-497d-aca3-0672faa336d8.jpg",
+"",
+"Mercearia"
+],
+[
+"2165",
+"Facas Descartáveis Goldenplast C/50 Branca",
+11.59,
+0,
+"7896668013802",
+"https://www.spanionline.com.br/produtos/detalhe/2165/facas-descartaveis-goldenplast-c50-branca",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d6064e13-dc43-4066-99e7-6efa28e1cd4e.jpg",
 "",
 "Mercearia"
 ],
@@ -11389,17 +11433,6 @@
 "7896029082348",
 "https://www.spanionline.com.br/produtos/detalhe/9917/racao-champ-900g-carne-e-cereais",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d787b5c6-1688-4ffd-af22-fd70219b617c.jpg",
-"",
-"Mercearia"
-],
-[
-"9918",
-"Ração Champ Filhotes 900g",
-13.9,
-14.89,
-"7896029082362",
-"https://www.spanionline.com.br/produtos/detalhe/9918/racao-champ-filhotes-900g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8315e6c3-b06d-495a-9cee-70c515866c0f.jpg",
 "",
 "Mercearia"
 ],
@@ -12946,8 +12979,8 @@
 [
 "5036",
 "Gelatina Qualimax Sabor Uva 1kg",
-13.9,
 14.9,
+0,
 "7891122113173",
 "https://www.spanionline.com.br/produtos/detalhe/5036/gelatina-qualimax-sabor-uva-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/63367f88-d791-47de-aa90-db0de2b3365b.jpg",
@@ -12957,8 +12990,8 @@
 [
 "5035",
 "Gelatina Qualimax Sabor Pêssego 1kg",
-13.9,
 14.9,
+0,
 "7891122113159",
 "https://www.spanionline.com.br/produtos/detalhe/5035/gelatina-qualimax-sabor-pessego-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/efd064aa-17b6-46ba-8c62-d6773f0964ba.jpg",
@@ -12968,8 +13001,8 @@
 [
 "5034",
 "Gelatina Qualimax Sabor Morango 1kg",
-13.9,
 14.9,
+0,
 "7891122113227",
 "https://www.spanionline.com.br/produtos/detalhe/5034/gelatina-qualimax-sabor-morango-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e5771990-51fb-429e-942e-551a93efcf89.jpg",
@@ -12979,8 +13012,8 @@
 [
 "5033",
 "Gelatina Qualimax Sabor Limão 1kg",
-13.9,
 14.9,
+0,
 "7891122113197",
 "https://www.spanionline.com.br/produtos/detalhe/5033/gelatina-qualimax-sabor-limao-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1536b1e1-de0c-4588-ae12-fc4108b7339b.jpg",
@@ -12990,8 +13023,8 @@
 [
 "5032",
 "Gelatina Qualimax Sabor Framboesa 1kg",
-13.9,
 14.9,
+0,
 "7891122113128",
 "https://www.spanionline.com.br/produtos/detalhe/5032/gelatina-qualimax-sabor-framboesa-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/56a4e436-2228-4f5c-aa6a-c7ea80089f16.jpg",
@@ -13001,8 +13034,8 @@
 [
 "5031",
 "Gelatina Qualimax Sabor Cereja 1kg",
-13.9,
 14.9,
+0,
 "7891122113111",
 "https://www.spanionline.com.br/produtos/detalhe/5031/gelatina-qualimax-sabor-cereja-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fba6d1ed-55a0-40ac-8577-ed2037b9a692.jpg",
@@ -13012,8 +13045,8 @@
 [
 "5030",
 "Gelatina Qualimax Sabor Abacaxi 1kg",
-13.9,
 14.9,
+0,
 "7891122113104",
 "https://www.spanionline.com.br/produtos/detalhe/5030/gelatina-qualimax-sabor-abacaxi-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/adf27264-9a67-461a-807d-3bcca5027b29.jpg",
@@ -13562,8 +13595,8 @@
 [
 "12519",
 "Pudim Qualimax C/leite 1k, Chocolate",
-24.9,
 26.9,
+0,
 "7891122113203",
 "https://www.spanionline.com.br/produtos/detalhe/12519/pudim-qualimax-cleite-1k-chocolate",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cc67aa2e-40c5-41a9-a3b8-7569a31b8590.jpg",
@@ -13573,8 +13606,8 @@
 [
 "12520",
 "Pudim Qualimax C/leite 1k, Baunilha",
-24.9,
 26.9,
+0,
 "7891122113180",
 "https://www.spanionline.com.br/produtos/detalhe/12520/pudim-qualimax-cleite-1k-baunilha",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6ca89908-a0ae-4f1c-a850-d321280f973e.jpg",
@@ -14783,7 +14816,7 @@
 [
 "10724",
 "Cobertura De Chocolate Ao Leite Mavalério Linha Premium 1.01kg",
-69.9,
+45.9,
 0,
 "7896072692327",
 "https://www.spanionline.com.br/produtos/detalhe/10724/cobertura-de-chocolate-ao-leite-mavalerio-linha-premium-101kg",
@@ -14794,7 +14827,7 @@
 [
 "10725",
 "Cobertura De Chocolate Meio Amargo Mavalério Linha Premium 1.01kg",
-69.9,
+49.9,
 0,
 "7896072692334",
 "https://www.spanionline.com.br/produtos/detalhe/10725/cobertura-de-chocolate-meio-amargo-mavalerio-linha-premium-101kg",
@@ -15102,8 +15135,8 @@
 [
 "15366",
 "Licor Fino De Leite Ballena 750ml Chocolate E Caramelo",
+98.5,
 106.4,
-0,
 "7898726150023",
 "https://www.spanionline.com.br/produtos/detalhe/15366/licor-fino-de-leite-ballena-750ml-chocolate-e-caramelo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0a5bb469-17da-4754-b021-695af69ad19e.jpg",
@@ -15487,7 +15520,7 @@
 [
 "5041",
 "Leite De Coco Sococo Tp 1l",
-26.9,
+27.9,
 29.9,
 "7896004401416",
 "https://www.spanionline.com.br/produtos/detalhe/5041/leite-de-coco-sococo-tp-1l",
@@ -15938,8 +15971,8 @@
 [
 "12491",
 "Doce De Leite Alispec 9.8kg",
-110.9,
 118.9,
+0,
 "7897259402449",
 "https://www.spanionline.com.br/produtos/detalhe/12491/doce-de-leite-alispec-98kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/47e34bc4-f74e-475f-bb40-05cbca9a60a3.jpg",
@@ -16048,8 +16081,8 @@
 [
 "14739",
 "Creme De Leite Glória 200g Leve Homogeneizado",
-2.59,
-2.8,
+3.29,
+3.69,
 "7896183210120",
 "https://www.spanionline.com.br/produtos/detalhe/14739/creme-de-leite-gloria-200g-leve-homogeneizado",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b66c871c-6517-4af1-ad0e-85abe40cf94f.jpg",
@@ -16070,8 +16103,8 @@
 [
 "15365",
 "Licor Fino De Leite Ballena 750ml Morango",
+98.5,
 106.4,
-0,
 "0618231762644",
 "https://www.spanionline.com.br/produtos/detalhe/15365/licor-fino-de-leite-ballena-750ml-morango",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/91061fee-4716-4927-b22d-7bc1d8a5b1b3.jpg",
@@ -16092,8 +16125,8 @@
 [
 "15676",
 "Licor Fino De Leite Ballena 750ml Coco",
+98.5,
 106.4,
-0,
 "7898726150030",
 "https://www.spanionline.com.br/produtos/detalhe/15676/licor-fino-de-leite-ballena-750ml-coco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/13d9d295-eed7-4fba-9408-c8c4322fdf55.jpg",
@@ -19447,7 +19480,7 @@
 [
 "12725",
 "Bebida Proteica Yopro Energy Boost 250ml Cappuccino",
-8.49,
+6.49,
 8.99,
 "7891025124252",
 "https://www.spanionline.com.br/produtos/detalhe/12725/bebida-proteica-yopro-energy-boost-250ml-cappuccino",
@@ -20002,6 +20035,28 @@
 "7896557222650",
 "https://www.spanionline.com.br/produtos/detalhe/5649/produto-cremoso-bisnaga-topmilk-12kg-sabor-cheddar",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/83a45af6-b5ed-40a6-a69d-dbda11b21dad.jpg",
+"",
+"Laticínios"
+],
+[
+"15141",
+"Ovos Graciane Brancos Queen Bandeja C/10",
+7.99,
+0,
+"7897542830188",
+"https://www.spanionline.com.br/produtos/detalhe/15141/ovos-graciane-brancos-queen-bandeja-c10",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/814c5ff1-6617-4b55-8667-b78baf431040.jpg",
+"",
+"Laticínios"
+],
+[
+"15232",
+"Ovos Iana Brancos Grandes Bandeja C/30",
+18.99,
+0,
+"7897542800037",
+"https://www.spanionline.com.br/produtos/detalhe/15232/ovos-iana-brancos-grandes-bandeja-c30",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cb996290-b38f-4fe2-b7a0-49cbdfc604bb.jpg",
 "",
 "Laticínios"
 ],
@@ -20679,8 +20734,8 @@
 [
 "14028",
 "Filé De Frango Peito Adoro Congelado Iqf 1kg",
-16.9,
 20.9,
+0,
 "7897560936022",
 "https://www.spanionline.com.br/produtos/detalhe/14028/file-de-frango-peito-adoro-congelado-iqf-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8725eda4-2dc9-489f-8b28-a499500375a7.jpg",
@@ -20745,8 +20800,8 @@
 [
 "1068",
 "Coração De Frango Seara Congelado 1kg",
-39.97,
 49.9,
+0,
 "7894904018161",
 "https://www.spanionline.com.br/produtos/detalhe/1068/coracao-de-frango-seara-congelado-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a97efc55-c173-4f1c-8b66-94ba8cd54024.jpg",
@@ -20965,8 +21020,8 @@
 [
 "10886",
 "Coxinha Asa De Frango Seara Congelado 1kg",
-19.85,
 20.9,
+0,
 "7894904769858",
 "https://www.spanionline.com.br/produtos/detalhe/10886/coxinha-asa-de-frango-seara-congelado-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/76c5a944-5d9a-4858-8155-ff32cbe346bd.jpg",
@@ -22274,8 +22329,8 @@
 [
 "12671",
 "Goiabada Xavante Bisnaga 2kg",
-20.9,
 22.9,
+0,
 "7896235800248",
 "https://www.spanionline.com.br/produtos/detalhe/12671/goiabada-xavante-bisnaga-2kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0dc0344b-c06a-4711-bbac-5db5fd6f47e7.jpg",
@@ -22879,8 +22934,8 @@
 [
 "7719",
 "Granola Kobber 1kg Banana",
-24.9,
-26.9,
+29.9,
+0,
 "7891772142684",
 "https://www.spanionline.com.br/produtos/detalhe/7719/granola-kobber-1kg-banana",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/db9f79fe-8565-4ac0-9497-b27d757e7061.jpg",
@@ -23473,7 +23528,7 @@
 [
 "14695",
 "Bisc Adria Mousse 130g, Limao Choc",
-3.49,
+3.15,
 3.79,
 "7896085086502",
 "https://www.spanionline.com.br/produtos/detalhe/14695/bisc-adria-mousse-130g-limao-choc",
@@ -24001,8 +24056,8 @@
 [
 "4625",
 "Drops Halls C/21 Unidades De 28g Melãncia",
+28.99,
 36.99,
-0,
 "7622210858245",
 "https://www.spanionline.com.br/produtos/detalhe/4625/drops-halls-c21-unidades-de-28g-melancia",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6b719fc0-dc99-4665-8248-6f7789abbcbb.jpg",
@@ -25000,13 +25055,24 @@
 "Bebidas"
 ],
 [
-"13863",
-"Cerveja Pilsen Puro Malte Eisenbahn Lata 473ml",
-4.09,
-4.29,
-"7898367983356",
-"https://www.spanionline.com.br/produtos/detalhe/13863/cerveja-pilsen-puro-malte-eisenbahn-lata-473ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/05113ea9-68d8-4020-b591-7c308f910920.jpg",
+"7576",
+"Cerveja Zero Álcool Heineken 330ml",
+5.99,
+6.49,
+"7896045506040",
+"https://www.spanionline.com.br/produtos/detalhe/7576/cerveja-zero-alcool-heineken-330ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f3633f25-5e4c-4eef-96ac-4d9d9e2c0621.jpg",
+"",
+"Bebidas"
+],
+[
+"13735",
+"Cerveja Therezópolis 473ml Puro Malte Lager Gold",
+3.99,
+4.8,
+"7896371000021",
+"https://www.spanionline.com.br/produtos/detalhe/13735/cerveja-therezopolis-473ml-puro-malte-lager-gold",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d53f2d95-6d7e-4591-8bfd-b0702c035b71.jpg",
 "",
 "Bebidas"
 ],
@@ -25033,13 +25099,13 @@
 "Bebidas"
 ],
 [
-"13735",
-"Cerveja Therezópolis 473ml Puro Malte Lager Gold",
-3.99,
-4.8,
-"7896371000021",
-"https://www.spanionline.com.br/produtos/detalhe/13735/cerveja-therezopolis-473ml-puro-malte-lager-gold",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d53f2d95-6d7e-4591-8bfd-b0702c035b71.jpg",
+"13863",
+"Cerveja Pilsen Puro Malte Eisenbahn Lata 473ml",
+4.09,
+4.29,
+"7898367983356",
+"https://www.spanionline.com.br/produtos/detalhe/13863/cerveja-pilsen-puro-malte-eisenbahn-lata-473ml",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/05113ea9-68d8-4020-b591-7c308f910920.jpg",
 "",
 "Bebidas"
 ],
@@ -25106,17 +25172,6 @@
 "7898367984056",
 "https://www.spanionline.com.br/produtos/detalhe/7616/cerveja-especial-eisenbahn-350ml-ipa",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/223674d2-8324-41f1-b2fb-00988e31f75f.jpg",
-"",
-"Bebidas"
-],
-[
-"7576",
-"Cerveja Zero Álcool Heineken 330ml",
-5.99,
-6.49,
-"7896045506040",
-"https://www.spanionline.com.br/produtos/detalhe/7576/cerveja-zero-alcool-heineken-330ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f3633f25-5e4c-4eef-96ac-4d9d9e2c0621.jpg",
 "",
 "Bebidas"
 ],
@@ -25557,6 +25612,17 @@
 "7896065880069",
 "https://www.spanionline.com.br/produtos/detalhe/3472/agua-mineral-minalba-510ml-sem-gas",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/806762c6-128d-4287-84e3-e4dc42011a2d.jpg",
+"",
+"Bebidas"
+],
+[
+"3473",
+"Água Mineral Minalba 5l Sem Gás",
+9.99,
+0,
+"7896065810592",
+"https://www.spanionline.com.br/produtos/detalhe/3473/agua-mineral-minalba-5l-sem-gas",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/58e75d16-fc10-4e54-a16e-7c71aa488904.jpg",
 "",
 "Bebidas"
 ],
@@ -29785,17 +29851,6 @@
 "Limpeza"
 ],
 [
-"15353",
-"Limpador Mr Musculo 400ml Banheiro Refil Econômico",
-13.98,
-14.98,
-"7894650014356",
-"https://www.spanionline.com.br/produtos/detalhe/15353/limpador-mr-musculo-400ml-banheiro-refil-economico",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6d4fd184-7f44-43cc-8400-69c615a50df5.jpg",
-"",
-"Limpeza"
-],
-[
 "15434",
 "Limpador Perfumado Casa E Perfume Leve 2l E Pague 1.8l Agradable",
 15.99,
@@ -30249,7 +30304,7 @@
 [
 "15691",
 "Papel Alumínio Lifeclaean 45cmx7,5mts",
-7.49,
+5.99,
 7.99,
 "7898958607050",
 "https://www.spanionline.com.br/produtos/detalhe/15691/papel-aluminio-lifeclaean-45cmx75mts",
@@ -31426,8 +31481,8 @@
 [
 "10100",
 "Saco Lixo Embalixo Mega Econômico 50l C/100",
+12.89,
 19.9,
-0,
 "7898226514714",
 "https://www.spanionline.com.br/produtos/detalhe/10100/saco-lixo-embalixo-mega-economico-50l-c100",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dcfb203e-7631-4917-89f7-839a42ffd61b.jpg",
@@ -31514,8 +31569,8 @@
 [
 "10099",
 "Saco Lixo Embalixo Mega Econômico 100l C/50",
+12.89,
 19.9,
-0,
 "7898226514721",
 "https://www.spanionline.com.br/produtos/detalhe/10099/saco-lixo-embalixo-mega-economico-100l-c50",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/40ccd2ba-12a6-40ae-b654-2057d40b1044.jpg",
@@ -36574,8 +36629,8 @@
 [
 "7821",
 "Cereal Matinal Alca Foods Corn Sugar 1kg",
-18.9,
 19.9,
+0,
 "7897393606314",
 "https://www.spanionline.com.br/produtos/detalhe/7821/cereal-matinal-alca-foods-corn-sugar-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/68dc320b-a490-4db5-abb8-65a1f56eabe1.jpg",
@@ -36640,8 +36695,8 @@
 [
 "2011",
 "Granola Kobber 1kg Tradicional Unidades",
-24.9,
 26.9,
+0,
 "7891772142219",
 "https://www.spanionline.com.br/produtos/detalhe/2011/granola-kobber-1kg-tradicional-unidades",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1257abd2-800c-4bcd-b63f-c4f99cfd3c80.jpg",
@@ -36673,8 +36728,8 @@
 [
 "13911",
 "Granola Kobber 1kg Castanha E Mel Unidades",
-24.9,
 26.9,
+0,
 "7891772163818",
 "https://www.spanionline.com.br/produtos/detalhe/13911/granola-kobber-1kg-castanha-e-mel-unidades",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9260e7b3-5008-49d6-b4ca-235258e8dc90.jpg",

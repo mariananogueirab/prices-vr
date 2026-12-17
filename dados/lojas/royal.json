@@ -5,7 +5,7 @@
 "site":"https://www.royalsupermercados.com.br/",
 "loja":"Volta Redonda – Retiro",
 "endereco":"Avenida Antônio de Almeida, 1477, Retiro",
-"atualizado":"2026-12-16T15:52-03:00",
+"atualizado":"2026-12-17T12:06-03:00",
 "itens":[
 [
 "485",
@@ -21,8 +21,8 @@
 [
 "517",
 "Arroz Tio Joao 5kg Tp1",
-34.99,
 39.99,
+0,
 "7893500020165",
 "https://www.royalsupermercados.com.br/produtos/detalhe/517/arroz-tio-joao-5kg-tp1",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/03a9c69c-1350-4260-8440-e1e8e31dbfc6.jpg",
@@ -54,8 +54,8 @@
 [
 "754",
 "Arroz Prato Fino 5kg Branco Tp",
-34.9,
 44.69,
+0,
 "7896290300011",
 "https://www.royalsupermercados.com.br/produtos/detalhe/754/arroz-prato-fino-5kg-branco-tp",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e81fcae5-bbc7-4303-bf22-02c4e04d93c6.jpg",
@@ -186,8 +186,8 @@
 [
 "4543",
 "Arroz Pagliarin 5kg Tp1",
-21.9,
 27.59,
+0,
 "7898970624035",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4543/arroz-pagliarin-5kg-tp1",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ab6fbb01-fe3c-4a0d-8b1d-b42f1bca2d47.jpg",
@@ -241,8 +241,8 @@
 [
 "7629",
 "Arroz Palmares 5kg Tp1",
-21.9,
 28.89,
+0,
 "7897066791057",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7629/arroz-palmares-5kg-tp1",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/43e2c17c-8e2e-42bd-90dd-76fdec31d401.jpg",
@@ -483,7 +483,7 @@
 [
 "501",
 "Feijao Manteiga Granfino 500g",
-8.69,
+8.99,
 0,
 "7896016502002",
 "https://www.royalsupermercados.com.br/produtos/detalhe/501/feijao-manteiga-granfino-500g",
@@ -538,8 +538,8 @@
 [
 "7631",
 "Feijao Preto Combrasil 1kg Tp1",
-9.49,
 10.69,
+0,
 "7896101062015",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7631/feijao-preto-combrasil-1kg-tp1",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5fd311bb-64e3-44df-91fb-acf0eb6c0d80.jpg",
@@ -560,7 +560,7 @@
 [
 "5951",
 "Feijao Preto Granfino 1kg",
-9.19,
+9.59,
 0,
 "7896016501227",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5951/feijao-preto-granfino-1kg",
@@ -681,8 +681,8 @@
 [
 "8514",
 "Acucar Ref. Topcucar 1kg Pct",
-3.69,
 4.19,
+0,
 "7898932776154",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8514/acucar-ref-topcucar-1kg-pct",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1d3dae71-256e-437c-b831-a5b68d6cedf5.jpg",
@@ -692,8 +692,8 @@
 [
 "7635",
 "Acucar Ref. Uniao 1kg",
-4.29,
 5.19,
+0,
 "7891910000197",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7635/acucar-ref-uniao-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7b5cf4d5-9534-48af-b304-d0e0191c14bd.jpg",
@@ -901,8 +901,8 @@
 [
 "7310",
 "Refr. Coca-cola 2l S/ Acucar",
-10.99,
 12.79,
+0,
 "7894900701524",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7310/refr-cocacola-2l-s-acucar",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a3576df7-c554-4743-a212-ea3834854843.jpg",
@@ -967,8 +967,8 @@
 [
 "966",
 "Cafe Po Farao 500g Emb.vacuo",
-24.9,
 35.9,
+0,
 "7896553800050",
 "https://www.royalsupermercados.com.br/produtos/detalhe/966/cafe-po-farao-500g-embvacuo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/71a5c95b-01cb-4821-934e-76352e26bfee.jpg",
@@ -989,8 +989,8 @@
 [
 "1023",
 "Cafe Po Capital 500g Tradicion",
-22.99,
 26.9,
+0,
 "7896082400691",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1023/cafe-po-capital-500g-tradicion",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0bf32a36-8118-49c0-a988-975a36c3ce7d.jpg",
@@ -1088,8 +1088,8 @@
 [
 "2177",
 "Cafe Po Forte 500g",
-18.99,
 24.99,
+0,
 "7896005800546",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2177/cafe-po-forte-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/eeeb15f8-6bf1-4a83-a7dc-ff85a0367e2f.jpg",
@@ -1143,8 +1143,8 @@
 [
 "2884",
 "Cafe Po Capital 500g Extra For",
-22.99,
 26.9,
+0,
 "7896082400684",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2884/cafe-po-capital-500g-extra-for",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/37ef9d2e-5d1a-444b-a386-98e5d5a5f578.jpg",
@@ -1176,8 +1176,8 @@
 [
 "4350",
 "Cafe Po 3 Coracoes 250g Gourme",
-24.99,
 29.99,
+0,
 "7896045101665",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4350/cafe-po-3-coracoes-250g-gourme",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/62accf4f-f659-49aa-a411-70c8d41bae6c.jpg",
@@ -1187,8 +1187,8 @@
 [
 "4352",
 "Cafe Po 3 Coracoes 250g Gourme",
-24.99,
 29.99,
+0,
 "7896045101641",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4352/cafe-po-3-coracoes-250g-gourme",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/17e10ad9-0dc0-4f0a-a038-9c09ffe6bcab.jpg",
@@ -1330,8 +1330,8 @@
 [
 "7540",
 "Cafe Po Farao 500g",
-24.9,
 35.9,
+0,
 "7896553800036",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7540/cafe-po-farao-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/091bc8c7-ab43-4b20-ab66-0e658667c51d.jpg",
@@ -1385,8 +1385,8 @@
 [
 "7710",
 "Cafe Po Favorito 500g",
-25.5,
 36.9,
+0,
 "7896185830302",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7710/cafe-po-favorito-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a37816b6-cdfc-4be4-b132-20f887825105.jpg",
@@ -1456,6 +1456,17 @@
 "7896348300895",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9086/cafe-sol-melitta-40g-sache",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fcd72e07-b4a2-4c34-81c2-6a13422a2a50.jpg",
+"",
+"Mercearia"
+],
+[
+"22416",
+"Cafe Po Uniao 500g Pouch Tradi",
+24.99,
+0,
+"7891910030347",
+"https://www.royalsupermercados.com.br/produtos/detalhe/22416/cafe-po-uniao-500g-pouch-tradi",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f8f2439d-984a-41ad-ab58-08f41213bf55.jpg",
 "",
 "Mercearia"
 ],
@@ -1550,8 +1561,8 @@
 [
 "32665",
 "Cafe Po Casa De Mae 500g Tradi",
-19.9,
 29.9,
+0,
 "7898701306421",
 "https://www.royalsupermercados.com.br/produtos/detalhe/32665/cafe-po-casa-de-mae-500g-tradi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/062714cc-9d0f-4c49-8ba6-59542ad6ea2a.jpg",
@@ -1561,8 +1572,8 @@
 [
 "32667",
 "Cafe Po Casa De Mae 500g Extra",
-19.9,
 29.9,
+0,
 "7898701306445",
 "https://www.royalsupermercados.com.br/produtos/detalhe/32667/cafe-po-casa-de-mae-500g-extra",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b39cecfd-58ec-4492-a1c4-9ee16acd7035.jpg",
@@ -1583,8 +1594,8 @@
 [
 "2159",
 "Capsula Tres 126g Cafe Com Lei",
-15.99,
 20.9,
+0,
 "7896005805121",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2159/capsula-tres-126g-cafe-com-lei",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fd97bea3-4eab-402f-a92c-2264fe4b54df.jpg",
@@ -1671,8 +1682,8 @@
 [
 "2161",
 "Capsula Tres 111g Chocolatto",
-15.99,
 20.9,
+0,
 "7896005805138",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2161/capsula-tres-111g-chocolatto",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e0d4ef8a-b090-421f-9b2b-4a73f61fc6e4.jpg",
@@ -1682,8 +1693,8 @@
 [
 "2162",
 "Capsula Tres 111g Cappuccino",
-15.99,
 20.9,
+0,
 "7896005805077",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2162/capsula-tres-111g-cappuccino",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f591150d-fdc9-49be-aa34-5c93aa4d4ffd.jpg",
@@ -1726,8 +1737,8 @@
 [
 "2168",
 "Capsula Tres 61g Cha Camomila",
-15.99,
 20.9,
+0,
 "7896005805039",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2168/capsula-tres-61g-cha-camomila",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b44270af-c0b2-11e7-a6aa-063e6e4e9f3a.jpg",
@@ -1803,8 +1814,8 @@
 [
 "3668",
 "Capsula Tres Coracoes 110g Lat",
-15.99,
 20.9,
+0,
 "7896005810057",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3668/capsula-tres-coracoes-110g-lat",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b07f0cbf-3a6d-4312-85bd-d76bb99c8ee6.jpg",
@@ -1814,8 +1825,8 @@
 [
 "3752",
 "Capsula Tres 10,5g Choc. C/car",
-15.99,
 20.9,
+0,
 "7896005806203",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3752/capsula-tres-105g-choc-ccar",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/eecc416f-dbd8-4dce-abb0-eceb675373bc.jpg",
@@ -1847,8 +1858,8 @@
 [
 "4530",
 "Capsula Tres 116g Doce Leite H",
-15.99,
 20.9,
+0,
 "7896045102570",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4530/capsula-tres-116g-doce-leite-h",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1a4f1ef3-14b7-4374-9b75-9936a1ec93b6.jpg",
@@ -2351,17 +2362,6 @@
 "Mercearia"
 ],
 [
-"30165",
-"Filtro Cafe Tres Coracoes 103",
-5.99,
-0,
-"7896005803721",
-"https://www.royalsupermercados.com.br/produtos/detalhe/30165/filtro-cafe-tres-coracoes-103",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fc2e24c0-9046-4441-a5c4-55f8631ee75c.jpg",
-"",
-"Mercearia"
-],
-[
 "30302",
 "Filtro Cafe Tres Coracoes 102",
 4.89,
@@ -2430,8 +2430,8 @@
 [
 "3118",
 "Oleo Soja Liza 900ml Pet",
-8.99,
 9.99,
+0,
 "7896036090244",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3118/oleo-soja-liza-900ml-pet",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3073d25c-a28a-4686-a504-b84e1ddc3c43.jpg",
@@ -2474,8 +2474,8 @@
 [
 "30274",
 "Oleo Soja Vila Velha 900ml",
-7.98,
 9.99,
+0,
 "7896223709423",
 "https://www.royalsupermercados.com.br/produtos/detalhe/30274/oleo-soja-vila-velha-900ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b95948a2-9198-44db-941e-e9674b32f20b.jpg",
@@ -2914,8 +2914,8 @@
 [
 "993",
 "Azeite Gallo 500ml E.virgem Vd",
-30.98,
 36.9,
+0,
 "5601252231164",
 "https://www.royalsupermercados.com.br/produtos/detalhe/993/azeite-gallo-500ml-evirgem-vd",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ec3ec815-30db-4f99-a054-843e0f8149d1.jpg",
@@ -2936,8 +2936,8 @@
 [
 "1546",
 "Azeite Gallo 500ml Puro Vd",
-29.9,
 32.9,
+0,
 "5601252106103",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1546/azeite-gallo-500ml-puro-vd",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dd5364a9-ee60-4ce4-ac10-3736d4650faf.jpg",
@@ -3244,7 +3244,7 @@
 [
 "572",
 "Sardinha Gomes Costa 125g Oleo",
-8.89,
+8.99,
 0,
 "7891167021013",
 "https://www.royalsupermercados.com.br/produtos/detalhe/572/sardinha-gomes-costa-125g-oleo",
@@ -3398,8 +3398,8 @@
 [
 "31782",
 "Azeite Allegro 375ml Ex. Virge",
-19.98,
 23.39,
+0,
 "6194017201773",
 "https://www.royalsupermercados.com.br/produtos/detalhe/31782/azeite-allegro-375ml-ex-virge",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f98fdd1c-ccfc-471d-a338-ca97126e7908.jpg",
@@ -3706,8 +3706,8 @@
 [
 "2455",
 "Manteiga President 200g C/sal",
-14.9,
 17.69,
+0,
 "3228020355741",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2455/manteiga-president-200g-csal",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d7ebd5b0-312f-4388-9e1d-3bb547981d81.jpg",
@@ -4760,17 +4760,6 @@
 "Mercearia"
 ],
 [
-"6085",
-"Salg. Casa De Mae 100g Costeli",
-7.49,
-0,
-"7898701302058",
-"https://www.royalsupermercados.com.br/produtos/detalhe/6085/salg-casa-de-mae-100g-costeli",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/06cfd095-7875-4622-b2c1-f3c5c81fc8d6.jpg",
-"",
-"Mercearia"
-],
-[
 "6354",
 "Salg. Casa De Mae 200g Cebola",
 11.99,
@@ -4850,7 +4839,7 @@
 [
 "7644",
 "Tempero Sazon 60g Salada",
-7.79,
+7.49,
 0,
 "7891132019731",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7644/tempero-sazon-60g-salada",
@@ -4982,8 +4971,8 @@
 [
 "13144",
 "Batata Salsa 600g",
-5.99,
 6.59,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/13144/batata-salsa-600g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/073355b3-cf7b-4e37-b75f-a9bb826c2321.jpg",
@@ -6060,7 +6049,7 @@
 [
 "7735",
 "Trigo Kibe Granfino 500g",
-9.29,
+8.99,
 0,
 "7896016501098",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7735/trigo-kibe-granfino-500g",
@@ -6082,8 +6071,8 @@
 [
 "480",
 "Far. Mand. Granfino 1kg Torrad",
-7.49,
-9.29,
+6.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/480/far-mand-granfino-1kg-torrad",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f17f835d-783b-4721-94af-e3b4a38f4bcc.jpg",
@@ -6181,8 +6170,8 @@
 [
 "6370",
 "Far. Mand. Granfino 1kg Grossa",
-7.49,
 8.89,
+0,
 "7896016500992",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6370/far-mand-granfino-1kg-grossa",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f9556156-1158-4b46-95dd-b37cc66e6aeb.jpg",
@@ -6203,7 +6192,7 @@
 [
 "7622",
 "Tapioca Granfino 500g Granulad",
-10.89,
+10.49,
 0,
 "7896016501753",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7622/tapioca-granfino-500g-granulad",
@@ -6269,8 +6258,8 @@
 [
 "528",
 "Macarrao Inst. N.lamen 85g Picanha",
-2.79,
 3.79,
+0,
 "7891079011775",
 "https://www.royalsupermercados.com.br/produtos/detalhe/528/macarrao-inst-nlamen-85g-picanha",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5abc97ab-2c6d-4fa1-964e-86b32982fa52.jpg",
@@ -6280,8 +6269,8 @@
 [
 "529",
 "Macarrao Cup Noodles 68g Costela c/ Molho de Churrasco",
-5.69,
 6.99,
+0,
 "7891079013083",
 "https://www.royalsupermercados.com.br/produtos/detalhe/529/macarrao-cup-noodles-68g-costela-c-molho-de-churrasco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c734de90-68b4-4b2e-ae63-a548e27c25ab.jpg",
@@ -6291,8 +6280,8 @@
 [
 "715",
 "Macarrao Cup Noodles 64g Carne",
-5.69,
 6.99,
+0,
 "7891079013052",
 "https://www.royalsupermercados.com.br/produtos/detalhe/715/macarrao-cup-noodles-64g-carne",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2111d734-60d2-4083-bef8-7ceefbf1d785.jpg",
@@ -6302,8 +6291,8 @@
 [
 "1097",
 "Macarrao Inst. N.lamen 85g Carne",
-2.79,
 3.79,
+0,
 "7891079000205",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1097/macarrao-inst-nlamen-85g-carne",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a6e1d8ed-6c94-42e3-9105-c33dae9fae77.jpg",
@@ -6313,8 +6302,8 @@
 [
 "1098",
 "Macarrao Inst. N.lamen 85g Galinha",
-2.79,
 3.79,
+0,
 "7891079000212",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1098/macarrao-inst-nlamen-85g-galinha",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/804bbcc7-b4ca-48b0-a667-09d82df4cb5d.jpg",
@@ -6324,8 +6313,8 @@
 [
 "1099",
 "Macarrao Inst. N.lamen 85g Galinha Caipira",
-2.79,
 3.79,
+0,
 "7891079000229",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1099/macarrao-inst-nlamen-85g-galinha-caipira",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cb706ec1-6b17-41ef-8967-3a6727c0f00f.jpg",
@@ -6335,8 +6324,8 @@
 [
 "1101",
 "Macarrao Inst. N.lamen 85g Bac",
-2.79,
 3.79,
+0,
 "7891079000250",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1101/macarrao-inst-nlamen-85g-bac",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e5303d56-15ed-4c1e-a125-e3d7e7f8c648.jpg",
@@ -6346,8 +6335,8 @@
 [
 "2415",
 "Macarrao Cup Noodles 68g Mon/l",
-5.69,
 6.99,
+0,
 "7891079013090",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2415/macarrao-cup-noodles-68g-monl",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9aea5d92-06d6-48d4-b524-591cfc9282a4.jpg",
@@ -6357,8 +6346,8 @@
 [
 "3126",
 "Macarrao Cup Noodles 69g Gal C",
-3.99,
 6.99,
+0,
 "7891079013038",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3126/macarrao-cup-noodles-69g-gal-c",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/83e4d3d2-d1fd-4ba3-939d-075795fbc458.jpg",
@@ -6368,8 +6357,8 @@
 [
 "3580",
 "Macarrao Cup Noodles 70g Yakis. Trad.",
-5.69,
 6.99,
+0,
 "7891079013106",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3580/macarrao-cup-noodles-70g-yakis-trad",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8d60f996-ddf8-4d1d-915a-076a33837afa.jpg",
@@ -6379,8 +6368,8 @@
 [
 "3584",
 "Macarrao Cup Noodles 64g Gal.Caipira Pic.",
-5.69,
 6.99,
+0,
 "7891079013069",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3584/macarrao-cup-noodles-64g-galcaipira-pic",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5cf07493-181a-4e29-becd-3b13ebba9ce1.jpg",
@@ -6412,8 +6401,8 @@
 [
 "6055",
 "Macarrao Ufo Yakissoba N. 97g",
-8.99,
 10.29,
+0,
 "7891079013847",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6055/macarrao-ufo-yakissoba-n-97g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5b1cad76-725e-4f9e-b06e-0c0912a7edd1.jpg",
@@ -6423,8 +6412,8 @@
 [
 "6057",
 "Macarrao Ufo Yakissoba N. 95g",
-8.99,
 10.29,
+0,
 "7891079013861",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6057/macarrao-ufo-yakissoba-n-95g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a85e63ce-1c94-4aa4-8850-84587a5840f8.jpg",
@@ -6434,8 +6423,8 @@
 [
 "7093",
 "Macarrao Inst. N.lamen 85g Gal. Cai. Picante",
-2.79,
 3.79,
+0,
 "7891079014028",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7093/macarrao-inst-nlamen-85g-gal-cai-picante",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/131fb95b-cb36-44ce-8ba1-f8b190720cbe.jpg",
@@ -6445,8 +6434,8 @@
 [
 "7447",
 "Macarrao Inst. N.lamen 85g Carne Suave",
-2.79,
 3.79,
+0,
 "7891079001004",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7447/macarrao-inst-nlamen-85g-carne-suave",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8ab623a2-3dcf-499c-ae68-e60482dcd13e.jpg",
@@ -6456,8 +6445,8 @@
 [
 "7448",
 "Macarrao Inst. N.lamen 85g Galinha Suave",
-2.79,
 3.79,
+0,
 "7891079001011",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7448/macarrao-inst-nlamen-85g-galinha-suave",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/eb9ec5fd-f3d9-4941-afe2-7e92ea86d983.jpg",
@@ -6467,8 +6456,8 @@
 [
 "7450",
 "Macarrao Inst. N.lamen 85g Tomate Suave",
-2.79,
 3.79,
+0,
 "7891079001028",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7450/macarrao-inst-nlamen-85g-tomate-suave",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d04d1677-b3b7-4cb7-8ff5-a0376c982f8c.jpg",
@@ -6478,8 +6467,8 @@
 [
 "37204",
 "Macarrao Inst. Adria 75g Galin",
-1.89,
 2.49,
+0,
 "7896085087301",
 "https://www.royalsupermercados.com.br/produtos/detalhe/37204/macarrao-inst-adria-75g-galin",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5b6494b6-8a3b-4257-8d32-2820a595ca69.jpg",
@@ -6489,8 +6478,8 @@
 [
 "38755",
 "Macarrao Inst. Adria 75g Carne",
-1.89,
 2.49,
+0,
 "7896085087271",
 "https://www.royalsupermercados.com.br/produtos/detalhe/38755/macarrao-inst-adria-75g-carne",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dd12c746-0910-492b-8029-1a88637586fb.jpg",
@@ -6500,8 +6489,8 @@
 [
 "25789",
 "Macarrao Inst. N.lamen 75g Gal",
-2.79,
 3.79,
+0,
 "7891079014189",
 "https://www.royalsupermercados.com.br/produtos/detalhe/25789/macarrao-inst-nlamen-75g-gal",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/101ab080-8dba-4c2c-ad6d-0abe0024fb15.jpg",
@@ -6511,8 +6500,8 @@
 [
 "27434",
 "Macarrao Ufo Yakissoba N. 93g",
-8.99,
 10.29,
+0,
 "7891079014172",
 "https://www.royalsupermercados.com.br/produtos/detalhe/27434/macarrao-ufo-yakissoba-n-93g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7dae0c13-0280-4c4f-a4d4-a128d5489c0b.jpg",
@@ -6522,8 +6511,8 @@
 [
 "29337",
 "Macarrao Cup Noodles 68g Nacho",
-5.69,
 6.99,
+0,
 "7891079013984",
 "https://www.royalsupermercados.com.br/produtos/detalhe/29337/macarrao-cup-noodles-68g-nacho",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e9ae4295-6267-4064-bd3e-451cd59efb26.jpg",
@@ -6555,8 +6544,8 @@
 [
 "30458",
 "Macarrao Cup Noodles 64g Parme",
-5.69,
 6.99,
+0,
 "7891079014233",
 "https://www.royalsupermercados.com.br/produtos/detalhe/30458/macarrao-cup-noodles-64g-parme",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ccb5cdfc-54c9-4cc4-b707-8997857c2335.jpg",
@@ -6566,8 +6555,8 @@
 [
 "34937",
 "Macarrao Inst. N.lamen 85g Cal",
-2.79,
 3.79,
+0,
 "7891079014288",
 "https://www.royalsupermercados.com.br/produtos/detalhe/34937/macarrao-inst-nlamen-85g-cal",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fd039560-d1ef-46d1-a186-859db185922d.jpg",
@@ -6588,8 +6577,8 @@
 [
 "492",
 "Massa C/ovos Renata 500g Paraf",
-5.49,
 6.29,
+0,
 "7896022200206",
 "https://www.royalsupermercados.com.br/produtos/detalhe/492/massa-covos-renata-500g-paraf",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a5441cce-774e-44e6-9d07-07673441cf93.jpg",
@@ -6599,8 +6588,8 @@
 [
 "493",
 "Massa C/ovos Renata 500g Ninho",
-6.89,
 7.99,
+0,
 "7896022200244",
 "https://www.royalsupermercados.com.br/produtos/detalhe/493/massa-covos-renata-500g-ninho",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e37e6e0b-d5fb-4ba6-87da-834f9b2d0d19.jpg",
@@ -6621,8 +6610,8 @@
 [
 "526",
 "Massa C/ovos Renata 500g Ninho",
-6.89,
 7.99,
+0,
 "7896022200251",
 "https://www.royalsupermercados.com.br/produtos/detalhe/526/massa-covos-renata-500g-ninho",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0e37530b-1fa7-45f3-aecd-3e3b2d42b401.jpg",
@@ -6687,8 +6676,8 @@
 [
 "636",
 "Massa Semola Galo 500g Parafus",
-4.99,
 6.29,
+0,
 "7896022200534",
 "https://www.royalsupermercados.com.br/produtos/detalhe/636/massa-semola-galo-500g-parafus",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/febda0f8-6db6-4af7-b5c1-ac5e820b4388.jpg",
@@ -6841,8 +6830,8 @@
 [
 "1249",
 "Massa Semola Galo 1kg Espag.8",
-6.99,
 8.49,
+0,
 "7896022200763",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1249/massa-semola-galo-1kg-espag8",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3b72b4a1-fd51-42a3-8e8b-5652f13f3376.jpg",
@@ -6874,8 +6863,8 @@
 [
 "3172",
 "Massa C/ovos Adria 500g Padre",
-4.29,
 6.49,
+0,
 "7896205788187",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3172/massa-covos-adria-500g-padre",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/71c19aa1-6ed3-4f8b-83f3-56e32b623e3e.jpg",
@@ -6984,8 +6973,8 @@
 [
 "6547",
 "Massa C/ovos Renata 500g Esp.8",
-5.49,
-6.49,
+5.69,
+0,
 "7896022200282",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6547/massa-covos-renata-500g-esp8",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c219b5e1-8a80-4509-b1ae-487defeeb255.jpg",
@@ -7006,8 +6995,8 @@
 [
 "6649",
 "Massa Semola Aldente 400g Espa",
-3.29,
 4.89,
+0,
 "7896024761552",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6649/massa-semola-aldente-400g-espa",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ccd35bfd-4fcd-40ed-aba4-9ffad3d50143.jpg",
@@ -7017,8 +7006,8 @@
 [
 "6650",
 "Massa Semola Aldente 400g Fide",
-3.29,
-4.89,
+3.89,
+0,
 "7896024761569",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6650/massa-semola-aldente-400g-fide",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5b487edb-0d78-449c-b0b1-77f5cdee61d5.jpg",
@@ -7028,8 +7017,8 @@
 [
 "6651",
 "Massa Semola Aldente 400g Para",
-3.29,
-4.89,
+3.59,
+0,
 "7896024761583",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6651/massa-semola-aldente-400g-para",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e39ef0a4-c03a-40ce-bb8d-469d90818cd8.jpg",
@@ -7039,8 +7028,8 @@
 [
 "6652",
 "Massa Semola Aldente 400g Pena",
-3.29,
-4.59,
+3.59,
+0,
 "7896024761590",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6652/massa-semola-aldente-400g-pena",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/836c9a35-1f40-4490-9749-5382c22add6f.jpg",
@@ -7237,8 +7226,8 @@
 [
 "8667",
 "Massa C/ovos Renata 500g Par.t",
-6.89,
 7.99,
+0,
 "7896022203719",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8667/massa-covos-renata-500g-part",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8f8f794b-fad0-49b4-bb3b-1b12a8bdf7b2.jpg",
@@ -7281,8 +7270,8 @@
 [
 "22269",
 "Massa C/ovos Adria 500g Letrin",
-4.29,
 6.49,
+0,
 "7896205754434",
 "https://www.royalsupermercados.com.br/produtos/detalhe/22269/massa-covos-adria-500g-letrin",
 "",
@@ -7292,8 +7281,8 @@
 [
 "22275",
 "Massa C/ovos Adria 500g Furadi",
-4.29,
-6.29,
+4.99,
+0,
 "7896205788057",
 "https://www.royalsupermercados.com.br/produtos/detalhe/22275/massa-covos-adria-500g-furadi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bab6d16b-5cc0-48f4-a33d-89848f072ddf.jpg",
@@ -7303,8 +7292,8 @@
 [
 "22381",
 "Massa C/ovos Adria 500g Nhoque",
-4.29,
 6.49,
+0,
 "7896205754465",
 "https://www.royalsupermercados.com.br/produtos/detalhe/22381/massa-covos-adria-500g-nhoque",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e01b3b20-0da6-459e-80b8-11a8f098d38d.jpg",
@@ -7314,8 +7303,8 @@
 [
 "25293",
 "Massa C/ovos Renata 500g Fur.5",
-5.49,
-6.49,
+5.89,
+0,
 "7896022200299",
 "https://www.royalsupermercados.com.br/produtos/detalhe/25293/massa-covos-renata-500g-fur5",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f78f1143-a04e-4b6c-94e8-745a42945577.jpg",
@@ -7325,8 +7314,8 @@
 [
 "25525",
 "Massa C/ovos Renata 500g Alfab",
-5.49,
 6.29,
+0,
 "7896022204846",
 "https://www.royalsupermercados.com.br/produtos/detalhe/25525/massa-covos-renata-500g-alfab",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d928cee2-4658-454d-a6b9-05036f5137cc.jpg",
@@ -7336,8 +7325,8 @@
 [
 "25526",
 "Massa C/ovos Renata 500g Aletr",
-6.89,
 7.99,
+0,
 "7896022200305",
 "https://www.royalsupermercados.com.br/produtos/detalhe/25526/massa-covos-renata-500g-aletr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/76776f61-0037-4642-8291-40e1fdc9d68d.jpg",
@@ -7457,8 +7446,8 @@
 [
 "5764",
 "Molho Tomate Pomarola 300g Tra",
-3.49,
 4.59,
+0,
 "7896036099988",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5764/molho-tomate-pomarola-300g-tra",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/eb565d60-932d-4ead-8e50-b94fa74cd476.jpg",
@@ -7468,7 +7457,7 @@
 [
 "6563",
 "Molho Tomate Hemmer 300g Tradi",
-3.59,
+3.29,
 0,
 "7896102502145",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6563/molho-tomate-hemmer-300g-tradi",
@@ -7490,8 +7479,8 @@
 [
 "8147",
 "Molho Tomate Pramesa 300g Refo",
-1.49,
 1.79,
+0,
 "7898920223363",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8147/molho-tomate-pramesa-300g-refo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f2e3a1a4-05f9-44ee-8d0d-35c2758ad821.jpg",
@@ -7545,22 +7534,11 @@
 [
 "26750",
 "Molho Tomate Palistinha 300g T",
-1.19,
 1.49,
+0,
 "7898556015257",
 "https://www.royalsupermercados.com.br/produtos/detalhe/26750/molho-tomate-palistinha-300g-t",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fd28c0c7-be57-4fca-8bb0-bf644515819e.jpg",
-"",
-"Mercearia"
-],
-[
-"29576",
-"Molho Tomate Heinz 240g Manjer",
-5.39,
-0,
-"7896102503821",
-"https://www.royalsupermercados.com.br/produtos/detalhe/29576/molho-tomate-heinz-240g-manjer",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aafb596b-a5b8-4150-9163-d58d6d8d408f.jpg",
 "",
 "Mercearia"
 ],
@@ -7589,8 +7567,8 @@
 [
 "31078",
 "Molho Tomate Heinz 240g Tradic",
-2.89,
 3.69,
+0,
 "7896102503814",
 "https://www.royalsupermercados.com.br/produtos/detalhe/31078/molho-tomate-heinz-240g-tradic",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/07095a2e-31af-4014-a56f-f87e1a3e45e4.jpg",
@@ -7688,8 +7666,8 @@
 [
 "2432",
 "Molho Fugini 300g Bolonhesa",
-2.49,
-4.59,
+3.79,
+0,
 "7897517206116",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2432/molho-fugini-300g-bolonhesa",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a1128100-65c1-4d8a-9fea-4c3f030caa49.jpg",
@@ -7699,8 +7677,8 @@
 [
 "2433",
 "Molho Fugini 300g Ervas Finas",
-2.49,
 4.59,
+0,
 "7897517206710",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2433/molho-fugini-300g-ervas-finas",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/63d2c5c7-11f7-48df-9264-08e6d09bfe64.jpg",
@@ -7710,8 +7688,8 @@
 [
 "2434",
 "Molho Fugini 300g Pizza",
-2.49,
-2.99,
+3.89,
+0,
 "7897517206130",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2434/molho-fugini-300g-pizza",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c920de21-64ec-4981-9d62-5c89beb2d6e5.jpg",
@@ -7721,8 +7699,8 @@
 [
 "2435",
 "Molho Fugini 300g Manjericao",
-2.49,
-4.49,
+3.79,
+0,
 "7897517206123",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2435/molho-fugini-300g-manjericao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c058f865-a88d-496c-b53f-76668b06f771.jpg",
@@ -7765,7 +7743,7 @@
 [
 "3598",
 "Molho Barbecue Heinz 397g",
-36.29,
+36.49,
 0,
 "7896102000160",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3598/molho-barbecue-heinz-397g",
@@ -8139,8 +8117,8 @@
 [
 "6567",
 "Extrato Tomate Elefante 300g Só Tomate",
-7.99,
 11.29,
+0,
 "7896036000724",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6567/extrato-tomate-elefante-300g-so-tomate",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3e319f76-c1d4-44b8-8e90-b30d2a2c565a.jpg",
@@ -8216,7 +8194,7 @@
 [
 "5580",
 "Tempero Meu Segredo Maggi 49g Tomate e Ervas",
-4.99,
+5.29,
 0,
 "7891000340073",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5580/tempero-meu-segredo-maggi-49g-tomate-e-ervas",
@@ -8249,8 +8227,8 @@
 [
 "6565",
 "Extrato Tomate Elefante 300g C",
-7.99,
 11.29,
+0,
 "7896036000632",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6565/extrato-tomate-elefante-300g-c",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/134066b0-afbe-45e6-99f8-fd787e18c74b.jpg",
@@ -8260,8 +8238,8 @@
 [
 "6566",
 "Extrato Tomate Elefante 300g",
-7.99,
 11.29,
+0,
 "7896036000717",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6566/extrato-tomate-elefante-300g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/602f42c3-8d44-4525-b9a5-a5431cd6a5b8.jpg",
@@ -8293,8 +8271,8 @@
 [
 "10716",
 "Tomate Uva Tomatinho 180g",
-5.99,
 7.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/10716/tomate-uva-tomatinho-180g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3dd42491-57d4-443f-a9f6-f7b292783233.jpg",
@@ -8359,8 +8337,8 @@
 [
 "31822",
 "Extrato Tomate Elefante 300g Strogonoff",
-7.99,
 11.29,
+0,
 "7896036001165",
 "https://www.royalsupermercados.com.br/produtos/detalhe/31822/extrato-tomate-elefante-300g-strogonoff",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e6e80b0c-1784-4527-8cdb-f364c2fc241c.jpg",
@@ -8370,8 +8348,8 @@
 [
 "31837",
 "Extrato Tomate Elefante 300g C",
-7.99,
 11.29,
+0,
 "7896036001172",
 "https://www.royalsupermercados.com.br/produtos/detalhe/31837/extrato-tomate-elefante-300g-c",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e74c91a7-8856-4470-aa98-fa8be9bce7c5.jpg",
@@ -8403,7 +8381,7 @@
 [
 "22879",
 "Sopa Vono 17g Mandioca C/ Ceb",
-7.99,
+7.49,
 0,
 "7891132110551",
 "https://www.royalsupermercados.com.br/produtos/detalhe/22879/sopa-vono-17g-mandioca-c-ceb",
@@ -8425,8 +8403,8 @@
 [
 "7632",
 "Fuba Granfino 1kg",
-4.49,
 4.79,
+0,
 "7896016500022",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7632/fuba-granfino-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/09506f00-6c0f-4168-b505-edeb176320fd.jpg",
@@ -8436,8 +8414,8 @@
 [
 "7633",
 "Fuba Sinha 1kg Mimoso Fino",
-2.99,
 3.89,
+0,
 "7892300001480",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7633/fuba-sinha-1kg-mimoso-fino",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6d19ee66-c0b5-11e7-a6aa-063e6e4e9f3a.jpg",
@@ -8621,17 +8599,6 @@
 "Mercearia"
 ],
 [
-"6396",
-"Amido Milho Casa De Mae 500g",
-10.99,
-0,
-"7898701303260",
-"https://www.royalsupermercados.com.br/produtos/detalhe/6396/amido-milho-casa-de-mae-500g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7638d4f1-900d-40b3-94c9-32f3420ce172.jpg",
-"",
-"Mercearia"
-],
-[
 "5539",
 "Amido Milho Casa De Mae 200g",
 4.99,
@@ -8698,17 +8665,6 @@
 "Mercearia"
 ],
 [
-"6147",
-"Pao Forma Nutrella 350g Aveia/",
-12.99,
-0,
-"7896002311274",
-"https://www.royalsupermercados.com.br/produtos/detalhe/6147/pao-forma-nutrella-350g-aveia",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/58ad061b-211e-4282-9497-2707b582d04b.jpg",
-"",
-"Mercearia"
-],
-[
 "25644",
 "Far. Aveia Yoki 170g",
 9.79,
@@ -8716,6 +8672,17 @@
 "7891095028351",
 "https://www.royalsupermercados.com.br/produtos/detalhe/25644/far-aveia-yoki-170g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4bc3ff98-965d-4ca3-a0ea-8f2dac883c58.jpg",
+"",
+"Mercearia"
+],
+[
+"6147",
+"Pao Forma Nutrella 350g Aveia/",
+12.99,
+0,
+"7896002311274",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6147/pao-forma-nutrella-350g-aveia",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/58ad061b-211e-4282-9497-2707b582d04b.jpg",
 "",
 "Mercearia"
 ],
@@ -8887,8 +8854,8 @@
 [
 "3257",
 "Bisc. Cookies Bauducco 100g Or",
-5.98,
 6.99,
+0,
 "7891962054100",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3257/bisc-cookies-bauducco-100g-or",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/05e75099-c9ff-4637-910c-d2d179ba5abf.jpg",
@@ -8909,8 +8876,8 @@
 [
 "3259",
 "Bisc. Cookies Bauducco 100g Ch",
-5.98,
 6.99,
+0,
 "7891962054117",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3259/bisc-cookies-bauducco-100g-ch",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1f660bf3-533f-4860-abbd-3a6da378434a.jpg",
@@ -9129,8 +9096,8 @@
 [
 "5182",
 "Bisc. Champ. Casa De Mae 150g",
-9.9,
 11.99,
+0,
 "7898701300320",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5182/bisc-champ-casa-de-mae-150g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4d82cac3-bae3-44fb-8fd5-8b0f2aaf3c6e.jpg",
@@ -9259,6 +9226,17 @@
 "Mercearia"
 ],
 [
+"6503",
+"Choc. Lacta 80g Laka Oreo",
+11.79,
+0,
+"7622210674357",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6503/choc-lacta-80g-laka-oreo",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c8ad3224-c79f-46a0-bb6b-c5c07e6104c1.jpg",
+"",
+"Mercearia"
+],
+[
 "6622",
 "Bisc. Rech. Negresco 90g Moran",
 3.69,
@@ -9316,8 +9294,8 @@
 [
 "7112",
 "Bisc. Leite Piraque 132g Maltado Original",
-2.99,
 4.99,
+0,
 "7896024761439",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7112/bisc-leite-piraque-132g-maltado-original",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9d25c189-e0db-4860-b537-d3b0b00a0322.jpg",
@@ -9327,8 +9305,8 @@
 [
 "7113",
 "Bisc. Leite Piraque 132g Maltado Light",
-2.99,
 4.99,
+0,
 "7896024761446",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7113/bisc-leite-piraque-132g-maltado-light",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1e994921-af70-4efc-a3df-f6262b27b3ce.jpg",
@@ -9338,8 +9316,8 @@
 [
 "7118",
 "Bisc. Leite Piraque 132g Maltado Coco",
-2.99,
 4.99,
+0,
 "7896024761460",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7118/bisc-leite-piraque-132g-maltado-coco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0e13796f-a82e-40f1-87e8-a7e4c88c35fa.jpg",
@@ -9558,8 +9536,8 @@
 [
 "5082",
 "Achoc. 3 Coracoes 560g Sache",
-12.9,
 16.99,
+0,
 "7896045104147",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5082/achoc-3-coracoes-560g-sache",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/45e3419c-1bc5-4d8c-a67e-5b90b619c55a.jpg",
@@ -9690,8 +9668,8 @@
 [
 "6581",
 "Maionese Hemmer 500g Receita",
-10.49,
 12.59,
+0,
 "7891031412176",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6581/maionese-hemmer-500g-receita",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c3b2720b-00d0-49b7-af94-d7ea276a6cb5.jpg",
@@ -9723,7 +9701,7 @@
 [
 "6283",
 "Maionese Heinz 215g Alho Ervas",
-12.59,
+13.59,
 0,
 "7896102502077",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6283/maionese-heinz-215g-alho-ervas",
@@ -9756,7 +9734,7 @@
 [
 "2296",
 "Maionese Heinz 215g",
-12.59,
+13.59,
 0,
 "7896102594041",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2296/maionese-heinz-215g",
@@ -9833,7 +9811,7 @@
 [
 "5111",
 "Maionese Heinz Squeeze 390gr",
-17.49,
+18.49,
 0,
 "7896102583182",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5111/maionese-heinz-squeeze-390gr",
@@ -9943,8 +9921,8 @@
 [
 "8096",
 "Batata Palha Yoki 100g Extra F",
-10.99,
 12.49,
+0,
 "7891095031122",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8096/batata-palha-yoki-100g-extra-f",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dcf8a63c-6b0b-4cef-a45f-8ec3924626c0.jpg",
@@ -10009,8 +9987,8 @@
 [
 "4599",
 "Batata Palha Yoki 105g Tradici",
-10.99,
 12.49,
+0,
 "7891095031115",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4599/batata-palha-yoki-105g-tradici",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ef616df4-5375-4109-b12c-5ea607bd8613.jpg",
@@ -10020,8 +9998,8 @@
 [
 "4661",
 "Batata Palha Ruback 300g Filet",
-10.9,
 13.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4661/batata-palha-ruback-300g-filet",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4b64973a-d575-41e2-8cb5-f0bb3cafad9b.jpg",
@@ -10031,8 +10009,8 @@
 [
 "4662",
 "Batata Palha Ruback 300g",
-10.9,
 13.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4662/batata-palha-ruback-300g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/69c97938-1250-472b-b0e8-6e9932b6f4f6.jpg",
@@ -10097,7 +10075,7 @@
 [
 "2003",
 "Atum Ral. Gomes Costa 170g Mol",
-11.99,
+11.49,
 0,
 "7891167011953",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2003/atum-ral-gomes-costa-170g-mol",
@@ -10152,7 +10130,7 @@
 [
 "1077",
 "Atum Ral. Gomes Costa 170g Nat",
-11.99,
+11.49,
 0,
 "7891167011779",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1077/atum-ral-gomes-costa-170g-nat",
@@ -10229,7 +10207,7 @@
 [
 "7463",
 "Sardinha Gomes Costa 125g M.to",
-8.89,
+8.99,
 0,
 "7891167021020",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7463/sardinha-gomes-costa-125g-mto",
@@ -10273,7 +10251,7 @@
 [
 "35034",
 "Sardinha Gomes Costa 125g Lima",
-8.89,
+8.99,
 0,
 "7891167029903",
 "https://www.royalsupermercados.com.br/produtos/detalhe/35034/sardinha-gomes-costa-125g-lima",
@@ -10306,8 +10284,8 @@
 [
 "4931",
 "Milho Verde Fugini 170g Sache",
-2.99,
 3.99,
+0,
 "7897517209544",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4931/milho-verde-fugini-170g-sache",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1a51cd6d-dd9f-4a3a-9d20-7797bfb83b45.jpg",
@@ -10348,21 +10326,10 @@
 "Mercearia"
 ],
 [
-"1886",
-"Milho Pipoca Yoki 650g Premium",
-39.69,
-0,
-"7891095022625",
-"https://www.royalsupermercados.com.br/produtos/detalhe/1886/milho-pipoca-yoki-650g-premium",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/05642bd6-fb8b-492f-aa2a-a4e9ec09bacb.jpg",
-"",
-"Mercearia"
-],
-[
 "7142",
 "Milho Pipoca Yoki 400g Premium",
-5.99,
 9.39,
+0,
 "7891095911349",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7142/milho-pipoca-yoki-400g-premium",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1b350f62-6724-4a21-9704-b5b9440179f7.jpg",
@@ -10372,8 +10339,8 @@
 [
 "9634",
 "Milho Pipoca Yoki 400g",
-6.49,
 7.49,
+0,
 "7891095911356",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9634/milho-pipoca-yoki-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f78c9a47-15d2-4725-9a6b-42d187964e34.jpg",
@@ -10559,8 +10526,8 @@
 [
 "2906",
 "Cereal Snow Flakes 230g Milho/",
-7.99,
 9.99,
+0,
 "7891000357460",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2906/cereal-snow-flakes-230g-milho",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a9aa5197-4c00-48c3-808e-89cf5b0f48c5.jpg",
@@ -10601,20 +10568,9 @@
 "Mercearia"
 ],
 [
-"19393",
-"Bolo Artesanal De Milho 250g",
-10.48,
-0,
-"",
-"https://www.royalsupermercados.com.br/produtos/detalhe/19393/bolo-artesanal-de-milho-250g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c4e441c2-26d8-40c9-aa2b-fa3573ab87d6.jpg",
-"kg",
-"Mercearia"
-],
-[
 "22117",
 "Ervilha Milho Quero 170g",
-7.59,
+6.99,
 0,
 "7896102500448",
 "https://www.royalsupermercados.com.br/produtos/detalhe/22117/ervilha-milho-quero-170g",
@@ -10691,8 +10647,8 @@
 [
 "174",
 "Azeitona Verde Kg C/caroco 20/",
-29.9,
 44.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/174/azeitona-verde-kg-ccaroco-20",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b5064103-51d3-4c94-824a-7f0280663668.jpg",
@@ -10713,8 +10669,8 @@
 [
 "176",
 "Azeitona Verde S/Caroço 100g",
-3.99,
 5.19,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/176/azeitona-verde-scaroco-100g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/86285a21-ad02-401a-9740-6080602cf077.jpg",
@@ -10735,8 +10691,8 @@
 [
 "342",
 "Azeitona Verde Fatiada 100g",
-39.9,
 63.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/342/azeitona-verde-fatiada-100g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cb36b80d-7e9a-4a96-a0bc-4e4ccb9c8148.jpg",
@@ -10790,7 +10746,7 @@
 [
 "3127",
 "Tempero Sazon 60g Verde",
-7.79,
+7.49,
 0,
 "7891132019274",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3127/tempero-sazon-60g-verde",
@@ -10823,7 +10779,7 @@
 [
 "5581",
 "Tempero Meu Segredo Maggi 49g Cheiro Verde",
-4.99,
+5.29,
 0,
 "7891000339916",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5581/tempero-meu-segredo-maggi-49g-cheiro-verde",
@@ -10845,8 +10801,8 @@
 [
 "8571",
 "Vinho Gatao 750ml Rose Verde",
-42.9,
 44.9,
+0,
 "5601129033099",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8571/vinho-gatao-750ml-rose-verde",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f07c6d06-706f-443c-9908-fcb440910585.jpg",
@@ -10966,8 +10922,8 @@
 [
 "36306",
 "Sobr. Verde Campo 12g 130g Cho",
-13.99,
-16.69,
+10.9,
+0,
 "7898205925821",
 "https://www.royalsupermercados.com.br/produtos/detalhe/36306/sobr-verde-campo-12g-130g-cho",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d6700068-eba7-4197-aaa8-2a2282367952.jpg",
@@ -11978,8 +11934,8 @@
 [
 "14809",
 "Pao Queijo Sao Geraldo 800g Coquetel",
-19.9,
 24.99,
+0,
 "7896074607015",
 "https://www.royalsupermercados.com.br/produtos/detalhe/14809/pao-queijo-sao-geraldo-800g-coquetel",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e3fd76e4-2f79-445e-8e42-29437c6e8dee.jpg",
@@ -12011,8 +11967,8 @@
 [
 "21495",
 "Pao Queijo Sao Geraldo 800g Tradicional",
-19.9,
 24.99,
+0,
 "7896074606940",
 "https://www.royalsupermercados.com.br/produtos/detalhe/21495/pao-queijo-sao-geraldo-800g-tradicional",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9e1f1470-e473-42ca-b884-0241331573d9.jpg",
@@ -12209,7 +12165,7 @@
 [
 "509",
 "Tempero Sazon 60g Amarelo",
-7.79,
+7.49,
 0,
 "7891132019632",
 "https://www.royalsupermercados.com.br/produtos/detalhe/509/tempero-sazon-60g-amarelo",
@@ -12220,7 +12176,7 @@
 [
 "729",
 "Tempero Sazon 60g Laranja",
-7.79,
+7.49,
 0,
 "7891132019717",
 "https://www.royalsupermercados.com.br/produtos/detalhe/729/tempero-sazon-60g-laranja",
@@ -12231,7 +12187,7 @@
 [
 "730",
 "Tempero Sazon 60g Marrom",
-7.79,
+7.49,
 0,
 "7891132019724",
 "https://www.royalsupermercados.com.br/produtos/detalhe/730/tempero-sazon-60g-marrom",
@@ -12308,7 +12264,7 @@
 [
 "1079",
 "Tempero Meu Segredo Maggi 49g 7 Veg.",
-4.99,
+5.29,
 0,
 "7891000006689",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1079/tempero-meu-segredo-maggi-49g-7-veg",
@@ -12319,7 +12275,7 @@
 [
 "1094",
 "Tempero Sazon 60g Branco",
-7.79,
+7.49,
 0,
 "7891132000449",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1094/tempero-sazon-60g-branco",
@@ -12341,7 +12297,7 @@
 [
 "1236",
 "Tempero Sazon 60g Sabor Nordes",
-7.79,
+7.49,
 0,
 "7891132001101",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1236/tempero-sazon-60g-sabor-nordes",
@@ -12374,7 +12330,7 @@
 [
 "2889",
 "Tempero Sazon 60g Alho",
-7.79,
+7.49,
 0,
 "7891132008698",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2889/tempero-sazon-60g-alho",
@@ -12385,7 +12341,7 @@
 [
 "2892",
 "Tempero Sazon 60g Limao",
-7.79,
+7.49,
 0,
 "7891132008704",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2892/tempero-sazon-60g-limao",
@@ -12396,7 +12352,7 @@
 [
 "2895",
 "Tempero Sazon 60g Alecrim",
-7.79,
+7.49,
 0,
 "7891132008711",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2895/tempero-sazon-60g-alecrim",
@@ -12407,7 +12363,7 @@
 [
 "3720",
 "Tempero Sazon 60g Pipoca",
-7.79,
+7.49,
 0,
 "7891132082155",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3720/tempero-sazon-60g-pipoca",
@@ -12418,7 +12374,7 @@
 [
 "4357",
 "Tempero Sazon 60g Pipoca Churr",
-7.79,
+7.49,
 0,
 "7891132083060",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4357/tempero-sazon-60g-pipoca-churr",
@@ -12429,7 +12385,7 @@
 [
 "4358",
 "Tempero Sazon 60g Pipoca Mante",
-7.79,
+7.49,
 0,
 "7891132083053",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4358/tempero-sazon-60g-pipoca-mante",
@@ -12440,7 +12396,7 @@
 [
 "5582",
 "Tempero Meu Segredo Maggi 49g Refoga",
-4.99,
+5.29,
 0,
 "7891000339954",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5582/tempero-meu-segredo-maggi-49g-refoga",
@@ -12517,7 +12473,7 @@
 [
 "7645",
 "Tempero Sazon 60g Vermelho",
-7.79,
+7.49,
 0,
 "7891132019618",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7645/tempero-sazon-60g-vermelho",
@@ -12555,17 +12511,6 @@
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/171/tempero-do-chef-kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/997917c1-dc31-433e-ae8b-365855a3bc03.jpg",
-"kg",
-"Mercearia"
-],
-[
-"246",
-"Tempero Chimichurri 100g",
-5.29,
-0,
-"",
-"https://www.royalsupermercados.com.br/produtos/detalhe/246/tempero-chimichurri-100g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a253841f-1b20-4651-ac79-20089cbeebb0.jpg",
 "kg",
 "Mercearia"
 ],
@@ -12627,8 +12572,8 @@
 [
 "29353",
 "Tempero Na Medida 30g Cheiro V",
-3.99,
 4.69,
+0,
 "7891132165650",
 "https://www.royalsupermercados.com.br/produtos/detalhe/29353/tempero-na-medida-30g-cheiro-v",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d71db2cd-d024-48cb-9ebc-27a1277b2ef2.jpg",
@@ -12671,7 +12616,7 @@
 [
 "843",
 "Alho Lufon Frito 50g Crocante",
-11.99,
+11.49,
 0,
 "7898250810073",
 "https://www.royalsupermercados.com.br/produtos/detalhe/843/alho-lufon-frito-50g-crocante",
@@ -12682,7 +12627,7 @@
 [
 "875",
 "Cond. M.sabor 12g Tomilho",
-20.99,
+19.99,
 0,
 "7896269300530",
 "https://www.royalsupermercados.com.br/produtos/detalhe/875/cond-msabor-12g-tomilho",
@@ -12693,7 +12638,7 @@
 [
 "876",
 "Cond. M.sabor 48g Curcuma Em P",
-20.99,
+19.99,
 0,
 "7896269300066",
 "https://www.royalsupermercados.com.br/produtos/detalhe/876/cond-msabor-48g-curcuma-em-p",
@@ -12704,7 +12649,7 @@
 [
 "1216",
 "Caldo Maggi 57g Costela",
-4.49,
+4.29,
 0,
 "7891000249871",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1216/caldo-maggi-57g-costela",
@@ -12814,7 +12759,7 @@
 [
 "2936",
 "Caldo Maggi 57g Carne",
-4.49,
+4.29,
 0,
 "7891000528907",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2936/caldo-maggi-57g-carne",
@@ -12825,7 +12770,7 @@
 [
 "2955",
 "Caldo Maggi 57g Bacon",
-4.49,
+4.29,
 0,
 "7891000529102",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2955/caldo-maggi-57g-bacon",
@@ -12858,7 +12803,7 @@
 [
 "2985",
 "Caldo Maggi 57g Galinha",
-4.49,
+4.29,
 0,
 "7891000250174",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2985/caldo-maggi-57g-galinha",
@@ -12913,7 +12858,7 @@
 [
 "3796",
 "Caldo Po Maggi 35g Carne",
-4.29,
+3.99,
 0,
 "7891000285817",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3796/caldo-po-maggi-35g-carne",
@@ -12924,7 +12869,7 @@
 [
 "3797",
 "Caldo Po Maggi 35g Galinha",
-4.29,
+3.99,
 0,
 "7891000285855",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3797/caldo-po-maggi-35g-galinha",
@@ -12957,7 +12902,7 @@
 [
 "4777",
 "Caldo Po Maggi 35g Legumes",
-4.29,
+3.99,
 0,
 "7891000310199",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4777/caldo-po-maggi-35g-legumes",
@@ -13111,7 +13056,7 @@
 [
 "5965",
 "Cond. M.sabor 8g Paprica Defum",
-6.49,
+5.99,
 0,
 "7896269300080",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5965/cond-msabor-8g-paprica-defum",
@@ -13122,7 +13067,7 @@
 [
 "5966",
 "Cond. M.sabor 8g Paprica Doce",
-6.49,
+5.99,
 0,
 "7896269300554",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5966/cond-msabor-8g-paprica-doce",
@@ -13133,7 +13078,7 @@
 [
 "5967",
 "Cond. M.sabor 8g Paprica Pican",
-6.49,
+5.99,
 0,
 "7896269301148",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5967/cond-msabor-8g-paprica-pican",
@@ -13166,7 +13111,7 @@
 [
 "7428",
 "Cond. M.sabor 35g Curry",
-20.99,
+19.99,
 0,
 "7896269300493",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7428/cond-msabor-35g-curry",
@@ -13177,7 +13122,7 @@
 [
 "7430",
 "Cond. M.sabor 45g Alho Puro Po",
-20.99,
+19.99,
 0,
 "7896269300479",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7430/cond-msabor-45g-alho-puro-po",
@@ -14365,8 +14310,8 @@
 [
 "5496",
 "Saco Lixo Casa De Mae 100l C/1",
-17.99,
 19.59,
+0,
 "7898701301358",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5496/saco-lixo-casa-de-mae-100l-c1",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7c704db8-bb93-4922-bc0c-40b84b624dee.jpg",
@@ -14616,13 +14561,13 @@
 "Mercearia"
 ],
 [
-"7641",
-"Des. Leite De Rosas 170ml",
-7.99,
+"7364",
+"Hidrat. Monange 200ml Iogurte",
+11.99,
 0,
-"7896806700038",
-"https://www.royalsupermercados.com.br/produtos/detalhe/7641/des-leite-de-rosas-170ml",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9ee79623-44e6-45d3-8e84-54e522766e82.jpg",
+"7898919412341",
+"https://www.royalsupermercados.com.br/produtos/detalhe/7364/hidrat-monange-200ml-iogurte",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/91d1a46b-79fe-4b9c-8737-505e7bde3282.jpg",
 "",
 "Mercearia"
 ],
@@ -14941,17 +14886,6 @@
 0,
 "7896523135946",
 "https://www.royalsupermercados.com.br/produtos/detalhe/22610/vela-anivers-mini-junco-glitt",
-"",
-"",
-"Mercearia"
-],
-[
-"22619",
-"Vela Anivers Mini Junco Glitte",
-4.99,
-0,
-"7896523135984",
-"https://www.royalsupermercados.com.br/produtos/detalhe/22619/vela-anivers-mini-junco-glitte",
 "",
 "",
 "Mercearia"
@@ -16191,8 +16125,8 @@
 [
 "7525",
 "Sobr. Danette 540g Chocolate",
-16.98,
 25.49,
+0,
 "7891025121619",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7525/sobr-danette-540g-chocolate",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/50598447-683c-438e-8fcd-9b584b4dec92.jpg",
@@ -16213,8 +16147,8 @@
 [
 "7750",
 "Panettone Tommy Gotas de chocolate 400g",
-11.98,
-16.49,
+15.99,
+0,
 "7891962018553",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7750/panettone-tommy-gotas-de-chocolate-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d8364930-c9a9-4387-b433-9ada323af8dc.jpg",
@@ -16508,13 +16442,13 @@
 "Mercearia"
 ],
 [
-"2509",
-"Choc. Nestle Kit Kat 41,5g",
-3.39,
+"3577",
+"Choc. Nestle Kit Kat 41,5g Whi",
 4.99,
-"7891000248782",
-"https://www.royalsupermercados.com.br/produtos/detalhe/2509/choc-nestle-kit-kat-415g",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/447f2835-5ed2-4485-8aa1-cb6b8fd61619.jpg",
+0,
+"7891000249239",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3577/choc-nestle-kit-kat-415g-whi",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cbc95916-9bbc-41e6-922e-2452a9b55f03.jpg",
 "",
 "Mercearia"
 ],
@@ -16526,6 +16460,17 @@
 "7891000118597",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3669/choc-nestle-prestigio-33g-dar",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ccc00335-ddca-480c-8be1-e1e0285d1b6e.jpg",
+"",
+"Mercearia"
+],
+[
+"3889",
+"Choc. Lacta Intense 40% 85g O",
+16.99,
+0,
+"7622210699992",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3889/choc-lacta-intense-40-85g-o",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8b470f0b-045e-4b5f-9792-6429c1a2430a.jpg",
 "",
 "Mercearia"
 ],
@@ -16673,10 +16618,32 @@
 "Mercearia"
 ],
 [
+"5928",
+"Choc. Lacta Bis 201,6g Laka",
+16.99,
+0,
+"7622210572066",
+"https://www.royalsupermercados.com.br/produtos/detalhe/5928/choc-lacta-bis-2016g-laka",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0593e4ba-5663-4911-b0dd-1ef1a503372a.jpg",
+"",
+"Mercearia"
+],
+[
+"5932",
+"Choc. Garoto 80g Ao Leite",
+10.9,
+0,
+"7891008123975",
+"https://www.royalsupermercados.com.br/produtos/detalhe/5932/choc-garoto-80g-ao-leite",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/85c9fdca-8ceb-452b-b8da-da54f6c0febe.jpg",
+"",
+"Mercearia"
+],
+[
 "5933",
 "Choc. Garoto 80g Castanha Caju",
-9.59,
 10.9,
+0,
 "7891008124170",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5933/choc-garoto-80g-castanha-caju",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3e1b3d41-966d-4459-b66d-9ebc4718621a.jpg",
@@ -16686,11 +16653,22 @@
 [
 "5934",
 "Choc. Garoto 80g Caju/passas",
-9.59,
 10.9,
+0,
 "7891008124828",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5934/choc-garoto-80g-cajupassas",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ac494fda-7c0f-4c4c-8917-68ebbacf374b.jpg",
+"",
+"Mercearia"
+],
+[
+"5935",
+"Choc. Garoto 80g Branco",
+10.9,
+0,
+"7891008125214",
+"https://www.royalsupermercados.com.br/produtos/detalhe/5935/choc-garoto-80g-branco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/33cdda3d-80d2-478d-aee0-551abdc67f34.jpg",
 "",
 "Mercearia"
 ],
@@ -16706,6 +16684,17 @@
 "Mercearia"
 ],
 [
+"5937",
+"Choc. Nestle 80g Galak Branco",
+11.99,
+0,
+"7891000368626",
+"https://www.royalsupermercados.com.br/produtos/detalhe/5937/choc-nestle-80g-galak-branco",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9fe220d6-f350-414e-9577-ae68ce29cb47.jpg",
+"",
+"Mercearia"
+],
+[
 "5938",
 "Choc. Nestle 80g Classic Meio",
 11.99,
@@ -16713,6 +16702,17 @@
 "7891000368572",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5938/choc-nestle-80g-classic-meio",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d74e0196-dd09-4ba5-af8f-e0771afb6fc9.jpg",
+"",
+"Mercearia"
+],
+[
+"6061",
+"Choc. Nestle 80g Diplomata",
+11.99,
+0,
+"7891000368893",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6061/choc-nestle-80g-diplomata",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/648d8cbe-7bdd-44d7-9d98-428312e2db5f.jpg",
 "",
 "Mercearia"
 ],
@@ -16735,6 +16735,17 @@
 "7891000104842",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6292/cobert-nestle-1kg-choc-meio",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7799576c-11a3-45f2-8758-4be58b6fe009.jpg",
+"",
+"Mercearia"
+],
+[
+"6305",
+"Choc. Garoto 80g Crocante",
+10.9,
+0,
+"7891008124071",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6305/choc-garoto-80g-crocante",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d1fedc50-263a-4c04-9d66-251488e4d26e.jpg",
 "",
 "Mercearia"
 ],
@@ -16779,6 +16790,17 @@
 "7622210674050",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6406/choc-lacta-80g-diamante-negro",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a3c4d5ce-dd4c-4b5d-87f1-e2ba6b50e00a.jpg",
+"",
+"Mercearia"
+],
+[
+"6494",
+"Choc. Garoto 80g Meio Amargo",
+10.9,
+0,
+"7891008124026",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6494/choc-garoto-80g-meio-amargo",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cf69d5db-8269-43ae-b79f-508d5fa0913f.jpg",
 "",
 "Mercearia"
 ],
@@ -16829,8 +16851,8 @@
 [
 "6879",
 "Choc. Neugebauer 80g Caramelo",
-7.99,
 9.9,
+0,
 "7891330019311",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6879/choc-neugebauer-80g-caramelo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a9d8bf54-6880-4e6c-9028-3ac0226ece92.jpg",
@@ -16933,6 +16955,17 @@
 "7895800112632",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8779/goma-trident-c4-hortela",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c3c1e1cd-414f-4812-ac8d-ca110fa7e455.jpg",
+"",
+"Mercearia"
+],
+[
+"9085",
+"Choc. Nestle 80g Classic Prestígio",
+11.99,
+0,
+"7891000368947",
+"https://www.royalsupermercados.com.br/produtos/detalhe/9085/choc-nestle-80g-classic-prestigio",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/abd4c908-5b48-4d9b-9d95-3a524a3c1564.jpg",
 "",
 "Mercearia"
 ],
@@ -17434,8 +17467,8 @@
 [
 "2897",
 "Leite Lv Quata 1l Semidesnatad",
-4.99,
 5.99,
+0,
 "7896183201340",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2897/leite-lv-quata-1l-semidesnatad",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f1db489b-8e24-491a-b48c-f0796ccea1e4.jpg",
@@ -17478,8 +17511,8 @@
 [
 "3218",
 "Leite Lv Quata 1l Integral",
-4.99,
 5.99,
+0,
 "7896183202187",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3218/leite-lv-quata-1l-integral",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8b438c4f-c758-401f-822d-f92a4f6a071a.jpg",
@@ -17489,8 +17522,8 @@
 [
 "3219",
 "Leite Lv Quata 1l Desnatado",
-4.99,
 5.99,
+0,
 "7896183202194",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3219/leite-lv-quata-1l-desnatado",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/54fc6690-8f59-40c3-b3e7-d9488dc9294b.jpg",
@@ -17544,8 +17577,8 @@
 [
 "4104",
 "Leite Lv Ninho 1l Integral",
-6.49,
 7.99,
+0,
 "7898215157403",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4104/leite-lv-ninho-1l-integral",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/24c1e045-f43a-42cc-9d4a-74657b991722.jpg",
@@ -17555,8 +17588,8 @@
 [
 "4106",
 "Leite Lv Ninho 1l Semidesnatad",
-6.49,
 7.99,
+0,
 "7898215157427",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4106/leite-lv-ninho-1l-semidesnatad",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1ceda3e5-0bf3-42e2-a449-eb90adf37594.jpg",
@@ -17709,8 +17742,8 @@
 [
 "8591",
 "Leite Ferm. Yakult 40 480g C/6",
-17.49,
 24.49,
+0,
 "7891156003068",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8591/leite-ferm-yakult-40-480g-c6",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/00c1d7c1-c35f-440c-a987-6804f19c7068.jpg",
@@ -17731,8 +17764,8 @@
 [
 "8680",
 "Leite Ferm. Yakult 480g C/6",
-14.99,
 19.99,
+0,
 "7891156001040",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8680/leite-ferm-yakult-480g-c6",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/be6a3ff3-5e12-4cb7-a3dc-706c8626df22.jpg",
@@ -17929,8 +17962,8 @@
 [
 "28319",
 "Leite Po Ninho 350g Int. Insta",
-15.98,
 16.9,
+0,
 "7891000395905",
 "https://www.royalsupermercados.com.br/produtos/detalhe/28319/leite-po-ninho-350g-int-insta",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6fedaaaf-0180-48c9-b6d8-38beeeb7a696.jpg",
@@ -17962,8 +17995,8 @@
 [
 "31385",
 "Leite Po Ninho 350g Integral S",
-15.98,
 16.9,
+0,
 "7891000396599",
 "https://www.royalsupermercados.com.br/produtos/detalhe/31385/leite-po-ninho-350g-integral-s",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/56078ee7-c045-433f-93cf-9159e72004dd.jpg",
@@ -17984,8 +18017,8 @@
 [
 "35989",
 "Leite Ferm. Yakult 480g C/6 Pe",
-14.99,
 19.99,
+0,
 "7891156076246",
 "https://www.royalsupermercados.com.br/produtos/detalhe/35989/leite-ferm-yakult-480g-c6-pe",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/daca7dfb-9c1d-4a4a-ab29-bc1216906ffc.jpg",
@@ -18523,8 +18556,8 @@
 [
 "2054",
 "Creme Cebola Vono 58g",
-7.99,
-12.49,
+11.99,
+0,
 "7891132009626",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2054/creme-cebola-vono-58g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1ecdeba3-7d0b-4860-8783-63d311ecc155.jpg",
@@ -19711,7 +19744,7 @@
 [
 "22878",
 "Sopa Vono 17g Abobora C/ Carne",
-7.99,
+7.49,
 0,
 "7891132110254",
 "https://www.royalsupermercados.com.br/produtos/detalhe/22878/sopa-vono-17g-abobora-c-carne",
@@ -19832,8 +19865,8 @@
 [
 "25907",
 "Papel Manteiga Casa De Mae 30x",
-5.99,
 10.49,
+0,
 "7898701308111",
 "https://www.royalsupermercados.com.br/produtos/detalhe/25907/papel-manteiga-casa-de-mae-30x",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/90d6b2ef-70ea-4b47-b777-33a650f3895b.jpg",
@@ -19931,8 +19964,8 @@
 [
 "301",
 "Queijo Mussarela Pedaço",
-6.59,
 9.18,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/301/queijo-mussarela-pedaco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/02eb5eb0-c449-4d25-a36f-cc3b6307e058.jpg",
@@ -19997,8 +20030,8 @@
 [
 "29110",
 "Queijo Muzzarela Kg Peca",
-32.95,
 45.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/29110/queijo-muzzarela-kg-peca",
 "",
@@ -20030,8 +20063,8 @@
 [
 "68",
 "Queijo Parmesão Faixa Azul 100g",
-20.0,
 23.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/68/queijo-parmesao-faixa-azul-100g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e292ba63-896e-4c31-8e37-044118d09e5c.jpg",
@@ -20063,8 +20096,8 @@
 [
 "193",
 "Queijo Prato 300g",
-13.8,
 20.97,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/193/queijo-prato-300g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/967d6999-cd7b-45e9-9031-13e3faff6534.jpg",
@@ -20283,8 +20316,8 @@
 [
 "7878",
 "Queijo Minas Frescal Montanhês 500g",
-19.95,
 24.45,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7878/queijo-minas-frescal-montanhes-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aa05a279-74f6-4272-92da-04db3bcc76e7.jpg",
@@ -20305,8 +20338,8 @@
 [
 "7898",
 "Queijo Parmesão Faixa Azul Ralado",
-50.0,
 62.48,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7898/queijo-parmesao-faixa-azul-ralado",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c0724dc8-600d-420c-be66-2e3fa0ab5d0c.jpg",
@@ -20316,8 +20349,8 @@
 [
 "7899",
 "Queijo Parmesão Faixa Azul Pedaço",
-50.0,
 59.98,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7899/queijo-parmesao-faixa-azul-pedaco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/df1c9999-44f1-4ec8-a664-f272a56276ec.jpg",
@@ -20435,6 +20468,17 @@
 "Laticínios"
 ],
 [
+"27829",
+"Queijo Gorgonzola Polenghi Kg",
+219.9,
+0,
+"",
+"https://www.royalsupermercados.com.br/produtos/detalhe/27829/queijo-gorgonzola-polenghi-kg",
+"",
+"kg",
+"Laticínios"
+],
+[
 "29047",
 "Queijo Petit Camembert Polengh",
 56.9,
@@ -20448,8 +20492,8 @@
 [
 "29781",
 "Queijo Bola Sao Vicente Kg Ped",
-23.97,
 28.47,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/29781/queijo-bola-sao-vicente-kg-ped",
 "",
@@ -20809,17 +20853,6 @@
 "Laticínios"
 ],
 [
-"6757",
-"H. Bowls Sadia 300g Mac`n Cheese Cheddar e Bac.",
-12.49,
-0,
-"7891515606312",
-"https://www.royalsupermercados.com.br/produtos/detalhe/6757/h-bowls-sadia-300g-macn-cheese-cheddar-e-bac",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bd9098a6-1ae1-436d-a7cf-83d1f85be13b.jpg",
-"",
-"Laticínios"
-],
-[
 "6758",
 "H. Bowls Sadia 300g Mac Cheese Ch. e Calabresa",
 12.49,
@@ -21086,8 +21119,8 @@
 [
 "2252",
 "Iog. Natural Nestle 170g Cen/l",
-6.49,
 6.89,
+0,
 "7891000073001",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2252/iog-natural-nestle-170g-cenl",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/25232736-b700-404c-9a20-8a14bf48c39a.jpg",
@@ -21097,8 +21130,8 @@
 [
 "2253",
 "Iog. Natural Nestle 170g Mel",
-6.49,
 6.89,
+0,
 "7891000072981",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2253/iog-natural-nestle-170g-mel",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5bea6fb3-b8d6-4d45-971c-e663bead9151.jpg",
@@ -21108,8 +21141,8 @@
 [
 "2254",
 "Iog. Natural Nestle 170g",
-6.49,
 6.89,
+0,
 "7891000072967",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2254/iog-natural-nestle-170g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0acfc6c1-e3e7-405d-b060-c506018c1c96.jpg",
@@ -21119,8 +21152,8 @@
 [
 "2255",
 "Iog. Natural Nestle 160g Desna",
-6.49,
 6.89,
+0,
 "7891000073025",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2255/iog-natural-nestle-160g-desna",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c0baa07c-e4b1-4fc0-8b1b-3cce8275d109.jpg",
@@ -21603,8 +21636,8 @@
 [
 "8718",
 "Coalhada Serramar 170g",
-2.49,
 3.49,
+0,
 "7897951610333",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8718/coalhada-serramar-170g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/583d3027-d37b-4292-bfc0-266cd2f0dd67.jpg",
@@ -21647,8 +21680,8 @@
 [
 "8864",
 "Iog. Milk Mix 1000g Morango",
-6.98,
 9.39,
+0,
 "7897951614911",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8864/iog-milk-mix-1000g-morango",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3a84bc57-ce94-4d04-bf81-bef2e66b896f.jpg",
@@ -21658,8 +21691,8 @@
 [
 "8991",
 "Iog. Milk Mix 1000g Vitamina",
-6.98,
 9.39,
+0,
 "7897951614959",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8991/iog-milk-mix-1000g-vitamina",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c16f75ce-6058-4da6-ba63-8ba621d0465d.jpg",
@@ -21680,8 +21713,8 @@
 [
 "8997",
 "Iog. Milk Mix 1000g Coco",
-6.98,
 9.39,
+0,
 "7897951614942",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8997/iog-milk-mix-1000g-coco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c6b86dc9-0ec1-49d8-ac7e-b02adb3e691e.jpg",
@@ -21713,8 +21746,8 @@
 [
 "9073",
 "Iog. Milk Mix 1000g Ameixa",
-6.98,
 9.39,
+0,
 "7897951614980",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9073/iog-milk-mix-1000g-ameixa",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e3716425-662a-4252-9240-b68e6555d898.jpg",
@@ -21746,8 +21779,8 @@
 [
 "9118",
 "Iog. Milk Mix 1000g Frutas Ver",
-6.98,
 9.39,
+0,
 "7897951614935",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9118/iog-milk-mix-1000g-frutas-ver",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/be84b454-9990-4d05-a9c2-789b28303b1c.jpg",
@@ -21922,8 +21955,8 @@
 [
 "690",
 "Requeijao Vigor 200g Tradicion",
-8.99,
 11.79,
+0,
 "7891999144485",
 "https://www.royalsupermercados.com.br/produtos/detalhe/690/requeijao-vigor-200g-tradicion",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3cb13f17-b17d-4845-a75e-2b97630d4b57.jpg",
@@ -22032,8 +22065,8 @@
 [
 "146",
 "Ovos De Codorna Conserva 300g",
-49.9,
 59.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/146/ovos-de-codorna-conserva-300g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5e18b872-5ec9-4ab2-ada3-f333b9120a62.jpg",
@@ -22087,8 +22120,8 @@
 [
 "19295",
 "Ovos Bco Extra Pvc C/20",
-12.98,
 14.98,
+0,
 "7898960827132",
 "https://www.royalsupermercados.com.br/produtos/detalhe/19295/ovos-bco-extra-pvc-c20",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/28a69cbf-7d3e-4e0e-9663-11f6b3f94423.jpg",
@@ -22131,8 +22164,8 @@
 [
 "26505",
 "Massa C/ovos Renata 500g Pena",
-5.49,
 6.29,
+0,
 "7896022200213",
 "https://www.royalsupermercados.com.br/produtos/detalhe/26505/massa-covos-renata-500g-pena",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9a399b3f-10cd-4e41-a3d3-0059f06ecdc7.jpg",
@@ -22140,21 +22173,10 @@
 "Laticínios"
 ],
 [
-"26513",
-"Massa Lasanha Renata C/ovos 50",
-10.39,
-0,
-"7896022200121",
-"https://www.royalsupermercados.com.br/produtos/detalhe/26513/massa-lasanha-renata-covos-50",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/35601993-bee8-40cc-a7f1-e0208a31510d.jpg",
-"",
-"Laticínios"
-],
-[
 "27000",
 "Massa C/ovos Renata 500g Padre",
-5.49,
 6.29,
+0,
 "7896022200152",
 "https://www.royalsupermercados.com.br/produtos/detalhe/27000/massa-covos-renata-500g-padre",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3c3fc05f-f0c2-4c5c-b44d-3c7f1972f610.jpg",
@@ -22164,8 +22186,8 @@
 [
 "27659",
 "Massa C/ovos Renata 500g Pena",
-6.89,
 7.99,
+0,
 "7896022203702",
 "https://www.royalsupermercados.com.br/produtos/detalhe/27659/massa-covos-renata-500g-pena",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6d078f56-0267-412a-a35d-032134251062.jpg",
@@ -22206,6 +22228,17 @@
 "Açougue"
 ],
 [
+"7490",
+"Carne Moida Bovina Chuletao 50",
+13.49,
+0,
+"7898908236019",
+"https://www.royalsupermercados.com.br/produtos/detalhe/7490/carne-moida-bovina-chuletao-50",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/26bb4540-915f-4c88-8c4b-1946da7805ce.jpg",
+"",
+"Açougue"
+],
+[
 "7491",
 "Carne Moida Frango Chuletao 50",
 10.9,
@@ -22214,6 +22247,17 @@
 "https://www.royalsupermercados.com.br/produtos/detalhe/7491/carne-moida-frango-chuletao-50",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a5ff9759-2eef-4d82-9b6e-dd303158c38a.jpg",
 "",
+"Açougue"
+],
+[
+"320",
+"Carne Sui. Picanha Sulita Kg G",
+42.9,
+0,
+"",
+"https://www.royalsupermercados.com.br/produtos/detalhe/320/carne-sui-picanha-sulita-kg-g",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a5a7a8b4-8ab8-4eb5-86e9-858c4ea36601.jpg",
+"kg",
 "Açougue"
 ],
 [
@@ -22263,8 +22307,8 @@
 [
 "435",
 "Carne Bov. Coracao Alcatra Maturatta Kg",
-62.9,
 68.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/435/carne-bov-coracao-alcatra-maturatta-kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d7e1c1cb-e330-4567-a3f7-01e01ad42f59.jpg",
@@ -22362,8 +22406,8 @@
 [
 "10034",
 "Carne Sui. Lombo Kg Congelado",
-22.9,
 26.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/10034/carne-sui-lombo-kg-congelado",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5286a9aa-6b57-4d48-8ddf-942b360b32ce.jpg",
@@ -22462,7 +22506,7 @@
 "20347",
 "Carne Bov. Contrafilé Poc. Kg Perdigão",
 53.9,
-63.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/20347/carne-bov-contrafile-poc-kg-perdigao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d922ed20-60ed-4d9e-9aae-5e5f40593b4a.jpg",
@@ -22505,8 +22549,8 @@
 [
 "21706",
 "Carne Sui. Pernil C/osso E S/p",
-14.9,
 19.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/21706/carne-sui-pernil-cosso-e-sp",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/57422124-47b1-4046-8bdd-b9ec206e51a7.jpg",
@@ -22637,8 +22681,8 @@
 [
 "448",
 "Contrafilé Maturatta Peça 1.5kg",
-97.47,
 104.85,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/448/contrafile-maturatta-peca-15kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fc68757c-9fe2-49ad-baab-f0125dd5a270.jpg",
@@ -22671,7 +22715,7 @@
 "11129",
 "Pernil c/ Toucinho kg",
 6.95,
-7.45,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/11129/pernil-c-toucinho-kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/eacb659f-5834-488b-98a8-7c186e427551.jpg",
@@ -22725,8 +22769,8 @@
 [
 "17686",
 "Fígado Bovino Resfriado 500g",
-8.99,
 9.45,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/17686/figado-bovino-resfriado-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/42e309c6-0765-42f8-85f6-101971a62a82.jpg",
@@ -22747,8 +22791,8 @@
 [
 "17882",
 "Carré Congelado 1kg",
-13.89,
 18.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/17882/carre-congelado-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/febb206c-6556-41c9-850f-d5581976c469.jpg",
@@ -22901,8 +22945,8 @@
 [
 "8835",
 "Frango Passarinho Seara 1kg Iq",
-11.98,
 17.9,
+0,
 "7894904769889",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8835/frango-passarinho-seara-1kg-iq",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8962d04e-3e79-49db-b667-61ed1bfb9832.jpg",
@@ -22912,8 +22956,8 @@
 [
 "11241",
 "Frango Resfriado Fazenda Antas",
-21.8,
 27.8,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/11241/frango-resfriado-fazenda-antas",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b5c27922-4bcc-4b3b-b3de-b82b46109cac.jpg",
@@ -22950,6 +22994,17 @@
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7805/frango-defumado-seara-gourmet",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9aeb6326-5f35-493c-b20f-e42e3a25e2d7.jpg",
+"kg",
+"Açougue"
+],
+[
+"7880",
+"Frango Coxa Sobrecoxa Kg Inter",
+300.0,
+0,
+"",
+"https://www.royalsupermercados.com.br/produtos/detalhe/7880/frango-coxa-sobrecoxa-kg-inter",
+"",
 "kg",
 "Açougue"
 ],
@@ -23011,8 +23066,8 @@
 [
 "201",
 "Fígado De Frango Pacote 1kg",
-5.99,
 7.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/201/figado-de-frango-pacote-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cdc93673-1437-4a43-aa16-02024f619187.jpg",
@@ -23022,8 +23077,8 @@
 [
 "202",
 "Peito De Frango Envelopado 1kg",
-12.99,
 16.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/202/peito-de-frango-envelopado-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/193cf06b-903e-4f30-90dd-f15178e7eae3.jpg",
@@ -23033,8 +23088,8 @@
 [
 "241",
 "Drumete De Frango Envelopado 1.5kg",
-17.85,
 26.85,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/241/drumete-de-frango-envelopado-15kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5ee73293-4511-46e7-bcf0-f39f65d26ebe.jpg",
@@ -23044,8 +23099,8 @@
 [
 "352",
 "Miudo Frango Sambiquira Kg Env",
-5.99,
 8.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/352/miudo-frango-sambiquira-kg-env",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d4ebca1a-e331-4e6e-8dbe-01364c0da286.jpg",
@@ -23055,8 +23110,8 @@
 [
 "365",
 "Filé De Peito De Frango Envelopado 1kg",
-15.9,
 22.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/365/file-de-peito-de-frango-envelopado-1kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/279cf08a-d8af-45df-bc2f-50cea743271b.jpg",
@@ -23132,8 +23187,8 @@
 [
 "2267",
 "Coxa Frango Seara 1kg Iqf",
-11.9,
 14.29,
+0,
 "7894904197729",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2267/coxa-frango-seara-1kg-iqf",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9b958770-93da-4228-a96d-2030a88af34e.jpg",
@@ -23165,8 +23220,8 @@
 [
 "7746",
 "Moela De Frango Pacote 500g",
-5.95,
 7.45,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7746/moela-de-frango-pacote-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2c25ae66-73f7-41c4-b8b4-f688b95b878e.jpg",
@@ -23352,8 +23407,8 @@
 [
 "2880",
 "Sobrecoxa Seara 1kg Iqf",
-12.98,
 16.59,
+0,
 "7894904197712",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2880/sobrecoxa-seara-1kg-iqf",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f0931e01-ee90-4ca1-8066-3fb4ace6c19b.jpg",
@@ -23383,10 +23438,21 @@
 "Açougue"
 ],
 [
+"3166",
+"Meio Asa Sadia 1kg Iqf",
+38.9,
+0,
+"7893000488953",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3166/meio-asa-sadia-1kg-iqf",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e03b5be9-c8c1-49c2-abdb-57d46d8dc31f.jpg",
+"",
+"Açougue"
+],
+[
 "7598",
 "Filezinho Peito Cvale 1kg Zip/",
-16.97,
 22.9,
+0,
 "7896295388496",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7598/filezinho-peito-cvale-1kg-zip",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fccd64ff-a571-49fc-8acc-32735437bc2f.jpg",
@@ -23506,8 +23572,8 @@
 [
 "29354",
 "Pizza Perdigao 460g Frango Com",
-19.99,
 21.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/29354/pizza-perdigao-460g-frango-com",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a4ba3f3f-fa67-40cb-a85c-921bcbd28b3a.jpg",
@@ -23748,8 +23814,8 @@
 [
 "402",
 "Linguiça Calabresa Perdigão",
-21.9,
 26.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/402/linguica-calabresa-perdigao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/939d959d-d6dd-4328-b628-dea5160a123e.jpg",
@@ -23792,8 +23858,8 @@
 [
 "65",
 "Linguiça Calabresa Seara 500g",
-19.98,
 29.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/65/linguica-calabresa-seara-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ad67e856-cc90-4f16-bf47-7522693f286f.jpg",
@@ -23913,8 +23979,8 @@
 [
 "24267",
 "Jerked Suino Seara 400g",
-13.99,
 20.49,
+0,
 "7894904272396",
 "https://www.royalsupermercados.com.br/produtos/detalhe/24267/jerked-suino-seara-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/447a1e0d-9a6c-4cd9-83d3-74fb70a543a0.jpg",
@@ -24001,8 +24067,8 @@
 [
 "332",
 "Ling. Calabresa Seara 2,5kg pacote",
-49.95,
 64.75,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/332/ling-calabresa-seara-25kg-pacote",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2012bbaf-7011-4144-832c-007069fb7f23.jpg",
@@ -24076,17 +24142,6 @@
 "Açougue"
 ],
 [
-"3622",
-"Catchup Heinz 397g Bacon E Ceb",
-12.98,
-18.79,
-"7896102000368",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3622/catchup-heinz-397g-bacon-e-ceb",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1ec7a9c2-1376-4164-a84f-f53027d40e07.jpg",
-"",
-"Açougue"
-],
-[
 "7150",
 "Pasta Alho Supra 500g Bacon",
 15.69,
@@ -24111,8 +24166,8 @@
 [
 "31968",
 "Farofa Bom Gosto 300g Bacon",
-10.9,
 15.49,
+0,
 "7898061682593",
 "https://www.royalsupermercados.com.br/produtos/detalhe/31968/farofa-bom-gosto-300g-bacon",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/28d3195b-9405-42f6-a5c0-1c1554d1713c.jpg",
@@ -24122,7 +24177,7 @@
 [
 "34787",
 "Farofa Granfino 250g Bacon",
-10.29,
+9.99,
 0,
 "7896016509841",
 "https://www.royalsupermercados.com.br/produtos/detalhe/34787/farofa-granfino-250g-bacon",
@@ -24496,8 +24551,8 @@
 [
 "7306",
 "Empanado Seara 100g",
-1.99,
 2.49,
+0,
 "7894904928507",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7306/empanado-seara-100g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e67f5702-bc9a-49d1-ae22-b2c4c4d0daa3.jpg",
@@ -24540,8 +24595,8 @@
 [
 "1549",
 "Big Chicken Perdigao 1kg Tradi",
-34.09,
 38.99,
+0,
 "7891515915360",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1549/big-chicken-perdigao-1kg-tradi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f466ca75-f3a4-4e68-a9ac-9398ad84fb7e.jpg",
@@ -24551,8 +24606,8 @@
 [
 "1550",
 "Big Chicken Perdigao 1kg Queij",
-34.09,
 38.99,
+0,
 "7891515886714",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1550/big-chicken-perdigao-1kg-queij",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5ddb7298-0304-41f1-918c-1819b12fb2c8.jpg",
@@ -24573,8 +24628,8 @@
 [
 "4135",
 "Mini Chicken Perdigao 1kg Trad",
-17.98,
 27.9,
+0,
 "7891515544041",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4135/mini-chicken-perdigao-1kg-trad",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b8514731-a8e3-4453-8bb2-2a8b92c6a9a8.jpg",
@@ -24650,8 +24705,8 @@
 [
 "3548",
 "File Tilapia Buonapesca 500g",
-29.9,
 35.9,
+0,
 "7896601110445",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3548/file-tilapia-buonapesca-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8c8c819f-7473-4d7b-ad76-15b547583e9d.jpg",
@@ -24672,8 +24727,8 @@
 [
 "7767",
 "File Tilapia Copacol 600g Iqf",
-32.9,
 39.9,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7767/file-tilapia-copacol-600g-iqf",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9b390189-f445-4390-b779-01cd57182a10.jpg",
@@ -24716,8 +24771,8 @@
 [
 "4636",
 "File Merluza Buonapesca 500g",
-27.9,
 32.9,
+0,
 "7896601110575",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4636/file-merluza-buonapesca-500g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0e109c12-848d-4bf3-84b3-11379d15193a.jpg",
@@ -24815,8 +24870,8 @@
 [
 "1576",
 "File Panga Buonapesca 800g",
-29.9,
 33.9,
+0,
 "7896601101771",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1576/file-panga-buonapesca-800g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ff546f63-c0b8-11e7-a6aa-063e6e4e9f3a.jpg",
@@ -24914,8 +24969,8 @@
 [
 "14452",
 "Batata Lavada",
-3.0,
 4.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/14452/batata-lavada",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e5e8b938-07ed-4bdb-b2ae-4d58fb458cc5.jpg",
@@ -24947,8 +25002,8 @@
 [
 "19247",
 "Batata Doce 700g",
-2.79,
 4.89,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/19247/batata-doce-700g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a3b20369-f626-4236-a274-5d761cea1440.jpg",
@@ -25134,8 +25189,8 @@
 [
 "33403",
 "Batata Cong. Bobs 1,05kg",
-19.98,
 29.9,
+0,
 "7898623593442",
 "https://www.royalsupermercados.com.br/produtos/detalhe/33403/batata-cong-bobs-105kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8edce8ed-94dd-464e-a31f-51100485a595.jpg",
@@ -25255,8 +25310,8 @@
 [
 "1055",
 "Doce Abacaxi Schramm 400g",
-19.9,
 24.9,
+0,
 "7896536500199",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1055/doce-abacaxi-schramm-400g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/54b9e193-f95b-4e5c-9fb8-3901b523bbb9.jpg",
@@ -25310,8 +25365,8 @@
 [
 "2629",
 "Doce Abacaxi Schramm 400g Zero",
-19.9,
 32.9,
+0,
 "7896536500380",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2629/doce-abacaxi-schramm-400g-zero",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bc1bfab5-55ad-44ec-83e5-23f66af21613.jpg",
@@ -25893,7 +25948,7 @@
 [
 "553",
 "Polvilho Granfino 500g Doce",
-9.49,
+8.99,
 0,
 "7896016500275",
 "https://www.royalsupermercados.com.br/produtos/detalhe/553/polvilho-granfino-500g-doce",
@@ -25904,8 +25959,8 @@
 [
 "2167",
 "Capsula Tres 61g Cha Erva Doce",
-15.99,
 20.9,
+0,
 "7896005805053",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2167/capsula-tres-61g-cha-erva-doce",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b5280495-c0b2-11e7-a6aa-063e6e4e9f3a.jpg",
@@ -25948,8 +26003,8 @@
 [
 "4705",
 "Refresco Mid 20g Laranja Doce",
-0.99,
 1.79,
+0,
 "7891132083084",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4705/refresco-mid-20g-laranja-doce",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/4e03cd9f-a31a-4012-8036-dd08667bfc42.jpg",
@@ -25992,7 +26047,7 @@
 [
 "7426",
 "Cond. M.sabor 35g Paprica Doce",
-20.99,
+19.99,
 0,
 "7896269300387",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7426/cond-msabor-35g-paprica-doce",
@@ -26091,8 +26146,8 @@
 [
 "14142",
 "Aipim 1.4kg",
-5.59,
 9.79,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/14142/aipim-14kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b0042fb6-d674-40aa-af26-8a94b652177d.jpg",
@@ -26157,8 +26212,8 @@
 [
 "11311",
 "Alho kg",
-12.99,
 22.98,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/11311/alho-kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3b61814f-9565-4d36-a3c9-b0004cf6412c.jpg",
@@ -26201,8 +26256,8 @@
 [
 "36194",
 "Temp/transforma Sazon 16g Alho",
-3.99,
-6.19,
+4.99,
+0,
 "7891132165834",
 "https://www.royalsupermercados.com.br/produtos/detalhe/36194/temptransforma-sazon-16g-alho",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f51690d9-8ea6-47d3-9361-42abf13ab4d3.jpg",
@@ -26212,8 +26267,8 @@
 [
 "21966",
 "Cenoura",
-5.99,
 9.98,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/21966/cenoura",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/22d6c113-2661-4c83-9063-1408a6ec385b.jpg",
@@ -26289,8 +26344,8 @@
 [
 "17488",
 "Chuchu 750g",
-2.99,
 3.74,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/17488/chuchu-750g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dbf2d71d-4160-429e-9603-a636e12102ce.jpg",
@@ -26344,8 +26399,8 @@
 [
 "21212",
 "Banana Prata",
-5.99,
 9.98,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/21212/banana-prata",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c5996dbb-5462-4b8b-a4cd-0317850318d0.jpg",
@@ -26355,8 +26410,8 @@
 [
 "9984",
 "Banana D`água",
-2.99,
 9.98,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9984/banana-dagua",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/149f5d77-63dc-4f80-b5f5-7f75fe1cbcfd.jpg",
@@ -26399,8 +26454,8 @@
 [
 "14098",
 "Laranja Pera",
-3.99,
 4.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/14098/laranja-pera",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6421ef29-55c3-485f-b91d-4d46d49fd5d9.jpg",
@@ -26443,8 +26498,8 @@
 [
 "6663",
 "Refresco Trink 15g Laranja",
-0.79,
 1.79,
+0,
 "7896004008660",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6663/refresco-trink-15g-laranja",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b16d8e51-9970-4dd4-b310-ae215bba7e98.jpg",
@@ -26465,8 +26520,8 @@
 [
 "7223",
 "Refresco Frisco 18g Laranja",
-0.89,
 1.49,
+0,
 "7896045112081",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7223/refresco-frisco-18g-laranja",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0cbf51d6-985a-4015-99cc-7f3099a1bdec.jpg",
@@ -26476,8 +26531,8 @@
 [
 "7228",
 "Refresco Frisco 18g Laranja Ac",
-0.89,
 1.49,
+0,
 "7896045112425",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7228/refresco-frisco-18g-laranja-ac",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/30bddf11-e44d-4b21-b6d5-bcadcbf0b6ad.jpg",
@@ -26650,17 +26705,6 @@
 "Hortifruti"
 ],
 [
-"1011",
-"Refr. Fanta Laranja 1,5l",
-7.99,
-0,
-"7894900031805",
-"https://www.royalsupermercados.com.br/produtos/detalhe/1011/refr-fanta-laranja-15l",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8dfb7def-a66c-4ea1-a94f-51d90b29cb3c.jpg",
-"",
-"Hortifruti"
-],
-[
 "1710",
 "Refresco Clight 8g Laranja",
 2.99,
@@ -26683,13 +26727,13 @@
 "Hortifruti"
 ],
 [
-"2950",
-"Suco Ppb Dafruta 1l Laranja",
-5.99,
+"1011",
+"Refr. Fanta Laranja 1,5l",
+7.99,
 0,
-"7896005403518",
-"https://www.royalsupermercados.com.br/produtos/detalhe/2950/suco-ppb-dafruta-1l-laranja",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/505fc5b4-2912-4ae1-927a-88211d697ef1.jpg",
+"7894900031805",
+"https://www.royalsupermercados.com.br/produtos/detalhe/1011/refr-fanta-laranja-15l",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8dfb7def-a66c-4ea1-a94f-51d90b29cb3c.jpg",
 "",
 "Hortifruti"
 ],
@@ -26705,13 +26749,24 @@
 "Hortifruti"
 ],
 [
-"5903",
-"Refresco Tang 18g Laranja",
+"3227",
+"Suco Ppb Dafruta 200ml Laranja",
 2.39,
 0,
-"7622210571601",
-"https://www.royalsupermercados.com.br/produtos/detalhe/5903/refresco-tang-18g-laranja",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d47138f3-7190-4635-9e99-eef76a9496e6.jpg",
+"7896005403532",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3227/suco-ppb-dafruta-200ml-laranja",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/23b7f879-a42e-4ac9-982d-88279528db73.jpg",
+"",
+"Hortifruti"
+],
+[
+"4537",
+"Refresco Mid 20g Laranja",
+1.79,
+0,
+"7891132082322",
+"https://www.royalsupermercados.com.br/produtos/detalhe/4537/refresco-mid-20g-laranja",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3a14d52b-078c-4066-886d-7f464e40138b.jpg",
 "",
 "Hortifruti"
 ],
@@ -26727,24 +26782,13 @@
 "Hortifruti"
 ],
 [
-"4537",
-"Refresco Mid 20g Laranja",
-0.99,
-1.79,
-"7891132082322",
-"https://www.royalsupermercados.com.br/produtos/detalhe/4537/refresco-mid-20g-laranja",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3a14d52b-078c-4066-886d-7f464e40138b.jpg",
-"",
-"Hortifruti"
-],
-[
-"3227",
-"Suco Ppb Dafruta 200ml Laranja",
+"5903",
+"Refresco Tang 18g Laranja",
 2.39,
 0,
-"7896005403532",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3227/suco-ppb-dafruta-200ml-laranja",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/23b7f879-a42e-4ac9-982d-88279528db73.jpg",
+"7622210571601",
+"https://www.royalsupermercados.com.br/produtos/detalhe/5903/refresco-tang-18g-laranja",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d47138f3-7190-4635-9e99-eef76a9496e6.jpg",
 "",
 "Hortifruti"
 ],
@@ -26762,8 +26806,8 @@
 [
 "13531",
 "Maçã Gala Princesinha 600g",
-4.79,
 7.79,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/13531/maca-gala-princesinha-600g",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6ea04b2c-e8e2-4466-a525-91c9bc595c42.jpg",
@@ -26872,8 +26916,8 @@
 [
 "30394",
 "Deterg. Barra 500ml Maca",
-1.89,
 2.45,
+0,
 "7897510301023",
 "https://www.royalsupermercados.com.br/produtos/detalhe/30394/deterg-barra-500ml-maca",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a7c0c601-08f1-4af4-8dda-ecec620f1656.jpg",
@@ -26905,8 +26949,8 @@
 [
 "32096",
 "Deterg. Ype 500ml Maca",
-2.39,
 2.99,
+0,
 "7896098900215",
 "https://www.royalsupermercados.com.br/produtos/detalhe/32096/deterg-ype-500ml-maca",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/7c38eb87-7a35-49a1-9516-96b9fe6cf81a.jpg",
@@ -26938,8 +26982,8 @@
 [
 "9936",
 "Limão Hfg",
-1.2,
 2.1,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9936/limao-hfg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d3b7512b-5d2c-4636-aad8-03dc9c110318.jpg",
@@ -26982,8 +27026,8 @@
 [
 "5563",
 "Bisc. Wafer Piraque 100g Limao",
-2.59,
 3.99,
+0,
 "7896024760678",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5563/bisc-wafer-piraque-100g-limao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/81a54191-ca07-4b3a-844c-8b7dcb9663be.jpg",
@@ -27026,8 +27070,8 @@
 [
 "6665",
 "Refresco Trink 15g Limao",
-0.79,
 1.79,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6665/refresco-trink-15g-limao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a109e1a2-8198-4552-8ba4-fab703ddd7ec.jpg",
@@ -27048,8 +27092,8 @@
 [
 "7224",
 "Refresco Frisco 18g Limao",
-0.89,
 1.49,
+0,
 "7896045112128",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7224/refresco-frisco-18g-limao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0a6fded0-8fa9-4bf8-8f19-9408ffb246eb.jpg",
@@ -27103,8 +27147,8 @@
 [
 "8662",
 "Repositor Powerade 500ml Limao",
-3.79,
 5.49,
+0,
 "7896300500004",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8662/repositor-powerade-500ml-limao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8b29514d-2567-4477-a1ad-69ef6fa97283.jpg",
@@ -27114,8 +27158,8 @@
 [
 "8910",
 "Ice Cabare 275ml Limao Long Ne",
-4.99,
 11.99,
+0,
 "7898377661848",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8910/ice-cabare-275ml-limao-long-ne",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c9f48af5-e807-4e72-9af4-330c11c2dca3.jpg",
@@ -27213,8 +27257,8 @@
 [
 "2827",
 "Deterg. Ype 500ml Capim Limao",
-2.39,
 2.99,
+0,
 "7896098902042",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2827/deterg-ype-500ml-capim-limao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6d2dfca9-45b7-45d0-8292-c5ca775adb2e.jpg",
@@ -27290,8 +27334,8 @@
 [
 "4460",
 "Bisc. Rech. Piraque 160g Limao",
-3.39,
 4.39,
+0,
 "7896024760371",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4460/bisc-rech-piraque-160g-limao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8921b042-3603-47f5-b190-dd3bd43fecd2.jpg",
@@ -27301,8 +27345,8 @@
 [
 "4493",
 "Limp. M.uso Uau 500ml Limao Siciliano",
-3.89,
 4.89,
+0,
 "7891242211537",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4493/limp-muso-uau-500ml-limao-siciliano",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f2cb5e49-1e9b-442c-af63-fa71a9accec7.jpg",
@@ -27312,8 +27356,8 @@
 [
 "4538",
 "Refresco Mid 20g Limao",
-0.99,
 1.79,
+0,
 "7891132082223",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4538/refresco-mid-20g-limao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5191de38-efc4-4364-a65f-397b4768eebc.jpg",
@@ -27367,8 +27411,8 @@
 [
 "21631",
 "Mamão Formosa 1.5kg",
-7.99,
 12.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/21631/mamao-formosa-15kg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b93ea8a8-ecbd-46cf-bd19-45706f7b7336.jpg",
@@ -27389,8 +27433,8 @@
 [
 "17544",
 "Abacaxi Und Hfg",
-5.99,
 9.98,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/17544/abacaxi-und-hfg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1e0f1023-7008-440b-bcbe-60ecb76cdb54.jpg",
@@ -27433,8 +27477,8 @@
 [
 "7227",
 "Refresco Frisco 18g Abacaxi",
-0.89,
 1.49,
+0,
 "7896045112098",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7227/refresco-frisco-18g-abacaxi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/910a847b-9164-4da8-9376-6f5f6b333207.jpg",
@@ -27444,8 +27488,8 @@
 [
 "6669",
 "Refresco Trink 15g Abacaxi",
-0.79,
 1.79,
+0,
 "7896004008844",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6669/refresco-trink-15g-abacaxi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1801855e-440c-403c-84b0-504b82f4ff45.jpg",
@@ -27466,8 +27510,8 @@
 [
 "4535",
 "Refresco Mid 20g Abacaxi",
-0.99,
 1.79,
+0,
 "7891132082407",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4535/refresco-mid-20g-abacaxi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f6b30569-1de6-4ca7-8778-86b4637af7ee.jpg",
@@ -27576,7 +27620,7 @@
 [
 "9903",
 "Uva Vitoria 500g Bdj S/ Caroco",
-11.98,
+14.98,
 0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9903/uva-vitoria-500g-bdj-s-caroco",
@@ -27895,8 +27939,8 @@
 [
 "2440",
 "Repositor Powerade 500ml Uva",
-3.79,
 5.49,
+0,
 "7894900501001",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2440/repositor-powerade-500ml-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a54fc813-277b-429b-8f5a-fa7d7cd5dfc1.jpg",
@@ -27917,8 +27961,8 @@
 [
 "4541",
 "Refresco Mid 20g Uva",
-0.99,
 1.79,
+0,
 "7891132082346",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4541/refresco-mid-20g-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f28f9b1d-2417-4f9c-9261-7f79527bd677.jpg",
@@ -27928,8 +27972,8 @@
 [
 "3112",
 "Suco Integral Aurora 1.5l Uva",
-23.98,
 24.99,
+0,
 "7891141019838",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3112/suco-integral-aurora-15l-uva",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1155654a-2a35-4e62-ae89-5939b8131de8.jpg",
@@ -28071,8 +28115,8 @@
 [
 "7508",
 "Refr. Coca-cola 2l",
-11.99,
 12.79,
+0,
 "7894900027013",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7508/refr-cocacola-2l",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8415283a-b6e8-4893-b1a4-9944befd66fc.jpg",
@@ -28115,8 +28159,8 @@
 [
 "4787",
 "Refr. Guarana Antarctica 200ml",
-0.99,
 1.99,
+0,
 "7891991014908",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4787/refr-guarana-antarctica-200ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/402e445d-6451-4858-877b-325d0ff2e33b.jpg",
@@ -28126,8 +28170,8 @@
 [
 "4073",
 "Refr. Coca-cola 3l Original",
-15.98,
 17.69,
+0,
 "7894900027037",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4073/refr-cocacola-3l-original",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0977e56a-6505-4859-bd41-f5b17a3b181b.jpg",
@@ -28632,8 +28676,8 @@
 [
 "753",
 "Cerv. Antarctica 473ml Lt",
-4.49,
 4.89,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/753/cerv-antarctica-473ml-lt",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ea89a74d-5092-40a9-8f24-2810aab9106c.jpg",
@@ -28720,8 +28764,8 @@
 [
 "1993",
 "Cerv. Heineken 330ml Long Neck",
-6.49,
 6.99,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1993/cerv-heineken-330ml-long-neck",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/af58deb9-beea-4ed1-9802-7d8fee7fe12e.jpg",
@@ -28731,8 +28775,8 @@
 [
 "2204",
 "Cerv. Amstel 473ml Lt",
-4.49,
 5.49,
+0,
 "7896045505340",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2204/cerv-amstel-473ml-lt",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ee57581c-7f31-4936-b137-405219528802.jpg",
@@ -28742,8 +28786,8 @@
 [
 "2245",
 "Cerv. Brahma 473ml",
-4.69,
 4.99,
+0,
 "7891149102303",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2245/cerv-brahma-473ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3f11f166-22ea-4958-ae49-ecaeb6088eb8.jpg",
@@ -28753,8 +28797,8 @@
 [
 "2379",
 "Cerv. Eisenbahn 355ml Ln Pilse",
-3.99,
 6.89,
+0,
 "7898367980010",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2379/cerv-eisenbahn-355ml-ln-pilse",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/38253ccf-8bd1-4ce7-9586-ec74839a35ea.jpg",
@@ -28885,8 +28929,8 @@
 [
 "3984",
 "Cerv. Corona Extra 330ml Long",
-6.99,
 7.99,
+0,
 "7891149108718",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3984/cerv-corona-extra-330ml-long",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c09e21da-feb5-4fdc-aa7f-4565dc2e3d41.jpg",
@@ -28907,8 +28951,8 @@
 [
 "4369",
 "Cerv. Heineken 330ml Zero",
-4.99,
 6.99,
+0,
 "7896045506347",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4369/cerv-heineken-330ml-zero",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ba926d8c-d10d-45f4-92b0-c87f954810b0.jpg",
@@ -28929,8 +28973,8 @@
 [
 "4512",
 "Cerv. Eisenbahn 473ml Lt",
-3.98,
 5.49,
+0,
 "7898367983356",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4512/cerv-eisenbahn-473ml-lt",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fd951913-b696-4d81-b9ec-8da1b7b12bd9.jpg",
@@ -28940,8 +28984,8 @@
 [
 "4702",
 "Cerv. Heineken 473ml",
-5.59,
 7.29,
+0,
 "7896045506248",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4702/cerv-heineken-473ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b8f5ec31-6b8b-4b64-b390-ce175bae3743.jpg",
@@ -28973,8 +29017,8 @@
 [
 "5110",
 "Cerv. Itaipava 550ml Latao",
-3.99,
 4.59,
+0,
 "7897395040727",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5110/cerv-itaipava-550ml-latao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/04bbfea3-f8dc-4bf6-a56e-f89786674692.jpg",
@@ -28984,8 +29028,8 @@
 [
 "5265",
 "Cerv. Petra 473ml Puro Malte L",
-3.79,
 4.29,
+0,
 "7897395099695",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5265/cerv-petra-473ml-puro-malte-l",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ae4cfb32-bc70-4919-b12c-f93dc5b9c2f4.jpg",
@@ -29039,8 +29083,8 @@
 [
 "6074",
 "Cerv. Antarctica 473ml Origina",
-5.49,
 5.99,
+0,
 "7891991303521",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6074/cerv-antarctica-473ml-origina",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b0cc36ad-3aa9-4136-9907-42be6c6c6dc0.jpg",
@@ -29116,8 +29160,8 @@
 [
 "6970",
 "Cerv. Corona 330ml Cero Sunbr",
-6.99,
 7.99,
+0,
 "7891991305679",
 "https://www.royalsupermercados.com.br/produtos/detalhe/6970/cerv-corona-330ml-cero-sunbr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/52b1292a-2b1d-4bac-8d34-b5fb863e6d35.jpg",
@@ -29248,8 +29292,8 @@
 [
 "8206",
 "Cerv. Eisenbahn 355ml Ln",
-3.99,
 7.19,
+0,
 "7898367984254",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8206/cerv-eisenbahn-355ml-ln",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/21fb93f7-7e5d-4c85-852c-89810b8ec274.jpg",
@@ -29270,8 +29314,8 @@
 [
 "8492",
 "Cerv. Eisenbahn 355ml Ln Weize",
-3.99,
 7.19,
+0,
 "7898367980829",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8492/cerv-eisenbahn-355ml-ln-weize",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e8c457c1-fe9b-4014-807e-27c536701cb8.jpg",
@@ -29281,8 +29325,8 @@
 [
 "8494",
 "Cerv. Brahma 350ml Lt Zero",
-2.99,
 4.09,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8494/cerv-brahma-350ml-lt-zero",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cb7043e6-4adb-4338-abd4-5e319e4de521.jpg",
@@ -29292,8 +29336,8 @@
 [
 "8738",
 "Cerv. Therezopolis 473ml Gold",
-3.99,
 5.49,
+0,
 "7896371000021",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8738/cerv-therezopolis-473ml-gold",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fc609c2f-701a-48d3-af1d-79900cf479c3.jpg",
@@ -29314,8 +29358,8 @@
 [
 "8804",
 "Cerv. Eisenbahn 355ml Ln Unfil",
-3.99,
 6.89,
+0,
 "7898367984346",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8804/cerv-eisenbahn-355ml-ln-unfil",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ccc67c9e-3c09-41bf-bc0f-e1bcd31e6b82.jpg",
@@ -29336,8 +29380,8 @@
 [
 "8877",
 "Cerv. Michelob Ultra 330ml Lon",
-5.99,
 6.19,
+0,
 "7891991299619",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8877/cerv-michelob-ultra-330ml-lon",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a150a973-2554-466e-9705-9131e95a1d85.jpg",
@@ -29380,8 +29424,8 @@
 [
 "9067",
 "Cerv. Skol 550ml Pilsen Lt",
-4.89,
 5.19,
+0,
 "7891149104123",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9067/cerv-skol-550ml-pilsen-lt",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a9652ad3-be47-4447-a91c-c93b4ece667a.jpg",
@@ -30447,8 +30491,8 @@
 [
 "1999",
 "Agua Sanit. Ype 2l",
-9.99,
 10.55,
+0,
 "7896098904688",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1999/agua-sanit-ype-2l",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aa8a260e-a163-4fb5-890c-ad19ac517966.jpg",
@@ -30458,8 +30502,8 @@
 [
 "5367",
 "Agua Sanit. Ype 5l",
-19.98,
 23.55,
+0,
 "7896098904664",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5367/agua-sanit-ype-5l",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/75b2f603-8363-45b9-b69a-66add30a8cf1.jpg",
@@ -31030,8 +31074,8 @@
 [
 "3905",
 "Lava Roupa Surf 1,6kg Flor De",
-16.99,
 19.98,
+0,
 "7891150106833",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3905/lava-roupa-surf-16kg-flor-de",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6faa4e87-16fc-4ac7-8717-2e9e1fb75bbb.jpg",
@@ -31052,8 +31096,8 @@
 [
 "4255",
 "Lava Roupa Surf 1,6kg Coco",
-16.99,
 19.98,
+0,
 "7891150106840",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4255/lava-roupa-surf-16kg-coco",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e3de1d31-423c-4b8b-bd73-8fb856af5f7b.jpg",
@@ -31217,8 +31261,8 @@
 [
 "8161",
 "Lava Roupa Liq. Omo 3l Lav. Pe",
-47.99,
 49.98,
+0,
 "7891150107465",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8161/lava-roupa-liq-omo-3l-lav-pe",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f35625b8-591e-414c-8afa-1a3f9858eb25.jpg",
@@ -31250,8 +31294,8 @@
 [
 "8483",
 "Lava Roupa Liq. Brilhante 3l L",
-33.99,
 41.55,
+0,
 "7891150020672",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8483/lava-roupa-liq-brilhante-3l-l",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a160a082-69e4-462b-8947-817c09168b81.jpg",
@@ -31305,8 +31349,8 @@
 [
 "13934",
 "Lava Roupa Liq. Omo 3l Puro Cu",
-47.99,
 49.98,
+0,
 "7891150107489",
 "https://www.royalsupermercados.com.br/produtos/detalhe/13934/lava-roupa-liq-omo-3l-puro-cu",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2b63fbe2-aff2-4235-b877-90c3ee75a4ef.jpg",
@@ -31316,8 +31360,8 @@
 [
 "15418",
 "Lava Roupa Brilhante 2,2kg Limpeza Total",
-23.99,
 26.55,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/15418/lava-roupa-brilhante-22kg-limpeza-total",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e98070e6-32e3-4844-b1f7-92ccad86845f.jpg",
@@ -31470,8 +31514,8 @@
 [
 "7716",
 "Amac. Roupa Urca 2l Floral/ros",
-5.99,
 7.65,
+0,
 "7896056401136",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7716/amac-roupa-urca-2l-floralros",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0a0a1395-9395-4127-bae5-950fa179e3e5.jpg",
@@ -31503,8 +31547,8 @@
 [
 "735",
 "Amac. Roupa Conc. Comfort 500m",
-13.49,
 13.95,
+0,
 "7891150000971",
 "https://www.royalsupermercados.com.br/produtos/detalhe/735/amac-roupa-conc-comfort-500m",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0fd4acc8-5eb8-48d4-8b78-ebd2578fceeb.jpg",
@@ -31514,8 +31558,8 @@
 [
 "5513",
 "Amac. Roupa Conc. Downy 1l Bri",
-24.98,
 30.75,
+0,
 "7500435201285",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5513/amac-roupa-conc-downy-1l-bri",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0a83e1e8-e35f-4177-89e4-6166e07dd750.jpg",
@@ -31613,8 +31657,8 @@
 [
 "5512",
 "Amac. Roupa Conc. Downy 500ml Brisa Intenso",
-16.98,
 17.57,
+0,
 "7500435201292",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5512/amac-roupa-conc-downy-500ml-brisa-intenso",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ea310312-4c4e-4ef8-a0d9-d11abc94261b.jpg",
@@ -31624,8 +31668,8 @@
 [
 "7717",
 "Amac. Roupa Urca 2l Paixao Sed",
-5.99,
 7.65,
+0,
 "7896056401129",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7717/amac-roupa-urca-2l-paixao-sed",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/30b8b9f5-0a3e-4e02-ba5e-ecb93eaeaa5d.jpg",
@@ -31679,8 +31723,8 @@
 [
 "8647",
 "Amac. Roupa Conc. Downy 500ml Lírio Do Campo",
-16.98,
 17.57,
+0,
 "7506195143858",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8647/amac-roupa-conc-downy-500ml-lirio-do-campo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/63926a3a-21a0-4921-a0ec-4d66c4814da7.jpg",
@@ -31690,8 +31734,8 @@
 [
 "8831",
 "Desinf. Urca 2l Pinho",
-6.99,
 9.45,
+0,
 "7896056404014",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8831/desinf-urca-2l-pinho",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/98584af0-55cd-4093-98d9-f9140855128f.jpg",
@@ -31723,8 +31767,8 @@
 [
 "23087",
 "Amac. Roupa Conc. Downy 500ml Brisa Suave",
-16.98,
 17.57,
+0,
 "7500435243612",
 "https://www.royalsupermercados.com.br/produtos/detalhe/23087/amac-roupa-conc-downy-500ml-brisa-suave",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/20e7406b-f221-44fa-b411-13537b26d960.jpg",
@@ -31800,8 +31844,8 @@
 [
 "1265",
 "Amac. Roupa Conc. Comfort 500m Puro Cuidado",
-13.49,
 13.95,
+0,
 "7891150039001",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1265/amac-roupa-conc-comfort-500m-puro-cuidado",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/888451d5-d90a-4e92-8bb6-e3cb9f3ff336.jpg",
@@ -31822,8 +31866,8 @@
 [
 "1587",
 "Amac. Roupa Conc. Downy 500ml Frescor Prim.",
-16.98,
 17.57,
+0,
 "7506195143872",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1587/amac-roupa-conc-downy-500ml-frescor-prim",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ff148627-a4ac-4e55-a070-1fe70e30ee51.jpg",
@@ -31844,8 +31888,8 @@
 [
 "2006",
 "Amac. Roupa Conc. Downy 1l Lir",
-24.98,
 30.75,
+0,
 "7506339389876",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2006/amac-roupa-conc-downy-1l-lir",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f58b015e-dfff-4ca3-80e0-7bdbb64916c4.jpg",
@@ -31855,8 +31899,8 @@
 [
 "2186",
 "Amac. Roupa Conc. Downy 1l Bri",
-24.98,
 30.75,
+0,
 "7506339332643",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2186/amac-roupa-conc-downy-1l-bri",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f3bbbd0e-6b23-411c-898b-64c9e7397e33.jpg",
@@ -31866,8 +31910,8 @@
 [
 "2362",
 "Amac. Roupa Conc. Comfort 500m",
-13.49,
 13.95,
+0,
 "7891150025288",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2362/amac-roupa-conc-comfort-500m",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/be71d602-b528-46bd-84bb-5d8cb5901c33.jpg",
@@ -31888,8 +31932,8 @@
 [
 "3221",
 "Amac. Roupa Conc. Downy 500ml Brisa Do Verão",
-16.98,
 17.57,
+0,
 "7506195143834",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3221/amac-roupa-conc-downy-500ml-brisa-do-verao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/05e4c308-acc4-4c8b-80f2-660f040843f9.jpg",
@@ -31910,8 +31954,8 @@
 [
 "5122",
 "Amac. Roupa Conc. Downy 1,2l Brisa do Verão",
-29.98,
 32.89,
+0,
 "7500435177566",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5122/amac-roupa-conc-downy-12l-brisa-do-verao",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/0d4d632a-448d-4b50-8a41-cd0ca1d12122.jpg",
@@ -32372,8 +32416,8 @@
 [
 "8833",
 "Desinf. Urca 2l Lavanda",
-6.99,
 9.45,
+0,
 "7896056401549",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8833/desinf-urca-2l-lavanda",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ce3cfd04-85a3-4c3b-85f3-1f74419d0184.jpg",
@@ -32559,8 +32603,8 @@
 [
 "652",
 "Limp. M.uso Uau 500ml Neutrali",
-3.89,
 4.89,
+0,
 "7891242211308",
 "https://www.royalsupermercados.com.br/produtos/detalhe/652/limp-muso-uau-500ml-neutrali",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6f03ade0-dcf4-4923-8f0f-eb15c7117502.jpg",
@@ -32669,8 +32713,8 @@
 [
 "1581",
 "Limp. Perf. Uau 500ml Lavanda&",
-4.89,
 5.47,
+0,
 "7891242457041",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1581/limp-perf-uau-500ml-lavanda&",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a455e13b-443f-4d0c-8c4c-6ad8b9afef9d.jpg",
@@ -32724,8 +32768,8 @@
 [
 "1893",
 "Limp. M.uso Cif Cremoso 450ml",
-24.98,
 26.55,
+0,
 "7891150034365",
 "https://www.royalsupermercados.com.br/produtos/detalhe/1893/limp-muso-cif-cremoso-450ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f3849b58-e005-43b1-810b-f27c2a7c4640.jpg",
@@ -32823,8 +32867,8 @@
 [
 "2309",
 "Limp. M.uso Cif Cremoso 450ml",
-24.98,
 26.55,
+0,
 "7891150022027",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2309/limp-muso-cif-cremoso-450ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aa1276fa-d57c-438a-a8e1-d92e3f646233.jpg",
@@ -32845,8 +32889,8 @@
 [
 "2311",
 "Limp. M.uso Cif Cremoso 450ml",
-24.98,
 26.55,
+0,
 "7891150022034",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2311/limp-muso-cif-cremoso-450ml",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/60dbcf21-621a-433d-90c1-de84d7e680c8.jpg",
@@ -32889,8 +32933,8 @@
 [
 "2797",
 "Kit C/2 Cloro Uau Gts M. Uso U",
-12.99,
 15.65,
+0,
 "7891242220218",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2797/kit-c2-cloro-uau-gts-m-uso-u",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2adf2be9-070a-4d15-886e-99407a82067f.jpg",
@@ -32911,8 +32955,8 @@
 [
 "2816",
 "Limp. Veja 500ml M.u Floral 10",
-4.99,
 5.19,
+0,
 "7891035285165",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2816/limp-veja-500ml-mu-floral-10",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2a1a1c97-600b-4a92-bb69-3168b277c01d.jpg",
@@ -32922,8 +32966,8 @@
 [
 "2909",
 "Limp. Veja 500ml M.u Tradic 10",
-4.99,
 5.19,
+0,
 "7891035800214",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2909/limp-veja-500ml-mu-tradic-10",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ee81e766-8df6-4fd5-b167-0fdfd67d1cc4.jpg",
@@ -32999,8 +33043,8 @@
 [
 "3242",
 "Limp. Veja 500ml M.u Campestre",
-4.99,
 5.19,
+0,
 "7891035285158",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3242/limp-veja-500ml-mu-campestre",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/846dc179-d37a-442e-bf03-29647f769117.jpg",
@@ -33087,8 +33131,8 @@
 [
 "3835",
 "Limp. M.uso Uau 500ml Rosas &",
-3.89,
 4.89,
+0,
 "7891242224025",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3835/limp-muso-uau-500ml-rosas-&",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e3332d85-b36c-467d-a51d-fb08b8d4c239.jpg",
@@ -33098,8 +33142,8 @@
 [
 "3836",
 "Limp. M.uso Uau 500ml Acao Cla",
-3.89,
 4.89,
+0,
 "7891242211186",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3836/limp-muso-uau-500ml-acao-cla",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/da963b60-8aab-425f-bb10-72fc36ac16ba.jpg",
@@ -33109,8 +33153,8 @@
 [
 "3837",
 "Limp. M.uso Uau 500ml Lavanda",
-3.89,
 4.89,
+0,
 "7891242451551",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3837/limp-muso-uau-500ml-lavanda",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ec21c6d8-f93e-4e2d-8cea-75cf815eae44.jpg",
@@ -33131,8 +33175,8 @@
 [
 "3841",
 "Limp. Perf. Uau 500ml Brisa&fr",
-4.89,
 5.47,
+0,
 "7891242457027",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3841/limp-perf-uau-500ml-brisa&fr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8274190e-5639-4bc3-9d08-77a68945f870.jpg",
@@ -33213,17 +33257,6 @@
 "7891035000973",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4914/limp-veja-500ml-mu-fusion-co",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/571c0421-13a3-4bf1-913e-734e2bf7aae7.jpg",
-"",
-"Limpeza"
-],
-[
-"4925",
-"Limpa Vid. Vidrex 500ml Squeez",
-13.59,
-0,
-"7891035800207",
-"https://www.royalsupermercados.com.br/produtos/detalhe/4925/limpa-vid-vidrex-500ml-squeez",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2a257203-a564-4f09-be5f-4e2211a601db.jpg",
 "",
 "Limpeza"
 ],
@@ -33362,8 +33395,8 @@
 [
 "7395",
 "Limp. Casa & Perf. 500ml Bela",
-4.96,
 6.35,
+0,
 "7896040704632",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7395/limp-casa-perf-500ml-bela",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f46a7606-3c61-4509-bc18-55e23089cc14.jpg",
@@ -33373,8 +33406,8 @@
 [
 "7403",
 "Limp. Casa & Perf. 500ml Sensu",
-4.96,
 6.35,
+0,
 "7896040704618",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7403/limp-casa-perf-500ml-sensu",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e4e4cc6e-57ea-4da9-a8ad-60d5acb1be54.jpg",
@@ -33406,8 +33439,8 @@
 [
 "7422",
 "Limp. Casa & Perf. 500ml Agrad",
-4.96,
 6.35,
+0,
 "7896040704625",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7422/limp-casa-perf-500ml-agrad",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f41d4d1a-230b-497f-9899-28314fce0681.jpg",
@@ -33417,8 +33450,8 @@
 [
 "7522",
 "Limp. Perf. Uau 500ml Flores V",
-4.89,
 5.47,
+0,
 "7891242457058",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7522/limp-perf-uau-500ml-flores-v",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6f20c354-f36b-4b2f-8cd2-1a65bceea0b5.jpg",
@@ -33439,8 +33472,8 @@
 [
 "7708",
 "Limp. Casa & Perf. 500ml Amabl",
-4.96,
 6.35,
+0,
 "7896040704656",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7708/limp-casa-perf-500ml-amabl",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8218d8a4-c0b3-11e7-a6aa-063e6e4e9f3a.jpg",
@@ -33549,8 +33582,8 @@
 [
 "5756",
 "Esponja Aco Assolan 45g C/8",
-2.49,
 2.55,
+0,
 "7896090100101",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5756/esponja-aco-assolan-45g-c8",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e1df825b-a5b2-44ad-a206-5f81769759db.jpg",
@@ -33791,8 +33824,8 @@
 [
 "5643",
 "Papel Aluminio Casa De Mae 30x",
-4.99,
 7.99,
+0,
 "7898701308074",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5643/papel-aluminio-casa-de-mae-30x",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/88450be6-81ca-4a6f-8072-e57416f59dd0.jpg",
@@ -33802,8 +33835,8 @@
 [
 "5645",
 "Papel Aluminio Casa De Mae 45x",
-5.99,
 7.79,
+0,
 "7898701308098",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5645/papel-aluminio-casa-de-mae-45x",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/97df5f14-9f5e-4ddf-be61-de2b13870f3e.jpg",
@@ -33813,8 +33846,8 @@
 [
 "5608",
 "Bobina Casa De Mae Picotada Fr",
-12.49,
 17.89,
+0,
 "",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5608/bobina-casa-de-mae-picotada-fr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bafccd64-a81e-42d2-b2d5-fe8743d4e391.jpg",
@@ -33835,8 +33868,8 @@
 [
 "38876",
 "Toalha Papel Bom Pety F.dupla",
-3.49,
 3.99,
+0,
 "7896339810624",
 "https://www.royalsupermercados.com.br/produtos/detalhe/38876/toalha-papel-bom-pety-fdupla",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d778564c-1919-416a-beeb-e87b40dc8440.jpg",
@@ -33912,8 +33945,8 @@
 [
 "5009",
 "Guardanapos Casa De Mae 29,5x2",
-5.99,
 6.19,
+0,
 "7898701300245",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5009/guardanapos-casa-de-mae-295x2",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/507eb240-d24f-44ad-a0a5-dcdcd0fb2eb3.jpg",
@@ -34000,8 +34033,8 @@
 [
 "25745",
 "Toalha Papel Casa De Mae 20x22",
-6.99,
 7.49,
+0,
 "7898701305370",
 "https://www.royalsupermercados.com.br/produtos/detalhe/25745/toalha-papel-casa-de-mae-20x22",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/18364153-2404-4095-a140-6addc8b5e76c.jpg",
@@ -34044,8 +34077,8 @@
 [
 "30210",
 "Deterg. Barra 500ml Clear",
-1.89,
 2.45,
+0,
 "7897510301108",
 "https://www.royalsupermercados.com.br/produtos/detalhe/30210/deterg-barra-500ml-clear",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6c4bbf07-2a7b-417a-877a-f7870ee5ffd3.jpg",
@@ -34055,8 +34088,8 @@
 [
 "30356",
 "Deterg. Barra 500ml Clear",
-1.89,
 2.45,
+0,
 "7897510301009",
 "https://www.royalsupermercados.com.br/produtos/detalhe/30356/deterg-barra-500ml-clear",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/935f4687-dcde-4e29-b476-e0c9de607c1a.jpg",
@@ -34264,8 +34297,8 @@
 [
 "2430",
 "Inset. Raid 420ml Multi Base A",
-22.9,
 27.58,
+0,
 "7894650008539",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2430/inset-raid-420ml-multi-base-a",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ea4b4f68-a55e-4749-8c3c-e183016c2b0e.jpg",
@@ -34341,8 +34374,8 @@
 [
 "3900",
 "Inset. Raid 420ml Aqua Lv+pg-",
-22.9,
 27.65,
+0,
 "7894650938188",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3900/inset-raid-420ml-aqua-lvpg",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/1b4f6b59-7b32-47e1-8e1f-8ce9233bb7ca.jpg",
@@ -34352,8 +34385,8 @@
 [
 "3248",
 "Inset. Raid 420ml Citronela Lv",
-22.9,
 27.65,
+0,
 "7894650014295",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3248/inset-raid-420ml-citronela-lv",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/3cc52b8a-b355-4038-9b02-a9f29e82a500.jpg",
@@ -34484,8 +34517,8 @@
 [
 "961",
 "Inset. Raid 420ml Barata/formi",
-22.9,
 27.65,
+0,
 "7894650005569",
 "https://www.royalsupermercados.com.br/produtos/detalhe/961/inset-raid-420ml-barataformi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d650899a-bf2e-45c5-bb3a-5d71010474cd.jpg",
@@ -34999,6 +35032,17 @@
 "Higiene"
 ],
 [
+"3665",
+"Sabon. Francis Suave 85g Jasmi",
+2.69,
+0,
+"7893300522241",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3665/sabon-francis-suave-85g-jasmi",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a736bf23-7716-43f3-8944-19779546e165.jpg",
+"",
+"Higiene"
+],
+[
 "2989",
 "Sabon. Protex 85g Balance",
 4.49,
@@ -35006,17 +35050,6 @@
 "7891024034996",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2989/sabon-protex-85g-balance",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/547c7bfe-1fcd-4d94-b4d7-fd0ecd5854a1.jpg",
-"",
-"Higiene"
-],
-[
-"6808",
-"Sabon. Liq. Flor Ype 200ml Fl",
-7.99,
-0,
-"7896098907993",
-"https://www.royalsupermercados.com.br/produtos/detalhe/6808/sabon-liq-flor-ype-200ml-fl",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/424fa735-3fe1-4bf5-9e7b-bb0bcec0ab81.jpg",
 "",
 "Higiene"
 ],
@@ -35054,6 +35087,17 @@
 "Higiene"
 ],
 [
+"6808",
+"Sabon. Liq. Flor Ype 200ml Fl",
+7.99,
+0,
+"7896098907993",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6808/sabon-liq-flor-ype-200ml-fl",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/424fa735-3fe1-4bf5-9e7b-bb0bcec0ab81.jpg",
+"",
+"Higiene"
+],
+[
 "6788",
 "Sabon. Francis Suave 85g Lirio",
 2.69,
@@ -35076,17 +35120,6 @@
 "Higiene"
 ],
 [
-"5659",
-"Sabon. Davene La Flore 150g Ma",
-5.99,
-0,
-"7898489521191",
-"https://www.royalsupermercados.com.br/produtos/detalhe/5659/sabon-davene-la-flore-150g-ma",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ea5815c8-47b2-4d56-8e91-1eef90ed2fb7.jpg",
-"",
-"Higiene"
-],
-[
 "4445",
 "Sabon. Liq. Granado 300ml Glic",
 25.9,
@@ -35094,6 +35127,17 @@
 "7896512939678",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4445/sabon-liq-granado-300ml-glic",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c66eaf84-68c4-422f-a229-6a9dbd9755af.jpg",
+"",
+"Higiene"
+],
+[
+"5659",
+"Sabon. Davene La Flore 150g Ma",
+5.99,
+0,
+"7898489521191",
+"https://www.royalsupermercados.com.br/produtos/detalhe/5659/sabon-davene-la-flore-150g-ma",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ea5815c8-47b2-4d56-8e91-1eef90ed2fb7.jpg",
 "",
 "Higiene"
 ],
@@ -35116,6 +35160,17 @@
 "7896098902219",
 "https://www.royalsupermercados.com.br/produtos/detalhe/4534/sabon-flor-ype-suave-85g-gard",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fb6ba526-7071-437d-bbf7-9751cebf6120.jpg",
+"",
+"Higiene"
+],
+[
+"7356",
+"Sabon. Phebo 90g Amazonian",
+5.49,
+0,
+"7896512909732",
+"https://www.royalsupermercados.com.br/produtos/detalhe/7356/sabon-phebo-90g-amazonian",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/beca1573-3020-44ba-b853-c4aa35a6b9c1.jpg",
 "",
 "Higiene"
 ],
@@ -35219,17 +35274,6 @@
 "Higiene"
 ],
 [
-"7356",
-"Sabon. Phebo 90g Amazonian",
-5.49,
-0,
-"7896512909732",
-"https://www.royalsupermercados.com.br/produtos/detalhe/7356/sabon-phebo-90g-amazonian",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/beca1573-3020-44ba-b853-c4aa35a6b9c1.jpg",
-"",
-"Higiene"
-],
-[
 "7642",
 "Sabon. Palmolive 150g L.petala",
 4.99,
@@ -35265,8 +35309,8 @@
 [
 "2757",
 "Sabon. Lux Suave 85g Buque De",
-2.49,
 3.49,
+0,
 "7891150059849",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2757/sabon-lux-suave-85g-buque-de",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a216dc7e-5a00-4932-aac1-4b2b98aacda7.jpg",
@@ -35309,8 +35353,8 @@
 [
 "2777",
 "Sabon. Lux Suave 85g Rosas Fra",
-2.49,
 3.49,
+0,
 "7891150059870",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2777/sabon-lux-suave-85g-rosas-fra",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b82b9fcc-2150-4603-974e-cf5eca7b5226.jpg",
@@ -35518,8 +35562,8 @@
 [
 "8606",
 "Sh. Seda 325ml Liso Perfeito",
-13.39,
 21.9,
+0,
 "7891150037519",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8606/sh-seda-325ml-liso-perfeito",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/cd508322-a6f0-45d2-9b98-a475edf0b375.jpg",
@@ -35529,8 +35573,8 @@
 [
 "8607",
 "Sh. Seda 325ml Pretos Luminoso",
-13.39,
 21.9,
+0,
 "7891150037526",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8607/sh-seda-325ml-pretos-luminoso",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/37f69e33-8c41-42e4-976b-0d4e71cd4e57.jpg",
@@ -35540,8 +35584,8 @@
 [
 "8608",
 "Sh. Seda 325ml Cachos Definido",
-13.39,
 21.9,
+0,
 "7891150037595",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8608/sh-seda-325ml-cachos-definido",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/68d3c917-277a-441e-b8d9-0269fbd76493.jpg",
@@ -35870,8 +35914,8 @@
 [
 "5302",
 "Condic. Seda 300ml Juntinhos C",
-14.79,
 24.9,
+0,
 "7891150083615",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5302/condic-seda-300ml-juntinhos-c",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/06f061da-d4bc-4095-8028-6639abb80fff.jpg",
@@ -35914,8 +35958,8 @@
 [
 "5323",
 "Condic. Seda 300ml Juntinhos T",
-14.79,
 24.9,
+0,
 "7891150083608",
 "https://www.royalsupermercados.com.br/produtos/detalhe/5323/condic-seda-300ml-juntinhos-t",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2f7d4024-70b5-4ccb-8891-368f0cf12ede.jpg",
@@ -36002,8 +36046,8 @@
 [
 "8573",
 "Condic. Seda 325ml Pretos Lumi",
-14.79,
 23.9,
+0,
 "7891150037342",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8573/condic-seda-325ml-pretos-lumi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/00df26bc-5a61-4ccc-86ea-83bce9938ef8.jpg",
@@ -36013,8 +36057,8 @@
 [
 "8603",
 "Condic. Seda 325ml Liso Perfei",
-14.79,
 23.9,
+0,
 "7891150037328",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8603/condic-seda-325ml-liso-perfei",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/839ed87c-0e44-436e-b6ba-1d1843d5e1f5.jpg",
@@ -36024,8 +36068,8 @@
 [
 "8605",
 "Condic. Seda 325ml Cachos Defi",
-14.79,
 23.9,
+0,
 "7891150037465",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8605/condic-seda-325ml-cachos-defi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ae9ef218-d9a4-4ff6-947a-613aa06409c0.jpg",
@@ -36035,8 +36079,8 @@
 [
 "8609",
 "Condic. Seda 325ml Ceramidas",
-14.79,
 23.9,
+0,
 "7891150037250",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8609/condic-seda-325ml-ceramidas",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/70792cee-d080-4a06-a934-e9f4b337dfec.jpg",
@@ -36110,13 +36154,24 @@
 "Higiene"
 ],
 [
-"3978",
-"Condic. Monange 325ml Detox",
+"3977",
+"Condic. Monange 325ml B0ost Cr",
 15.99,
 0,
-"7896235353454",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3978/condic-monange-325ml-detox",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f5a86eb2-9e4b-4a99-b368-0002be9c8689.jpg",
+"7896235353447",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3977/condic-monange-325ml-b0ost-cr",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f6c26652-d9f7-4327-9dff-874b4967f89b.jpg",
+"",
+"Higiene"
+],
+[
+"1132",
+"Condic. Palmolive Nat 350ml Ce",
+17.9,
+0,
+"7891024174715",
+"https://www.royalsupermercados.com.br/produtos/detalhe/1132/condic-palmolive-nat-350ml-ce",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e5ced852-f9f7-4fc4-97ff-6ca6c7b6a240.jpg",
 "",
 "Higiene"
 ],
@@ -36165,13 +36220,24 @@
 "Higiene"
 ],
 [
-"1132",
-"Condic. Palmolive Nat 350ml Ce",
+"914",
+"Condic. Pantene 400ml Hidratac",
+35.99,
+0,
+"7501007413105",
+"https://www.royalsupermercados.com.br/produtos/detalhe/914/condic-pantene-400ml-hidratac",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bf8cda00-debd-4017-a832-ed0879ddefb8.jpg",
+"",
+"Higiene"
+],
+[
+"3290",
+"Condic. Pantene 175ml Restaura",
 17.9,
 0,
-"7891024174715",
-"https://www.royalsupermercados.com.br/produtos/detalhe/1132/condic-palmolive-nat-350ml-ce",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e5ced852-f9f7-4fc4-97ff-6ca6c7b6a240.jpg",
+"7500435125451",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3290/condic-pantene-175ml-restaura",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/fb64db4b-1968-49a1-9b2d-a40bff2ecbef.jpg",
 "",
 "Higiene"
 ],
@@ -36187,24 +36253,24 @@
 "Higiene"
 ],
 [
-"3977",
-"Condic. Monange 325ml B0ost Cr",
+"3978",
+"Condic. Monange 325ml Detox",
 15.99,
 0,
-"7896235353447",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3977/condic-monange-325ml-b0ost-cr",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f6c26652-d9f7-4327-9dff-874b4967f89b.jpg",
+"7896235353454",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3978/condic-monange-325ml-detox",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f5a86eb2-9e4b-4a99-b368-0002be9c8689.jpg",
 "",
 "Higiene"
 ],
 [
-"914",
-"Condic. Pantene 400ml Hidratac",
-35.99,
+"4080",
+"Condic. Monange 325ml Lisos Te",
+15.99,
 0,
-"7501007413105",
-"https://www.royalsupermercados.com.br/produtos/detalhe/914/condic-pantene-400ml-hidratac",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bf8cda00-debd-4017-a832-ed0879ddefb8.jpg",
+"7896235353409",
+"https://www.royalsupermercados.com.br/produtos/detalhe/4080/condic-monange-325ml-lisos-te",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/630a04c5-2049-470d-adc9-520ccadab747.jpg",
 "",
 "Higiene"
 ],
@@ -36253,13 +36319,13 @@
 "Higiene"
 ],
 [
-"3971",
-"Des. Aero Monange 150ml Flor L",
+"3972",
+"Des. Aero Monange 150ml Hidrat",
 12.99,
 0,
-"7891350034622",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3971/des-aero-monange-150ml-flor-l",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9730074a-b608-4202-8d9c-dc20c17a4ee2.jpg",
+"7891350034646",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3972/des-aero-monange-150ml-hidrat",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/629453a9-a68a-41d0-885e-0595b0251248.jpg",
 "",
 "Higiene"
 ],
@@ -36319,6 +36385,17 @@
 "Higiene"
 ],
 [
+"4842",
+"Des. Aero Bozzano 150ml Extrem",
+12.9,
+0,
+"7891350032857",
+"https://www.royalsupermercados.com.br/produtos/detalhe/4842/des-aero-bozzano-150ml-extrem",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/89aaf4ac-56cf-4acd-b095-6633c6d2463e.jpg",
+"",
+"Higiene"
+],
+[
 "4819",
 "Des. Cr. Herbissimo 55g Sensit",
 7.99,
@@ -36341,17 +36418,6 @@
 "Higiene"
 ],
 [
-"3972",
-"Des. Aero Monange 150ml Hidrat",
-12.99,
-0,
-"7891350034646",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3972/des-aero-monange-150ml-hidrat",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/629453a9-a68a-41d0-885e-0595b0251248.jpg",
-"",
-"Higiene"
-],
-[
 "5694",
 "Des. Aero Rexona 250ml Cotton",
 22.99,
@@ -36363,10 +36429,21 @@
 "Higiene"
 ],
 [
+"3971",
+"Des. Aero Monange 150ml Flor L",
+12.99,
+0,
+"7891350034622",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3971/des-aero-monange-150ml-flor-l",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/9730074a-b608-4202-8d9c-dc20c17a4ee2.jpg",
+"",
+"Higiene"
+],
+[
 "3957",
 "Des. Aero Rexona 150ml Clinica",
-21.9,
 24.9,
+0,
 "7891150068728",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3957/des-aero-rexona-150ml-clinica",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/bd087d9e-3bd2-4056-977a-6d1760e01ee7.jpg",
@@ -36392,6 +36469,17 @@
 "7500435143226",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3869/des-aero-old-spice-200ml-amad",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/59ee2415-9592-46aa-bd29-1ab99de38c19.jpg",
+"",
+"Higiene"
+],
+[
+"3809",
+"Des. Aero Bozzano 150ml Sem Pe",
+12.9,
+0,
+"7891350032406",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3809/des-aero-bozzano-150ml-sem-pe",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/66ddbfd5-d8ad-43ab-8e3e-9f399fe564c1.jpg",
 "",
 "Higiene"
 ],
@@ -36429,35 +36517,24 @@
 "Higiene"
 ],
 [
-"3765",
-"Des. Aero Dove 150ml Lav/f.lot",
-17.99,
-0,
-"7891150063747",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3765/des-aero-dove-150ml-lavflot",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/df32ad3a-f10b-4b5f-ac11-ddeacd9930ee.jpg",
-"",
-"Higiene"
-],
-[
-"3572",
-"Des. Aero Rexona 150ml Clinica",
-21.9,
-24.9,
-"7506306214972",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3572/des-aero-rexona-150ml-clinica",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e18bad05-7385-407e-a3de-b192fde25395.jpg",
-"",
-"Higiene"
-],
-[
-"6796",
-"Des. Aero Nivea 200ml Fem B&w",
+"6797",
+"Des. Aero Nivea 200ml Men B&w",
 15.99,
 0,
-"4005900105073",
-"https://www.royalsupermercados.com.br/produtos/detalhe/6796/des-aero-nivea-200ml-fem-b&w",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/480f002e-b848-47e5-9c88-a91fa58721a7.jpg",
+"4005900105080",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6797/des-aero-nivea-200ml-men-b&w",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f71fd6fd-9fb2-4b3d-9620-15a90a8650d8.jpg",
+"",
+"Higiene"
+],
+[
+"25563",
+"Des. Gel Gillette 45g Cool Wav",
+23.9,
+0,
+"7500435129947",
+"https://www.royalsupermercados.com.br/produtos/detalhe/25563/des-gel-gillette-45g-cool-wav",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/b914584d-baea-461f-840d-39cfe01a4f0e.jpg",
 "",
 "Higiene"
 ],
@@ -36475,8 +36552,8 @@
 [
 "22445",
 "Des. Roll On Rexona 50ml Men V",
-8.4,
 13.9,
+0,
 "78923454",
 "https://www.royalsupermercados.com.br/produtos/detalhe/22445/des-roll-on-rexona-50ml-men-v",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d1501242-f27f-4217-8867-dc6fd0378a5b.jpg",
@@ -36497,8 +36574,8 @@
 [
 "8847",
 "Des. Roll On Rexona 50ml Women",
-8.4,
 13.9,
+0,
 "78924383",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8847/des-roll-on-rexona-50ml-women",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aaaa7448-54f9-416f-b657-6f596fb5bf03.jpg",
@@ -36508,8 +36585,8 @@
 [
 "8519",
 "Des. Roll On Rexona 50ml Anti",
-8.4,
 13.9,
+0,
 "75058852",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8519/des-roll-on-rexona-50ml-anti",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8d3485d8-ba0e-43e8-8a80-ffa1abff1dce.jpg",
@@ -36519,8 +36596,8 @@
 [
 "8425",
 "Des. Roll On Rexona 50ml Bambo",
-8.4,
 13.9,
+0,
 "78924345",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8425/des-roll-on-rexona-50ml-bambo",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/d1d48c08-c0b4-11e7-a6aa-063e6e4e9f3a.jpg",
@@ -36530,22 +36607,11 @@
 [
 "8240",
 "Des. Aero Rexona 150ml Clinica",
-21.9,
 24.9,
+0,
 "7506306214989",
 "https://www.royalsupermercados.com.br/produtos/detalhe/8240/des-aero-rexona-150ml-clinica",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f0de2a80-1dd9-49b9-8d06-35a729c9e53f.jpg",
-"",
-"Higiene"
-],
-[
-"6797",
-"Des. Aero Nivea 200ml Men B&w",
-15.99,
-0,
-"4005900105080",
-"https://www.royalsupermercados.com.br/produtos/detalhe/6797/des-aero-nivea-200ml-men-b&w",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/f71fd6fd-9fb2-4b3d-9620-15a90a8650d8.jpg",
 "",
 "Higiene"
 ],
@@ -36557,6 +36623,17 @@
 "7896049528505",
 "https://www.royalsupermercados.com.br/produtos/detalhe/721/des-cr-herbissimo-55g-sperf",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e18ff75b-c54b-4909-a311-763e2c89d2eb.jpg",
+"",
+"Higiene"
+],
+[
+"6796",
+"Des. Aero Nivea 200ml Fem B&w",
+15.99,
+0,
+"4005900105073",
+"https://www.royalsupermercados.com.br/produtos/detalhe/6796/des-aero-nivea-200ml-fem-b&w",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/480f002e-b848-47e5-9c88-a91fa58721a7.jpg",
 "",
 "Higiene"
 ],
@@ -36682,21 +36759,10 @@
 "Higiene"
 ],
 [
-"2213",
-"Des. Aero Dove 150ml Invisible",
-17.99,
-0,
-"7506306241176",
-"https://www.royalsupermercados.com.br/produtos/detalhe/2213/des-aero-dove-150ml-invisible",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/edcf76b9-bfe1-4491-afad-89bdd0a173db.jpg",
-"",
-"Higiene"
-],
-[
 "2221",
 "Des. Roll On Rexona 50ml Women",
-8.4,
 13.9,
+0,
 "75058845",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2221/des-roll-on-rexona-50ml-women",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/44bafc4b-497e-4c6e-82dc-ae54e7275c20.jpg",
@@ -36711,6 +36777,28 @@
 "7791293032443",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2223/des-aero-rexona-150ml-active",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/6f2f2882-5181-4ec4-9493-4ddf36074b21.jpg",
+"",
+"Higiene"
+],
+[
+"2224",
+"Des. Aero Rexona 150ml Bamboo",
+18.99,
+0,
+"7791293032498",
+"https://www.royalsupermercados.com.br/produtos/detalhe/2224/des-aero-rexona-150ml-bamboo",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5e51e110-f5b0-4a4e-8cb2-5affa1dc49ad.jpg",
+"",
+"Higiene"
+],
+[
+"2213",
+"Des. Aero Dove 150ml Invisible",
+17.99,
+0,
+"7506306241176",
+"https://www.royalsupermercados.com.br/produtos/detalhe/2213/des-aero-dove-150ml-invisible",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/edcf76b9-bfe1-4491-afad-89bdd0a173db.jpg",
 "",
 "Higiene"
 ],
@@ -36733,17 +36821,6 @@
 "7791293025797",
 "https://www.royalsupermercados.com.br/produtos/detalhe/2119/des-aero-axe-150ml-bs-dark-te",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/8e7fbd61-41c6-41d1-a9f2-6de3355f1cf1.jpg",
-"",
-"Higiene"
-],
-[
-"2224",
-"Des. Aero Rexona 150ml Bamboo",
-18.99,
-0,
-"7791293032498",
-"https://www.royalsupermercados.com.br/produtos/detalhe/2224/des-aero-rexona-150ml-bamboo",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/5e51e110-f5b0-4a4e-8cb2-5affa1dc49ad.jpg",
 "",
 "Higiene"
 ],
@@ -36803,13 +36880,35 @@
 "Higiene"
 ],
 [
-"2330",
-"Des. Aero Rexona 150ml Active",
-18.99,
+"3097",
+"Des. Roll On Dove 50ml Origina",
+15.99,
 0,
-"7791293022598",
-"https://www.royalsupermercados.com.br/produtos/detalhe/2330/des-aero-rexona-150ml-active",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dab16a8f-c0b4-11e7-a6aa-063e6e4e9f3a.jpg",
+"78924468",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3097/des-roll-on-dove-50ml-origina",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c4c79f61-290b-4187-b1e9-8a3b4d0f9031.jpg",
+"",
+"Higiene"
+],
+[
+"3572",
+"Des. Aero Rexona 150ml Clinica",
+24.9,
+0,
+"7506306214972",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3572/des-aero-rexona-150ml-clinica",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/e18bad05-7385-407e-a3de-b192fde25395.jpg",
+"",
+"Higiene"
+],
+[
+"3765",
+"Des. Aero Dove 150ml Lav/f.lot",
+17.99,
+0,
+"7891150063747",
+"https://www.royalsupermercados.com.br/produtos/detalhe/3765/des-aero-dove-150ml-lavflot",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/df32ad3a-f10b-4b5f-ac11-ddeacd9930ee.jpg",
 "",
 "Higiene"
 ],
@@ -36838,8 +36937,8 @@
 [
 "3103",
 "Des. Roll On Rexona 50ml Powde",
-8.4,
 13.9,
+0,
 "78924338",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3103/des-roll-on-rexona-50ml-powde",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ff0f59ca-ffaf-47e0-8fb0-9a74a8cdafba.jpg",
@@ -36847,21 +36946,32 @@
 "Higiene"
 ],
 [
-"3097",
-"Des. Roll On Dove 50ml Origina",
-15.99,
+"2321",
+"Des. Aero Dove 150ml Go Fresh",
+17.99,
 0,
-"78924468",
-"https://www.royalsupermercados.com.br/produtos/detalhe/3097/des-roll-on-dove-50ml-origina",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/c4c79f61-290b-4187-b1e9-8a3b4d0f9031.jpg",
+"7506306241169",
+"https://www.royalsupermercados.com.br/produtos/detalhe/2321/des-aero-dove-150ml-go-fresh",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aa0b213a-d23b-4b72-9025-3752c0c7eace.jpg",
+"",
+"Higiene"
+],
+[
+"1250",
+"Des. Aero Rexona 150ml Antibac",
+18.99,
+0,
+"7791293025537",
+"https://www.royalsupermercados.com.br/produtos/detalhe/1250/des-aero-rexona-150ml-antibac",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ecd22b37-88ab-43e2-a63b-25ce83aff611.jpg",
 "",
 "Higiene"
 ],
 [
 "3009",
 "Des. Roll On Rexona 50ml Activ",
-8.4,
 13.9,
+0,
 "78923409",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3009/des-roll-on-rexona-50ml-activ",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/2fb21b82-92b4-44dd-a192-e3b2c123fbcf.jpg",
@@ -36891,24 +37001,13 @@
 "Higiene"
 ],
 [
-"1250",
-"Des. Aero Rexona 150ml Antibac",
+"2330",
+"Des. Aero Rexona 150ml Active",
 18.99,
 0,
-"7791293025537",
-"https://www.royalsupermercados.com.br/produtos/detalhe/1250/des-aero-rexona-150ml-antibac",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/ecd22b37-88ab-43e2-a63b-25ce83aff611.jpg",
-"",
-"Higiene"
-],
-[
-"2321",
-"Des. Aero Dove 150ml Go Fresh",
-17.99,
-0,
-"7506306241169",
-"https://www.royalsupermercados.com.br/produtos/detalhe/2321/des-aero-dove-150ml-go-fresh",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/aa0b213a-d23b-4b72-9025-3752c0c7eace.jpg",
+"7791293022598",
+"https://www.royalsupermercados.com.br/produtos/detalhe/2330/des-aero-rexona-150ml-active",
+"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/dab16a8f-c0b4-11e7-a6aa-063e6e4e9f3a.jpg",
 "",
 "Higiene"
 ],
@@ -37410,7 +37509,7 @@
 [
 "7624",
 "Grao De Bico Granfino 500g",
-16.99,
+16.29,
 0,
 "7896016500237",
 "https://www.royalsupermercados.com.br/produtos/detalhe/7624/grao-de-bico-granfino-500g",
@@ -38114,8 +38213,8 @@
 [
 "3402",
 "Cereal Nescau 210g Radical",
-7.99,
 13.99,
+0,
 "7891000257104",
 "https://www.royalsupermercados.com.br/produtos/detalhe/3402/cereal-nescau-210g-radical",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/09819fec-093a-47a6-b217-238d4870cbc7.jpg",
@@ -38246,8 +38345,8 @@
 [
 "29511",
 "Cereal Sucrilhos 240g Orig. Pr",
-11.49,
 12.39,
+0,
 "7896004007618",
 "https://www.royalsupermercados.com.br/produtos/detalhe/29511/cereal-sucrilhos-240g-orig-pr",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/a9ec6e37-99da-4aa9-87a8-2bf53ab9c193.jpg",
@@ -38416,17 +38515,6 @@
 "7898701304441",
 "https://www.royalsupermercados.com.br/produtos/detalhe/9629/granola-casa-de-mae-350g-tradi",
 "https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/33194d76-d073-4563-8a65-0f70726e22c9.jpg",
-"",
-"Baby"
-],
-[
-"9630",
-"Granola Casa De Mae 350g Coco",
-21.49,
-0,
-"7898701304465",
-"https://www.royalsupermercados.com.br/produtos/detalhe/9630/granola-casa-de-mae-350g-coco",
-"https://produto-assets-vipcommerce-com-br.br-se1.magaluobjects.com/250x250/66340119-1afa-44c2-a459-11ab6d74e072.jpg",
 "",
 "Baby"
 ],
