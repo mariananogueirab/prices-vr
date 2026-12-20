@@ -5,12 +5,12 @@
 "site":"https://www.hortifruti.com.br",
 "loja":"Aterrado",
 "endereco":"Avenida Paulo de Frontin, 874, Aterrado",
-"atualizado":"2026-12-19T10:47-03:00",
+"atualizado":"2026-12-20T11:02-03:00",
 "itens":[
 [
 "120070",
 "Arroz Tio João Tipo 1 1Kg",
-17.38,
+8.29,
 0,
 "7893500020110",
 "https://www.hortifruti.com.br/arroz-tio-joao-tipo-1-1kg-1/p",
@@ -195,6 +195,17 @@
 "Mercearia"
 ],
 [
+"100556",
+"Feijão Vermelho Catado Alemão 1kg",
+23.99,
+0,
+"7898958110130",
+"https://www.hortifruti.com.br/feijao-vermelho-catado-alemao-1kg-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/166685-120-120/Feijao-Vermelho-Catado-Alemao-1Kg.jpg",
+"",
+"Mercearia"
+],
+[
 "122899",
 "Feijão Preto Máximo 1Kg",
 10.99,
@@ -202,6 +213,17 @@
 "7896401100097",
 "https://www.hortifruti.com.br/feijao-preto-maximo-1kg-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177774-120-120/Feijao Preto Maximo 1kg.jpg",
+"",
+"Mercearia"
+],
+[
+"100554",
+"Feijão Preto Alemão 1Kg",
+10.69,
+0,
+"7898958110147",
+"https://www.hortifruti.com.br/feijao-preto-alemao-1kg-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/162772-120-120/Feijao-Preto-Alemao-1Kg.jpg",
 "",
 "Mercearia"
 ],
@@ -483,7 +505,7 @@
 [
 "115836",
 "Iogurte Natural Sem Açúcar Lacfree Verde Campo 500g",
-14.49,
+13.99,
 0,
 "7898205923988",
 "https://www.hortifruti.com.br/iogurte-natural-sem-acucar-lacfree-verde-campo-500g/p",
@@ -503,17 +525,6 @@
 "Mercearia"
 ],
 [
-"168590",
-"Granola Zero Açúcar Ws 500g",
-34.99,
-0,
-"7898928727306",
-"https://www.hortifruti.com.br/granola-zero-acucar-ws-500g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177362-120-120/Granola-Zero-Acucar-Ws-500g.jpg",
-"",
-"Mercearia"
-],
-[
 "105706",
 "Paçoca sem Açúcar Airon 160g",
 21.99,
@@ -525,13 +536,13 @@
 "Mercearia"
 ],
 [
-"142148",
-"Iogurte Integral Sem Açúcar Kefir 500g",
-25.99,
+"168590",
+"Granola Zero Açúcar Ws 500g",
+34.99,
 0,
-"7898994703846",
-"https://www.hortifruti.com.br/iogurte-integral-sem-acucar-kefir-500g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/164660-120-120/Iogurte-Integral-Sem-Acucar-Kefir-500g.png",
+"7898928727306",
+"https://www.hortifruti.com.br/granola-zero-acucar-ws-500g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177362-120-120/Granola-Zero-Acucar-Ws-500g.jpg",
 "",
 "Mercearia"
 ],
@@ -543,6 +554,17 @@
 "7622300172893",
 "https://www.hortifruti.com.br/gelatina-em-po-sabor-framboesa-zero-acucar-royal-12g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178695-120-120/Gelatina em Po sabor Framboesa Zero Acucar Royal 12g.jpg",
+"",
+"Mercearia"
+],
+[
+"142148",
+"Iogurte Integral Sem Açúcar Kefir 500g",
+25.99,
+0,
+"7898994703846",
+"https://www.hortifruti.com.br/iogurte-integral-sem-acucar-kefir-500g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/164660-120-120/Iogurte-Integral-Sem-Acucar-Kefir-500g.png",
 "",
 "Mercearia"
 ],
@@ -734,6 +756,17 @@
 "Mercearia"
 ],
 [
+"156530",
+"Café Tradicional Torrado e Moído Natural da Terra 500g",
+34.99,
+39.99,
+"7908573100260",
+"https://www.hortifruti.com.br/cafe-tradicional-torrado-e-moido-natural-da-terra-500g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176955-120-120/Cafe-Tradicional-Torrado-e-Moido-Natural-da-Terra-500g--1-.jpg",
+"",
+"Mercearia"
+],
+[
 "156509",
 "Café Extra Forte Torrado e Moído Natural da Terra 500g",
 34.99,
@@ -752,17 +785,6 @@
 "7898251100227",
 "https://www.hortifruti.com.br/cafe-em-capsula-intensidade-12-natural-da-terra-50g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/176957-120-120/Cafe-em-Capsula-Intensidade-12-Natural-da-Terra-50g--1-.jpg",
-"",
-"Mercearia"
-],
-[
-"156530",
-"Café Tradicional Torrado e Moído Natural da Terra 500g",
-34.99,
-39.99,
-"7908573100260",
-"https://www.hortifruti.com.br/cafe-tradicional-torrado-e-moido-natural-da-terra-500g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176955-120-120/Cafe-Tradicional-Torrado-e-Moido-Natural-da-Terra-500g--1-.jpg",
 "",
 "Mercearia"
 ],
@@ -813,7 +835,7 @@
 [
 "118102",
 "Café 3 Corações Tradicional Almofada 500g",
-26.99,
+29.99,
 0,
 "7896005800010",
 "https://www.hortifruti.com.br/cafe-3-coracoes-tradicional-almofada-500g/p",
@@ -824,7 +846,7 @@
 [
 "117614",
 "Café Pilão Tradicional Almofada 500g",
-29.99,
+31.99,
 0,
 "7896089012019",
 "https://www.hortifruti.com.br/cafe-pilao-tradicional-almofada-500g-1/p",
@@ -844,13 +866,35 @@
 "Mercearia"
 ],
 [
+"150432",
+"Café Sul de Minas 3 Corações 250g",
+28.99,
+0,
+"7896045101665",
+"https://www.hortifruti.com.br/cafe-sul-de-minas-3-coracoes-250g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/162013-120-120/CAFE-GOURMET-SUL-MINAS-3-CORACOES-250G.jpg",
+"",
+"Mercearia"
+],
+[
 "118103",
 "Café 3 Corações Extra Forte Almofada 500g",
-26.99,
+29.99,
 0,
 "7896005801529",
 "https://www.hortifruti.com.br/cafe-3-coracoes-extra-forte-almofada-500g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/174953-120-120/Cafe-3-Coracoes-Extra-Forte-Almofada-500g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"150430",
+"Café Gourmet Cerrado Mineiro 3 Corações 250g",
+28.99,
+0,
+"7896045101658",
+"https://www.hortifruti.com.br/cafe-gourmet-cerrado-mineiro-3-coracoes-250g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/162286-120-120/CAFE-GOURM-CERR-MIN-250G.jpg",
 "",
 "Mercearia"
 ],
@@ -884,6 +928,17 @@
 "7896089088656",
 "https://www.hortifruti.com.br/cafe-soluvel-em-po-pilao-40g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/163940-120-120/Cafe-Soluvel-em-po-Pilao-40g.jpg",
+"",
+"Mercearia"
+],
+[
+"150431",
+"Café Gourmet Mogiana Paulista 3 Corações 250g",
+28.99,
+0,
+"7896045101641",
+"https://www.hortifruti.com.br/cafe-gourmet-mogiana-paulista-3-coracoes-250g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/161842-120-120/CAFE-GOURMET-MOG-PAUL-3-CORACOES-250G.jpg",
 "",
 "Mercearia"
 ],
@@ -1020,17 +1075,6 @@
 "Mercearia"
 ],
 [
-"167034",
-"Café Tradicional 3 Corações 250g",
-17.99,
-0,
-"7896005800027",
-"https://www.hortifruti.com.br/cafe-tradicional-3-coracoes-250g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/175856-120-120/Filtrado-3-Coracoes-250g-Photoroom.jpg",
-"",
-"Mercearia"
-],
-[
 "123530",
 "Café Solúvel Nescafé Tradição 100G Forte",
 32.99,
@@ -1038,17 +1082,6 @@
 "",
 "https://www.hortifruti.com.br/cafe-soluvel-nescafe-tradicao-100g-forte/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/164191-120-120/Cafe-Soluvel-Nescafe-Tradicao-100G-Forte.jpg",
-"",
-"Mercearia"
-],
-[
-"157378",
-"Café Solúvel Classique vidro L’OR 84g CAFE SOLUVEL CLASSIQUE VD LOR 84G",
-26.99,
-0,
-"7896089089929",
-"https://www.hortifruti.com.br/cafe-soluvel-classique-vidro-l’or-84g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/156872-120-120/Cafe-Soluvel-Classique-L’OR-84g.jpg",
 "",
 "Mercearia"
 ],
@@ -1174,17 +1207,6 @@
 "Mercearia"
 ],
 [
-"168361",
-"Cápsula de Café Espresso L'OR Destinations Santorini 52g",
-26.99,
-0,
-"8711000603697",
-"https://www.hortifruti.com.br/capsula-de-cafe-espresso-l-or-destinations-santorini-52g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177301-120-120/Capsula de Cafe Expresso L'OR Destinations Santorini 52g.jpg",
-"",
-"Mercearia"
-],
-[
 "155464",
 "Bebida de Aveia Baunilha e Café Nude 250ml",
 12.99,
@@ -1192,6 +1214,17 @@
 "7898968764118",
 "https://www.hortifruti.com.br/bebida-de-aveia-baunilha-e-cafe-nude-250ml-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178312-120-120/Bebida de Aveia Baunilha e Cafe Nude 250ml.jpg",
+"",
+"Mercearia"
+],
+[
+"168361",
+"Cápsula de Café Espresso L'OR Destinations Santorini 52g",
+26.99,
+0,
+"8711000603697",
+"https://www.hortifruti.com.br/capsula-de-cafe-espresso-l-or-destinations-santorini-52g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177301-120-120/Capsula de Cafe Expresso L'OR Destinations Santorini 52g.jpg",
 "",
 "Mercearia"
 ],
@@ -1295,17 +1328,6 @@
 "Mercearia"
 ],
 [
-"121501",
-"Azeite de Oliva Andorinha Extra Virgem 500ml",
-38.99,
-0,
-"5601216120152",
-"https://www.hortifruti.com.br/azeite-de-oliva-andorinha-extra-virgem-500ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/156836-120-120/Azeite-Andorinha-Extra-Virgem-500ml.jpg",
-"",
-"Mercearia"
-],
-[
 "109062",
 "Azeite de Oliva Clássico Extra Virgem Gallo 500ml",
 33.99,
@@ -1313,6 +1335,17 @@
 "5601252231164",
 "https://www.hortifruti.com.br/azeite-de-oliva-classico-extra-virgem-gallo-500ml-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/173495-120-120/Azeite-De-Oliva-Classico-Extra-Virgem-Gallo-500ml.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"121501",
+"Azeite de Oliva Andorinha Extra Virgem 500ml",
+38.99,
+0,
+"5601216120152",
+"https://www.hortifruti.com.br/azeite-de-oliva-andorinha-extra-virgem-500ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/156836-120-120/Azeite-Andorinha-Extra-Virgem-500ml.jpg",
 "",
 "Mercearia"
 ],
@@ -1517,7 +1550,7 @@
 [
 "104847",
 "Margarina Com Sal Qualy - 500G",
-11.49,
+10.69,
 0,
 "7893000394209",
 "https://www.hortifruti.com.br/margarina-com-sal-qualy---500g/p",
@@ -1581,17 +1614,6 @@
 "Mercearia"
 ],
 [
-"123375",
-"Margarina Cremosa Qualy sem Sal 500g",
-11.49,
-0,
-"7893000383005",
-"https://www.hortifruti.com.br/margarina-cremosa-qualy-sem-sal-500g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178861-120-120/Margarina Cremosa Qualy sem Sal 500g.jpg",
-"",
-"Mercearia"
-],
-[
 "104252",
 "Manteiga Extra sem Sal Tablete Aviação 200g",
 20.99,
@@ -1614,17 +1636,6 @@
 "Mercearia"
 ],
 [
-"155787",
-"Pipoca Artesanal de Caramelo e Flor-de-Sal Mais Pura 100g",
-17.99,
-0,
-"7908066400365",
-"https://www.hortifruti.com.br/pipoca-artesanal-de-caramelo-e-flor-de-sal-mais-pura-100g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/172127-120-120/Pipoca-Artesanal-de-Caramelo-e-Flor-De-Sal-Mais-Pura-100g.png",
-"",
-"Mercearia"
-],
-[
 "162531",
 "Amendoim sem Pele com Sal 300g",
 12.99,
@@ -1636,6 +1647,17 @@
 "Mercearia"
 ],
 [
+"155787",
+"Pipoca Artesanal de Caramelo e Flor-de-Sal Mais Pura 100g",
+17.99,
+0,
+"7908066400365",
+"https://www.hortifruti.com.br/pipoca-artesanal-de-caramelo-e-flor-de-sal-mais-pura-100g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/172127-120-120/Pipoca-Artesanal-de-Caramelo-e-Flor-De-Sal-Mais-Pura-100g.png",
+"",
+"Mercearia"
+],
+[
 "104257",
 "Manteiga com Sal Aviação Lata 200g",
 27.99,
@@ -1643,17 +1665,6 @@
 "7896331100051",
 "https://www.hortifruti.com.br/manteiga-com-sal-aviacao-lata-200g-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178858-120-120/Manteiga com Sal Aviacao Lata 200g.jpg",
-"",
-"Mercearia"
-],
-[
-"167475",
-"Batata Frita Rústica com Sal Marinho Lay's 68g",
-11.99,
-0,
-"7892840820633",
-"https://www.hortifruti.com.br/batata-frita-rustica-com-sal-marinho-lay-s-68g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176269-120-120/67dd7bdd0e7abc2fe3a207d1--1-.jpg",
 "",
 "Mercearia"
 ],
@@ -1676,6 +1687,17 @@
 "7891515537531",
 "https://www.hortifruti.com.br/margarina-cremosa-com-sal-qualy-250g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178860-120-120/Margarina Cremosa com Sal Qualy 250g.jpg",
+"",
+"Mercearia"
+],
+[
+"167475",
+"Batata Frita Rústica com Sal Marinho Lay's 68g",
+11.99,
+0,
+"7892840820633",
+"https://www.hortifruti.com.br/batata-frita-rustica-com-sal-marinho-lay-s-68g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176269-120-120/67dd7bdd0e7abc2fe3a207d1--1-.jpg",
 "",
 "Mercearia"
 ],
@@ -1900,17 +1922,6 @@
 "Mercearia"
 ],
 [
-"135330",
-"Macarrão Italiano De Cecco Linguine nº 7 500g",
-20.99,
-0,
-"8001250120076",
-"https://www.hortifruti.com.br/macarrao-italiano-de-cecco-linguine-nº-7-500g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174830-120-120/Macarrao-Italiano-De-Cecco-Linguine-nº7-500g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "124616",
 "Macarrão Instantâneo Nissin Lámen Carne 85g",
 4.09,
@@ -1918,6 +1929,17 @@
 "7891079000205",
 "https://www.hortifruti.com.br/macarrao-instantaneo-nissin-lamen-carne-85g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177135-120-120/Macarrao-Instantaneo-Nissin-Lamen-Carne-85g.jpg",
+"",
+"Mercearia"
+],
+[
+"135330",
+"Macarrão Italiano De Cecco Linguine nº 7 500g",
+20.99,
+0,
+"8001250120076",
+"https://www.hortifruti.com.br/macarrao-italiano-de-cecco-linguine-nº-7-500g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/174830-120-120/Macarrao-Italiano-De-Cecco-Linguine-nº7-500g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -2120,17 +2142,6 @@
 "Mercearia"
 ],
 [
-"163606",
-"Molho de Tomate Basilico Barilla 400g",
-32.99,
-0,
-"8076809513456",
-"https://www.hortifruti.com.br/molho-de-tomate-basilico-barilla-400g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/166346-120-120/Molho-de-Tomate-Basilico-Barilla-400g.jpg",
-"",
-"Mercearia"
-],
-[
 "157015",
 "Molho de Tomate Tradicional Pomarola 420g",
 25.99,
@@ -2142,6 +2153,17 @@
 "Mercearia"
 ],
 [
+"163606",
+"Molho de Tomate Basilico Barilla 400g",
+32.99,
+0,
+"8076809513456",
+"https://www.hortifruti.com.br/molho-de-tomate-basilico-barilla-400g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/166346-120-120/Molho-de-Tomate-Basilico-Barilla-400g.jpg",
+"",
+"Mercearia"
+],
+[
 "123397",
 "Molho de Tomate Napolitano Barilla 400g",
 31.99,
@@ -2149,6 +2171,17 @@
 "8076809513692",
 "https://www.hortifruti.com.br/molho-tom-napolitano-barilla-400g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/165111-120-120/Molho-Tomate-Barilla-400G-Napolitano.jpg",
+"",
+"Mercearia"
+],
+[
+"166894",
+"Molho de Tomate Brasilico Heinz 320g",
+19.99,
+0,
+"7896102503234",
+"https://www.hortifruti.com.br/molho-de-tomate-brasilico-heinz-320g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178919-120-120/Molho de Tomate Brasilico Heinz 320g.jpg",
 "",
 "Mercearia"
 ],
@@ -2171,17 +2204,6 @@
 "7896102503241",
 "https://www.hortifruti.com.br/molho-tomate-oliva-vd-heinz-320g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/176162-120-120/675c9c485f0f345292fac02f--1-.jpg",
-"",
-"Mercearia"
-],
-[
-"166894",
-"Molho de Tomate Brasilico Heinz 320g",
-19.99,
-0,
-"7896102503234",
-"https://www.hortifruti.com.br/molho-de-tomate-brasilico-heinz-320g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178919-120-120/Molho de Tomate Brasilico Heinz 320g.jpg",
 "",
 "Mercearia"
 ],
@@ -2439,17 +2461,6 @@
 "Mercearia"
 ],
 [
-"157006",
-"Bebida de Aveia Barista Naveia 1L",
-21.99,
-0,
-"7898994972112",
-"https://www.hortifruti.com.br/bebida-de-aveia-barista-naveia-1l-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178309-120-120/Bebida de Aveia Barista Naveia 1L - Copia.jpg",
-"",
-"Mercearia"
-],
-[
 "154037",
 "Creme de Aveia Nude 200g",
 11.69,
@@ -2457,6 +2468,17 @@
 "7898994939788",
 "https://www.hortifruti.com.br/creme-de-aveia-nude-200g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178603-120-120/Creme de Aveia Nude 200g.jpg",
+"",
+"Mercearia"
+],
+[
+"157006",
+"Bebida de Aveia Barista Naveia 1L",
+21.99,
+0,
+"7898994972112",
+"https://www.hortifruti.com.br/bebida-de-aveia-barista-naveia-1l-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178309-120-120/Bebida de Aveia Barista Naveia 1L - Copia.jpg",
 "",
 "Mercearia"
 ],
@@ -2490,17 +2512,6 @@
 "",
 "https://www.hortifruti.com.br/bebida-de-aveia-sabor-cacau-nude-250ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/164975-120-120/Bebida-de-Aveia-Sabor-Cacau-Nude-250ml.png",
-"",
-"Mercearia"
-],
-[
-"166369",
-"Bebida de Aveia To Go Baunilha Nude 250ml",
-8.99,
-0,
-"7898968764293",
-"https://www.hortifruti.com.br/bebida-de-aveia-to-go-baunilha-nude-250ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/175080-120-120/nude-to-go.jpg",
 "",
 "Mercearia"
 ],
@@ -2648,17 +2659,6 @@
 "Mercearia"
 ],
 [
-"162506",
-"Biscoito Leite Maltado e Coco Piraquê 132g",
-4.99,
-0,
-"7896024761460",
-"https://www.hortifruti.com.br/biscoito-leite-maltado-e-coco-piraque-132g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178376-120-120/Biscoito Leite Maltado e Coco Piraque 132g.jpg",
-"",
-"Mercearia"
-],
-[
 "140930",
 "Biscoito Cookies Bauducco Maxi Chocolate 96g",
 6.99,
@@ -2666,6 +2666,17 @@
 "7891962054124",
 "https://www.hortifruti.com.br/biscoito-cookies-bauducco-maxi-chocolate-96g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/175385-120-120/Cookies-Maxi-Chocolate-96g.jpg",
+"",
+"Mercearia"
+],
+[
+"162506",
+"Biscoito Leite Maltado e Coco Piraquê 132g",
+4.99,
+0,
+"7896024761460",
+"https://www.hortifruti.com.br/biscoito-leite-maltado-e-coco-piraque-132g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178376-120-120/Biscoito Leite Maltado e Coco Piraque 132g.jpg",
 "",
 "Mercearia"
 ],
@@ -2681,13 +2692,13 @@
 "Mercearia"
 ],
 [
-"154841",
-"Biscoito Wafer Limão Piraquê 100g",
-3.99,
+"163982",
+"Biscoito Wafer Maxi Chocolate Bauducco 104g",
+4.39,
 0,
-"7896024760678",
-"https://www.hortifruti.com.br/biscoito-wafer-limao-piraque-100g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177907-120-120/Biscoito-Wafer-Limao-Piraque-100g.jpg",
+"7891962071688",
+"https://www.hortifruti.com.br/biscoito-wafer-maxi-chocolate-bauducco-104g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/174047-120-120/Biscoito Wafer Maxi Chocolate Bauducco 104g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -2703,17 +2714,6 @@
 "Mercearia"
 ],
 [
-"163982",
-"Biscoito Wafer Maxi Chocolate Bauducco 104g",
-4.39,
-0,
-"7891962071688",
-"https://www.hortifruti.com.br/biscoito-wafer-maxi-chocolate-bauducco-104g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174047-120-120/Biscoito Wafer Maxi Chocolate Bauducco 104g.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "119210",
 "Biscoito Globo Salgado 30g",
 6.99,
@@ -2721,6 +2721,17 @@
 "7898939265019",
 "https://www.hortifruti.com.br/biscoito-globo-salgado-30g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/159758-120-120/Biscoito-Globo-Salgado-30G.jpg",
+"",
+"Mercearia"
+],
+[
+"154841",
+"Biscoito Wafer Limão Piraquê 100g",
+3.99,
+0,
+"7896024760678",
+"https://www.hortifruti.com.br/biscoito-wafer-limao-piraque-100g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177907-120-120/Biscoito-Wafer-Limao-Piraque-100g.jpg",
 "",
 "Mercearia"
 ],
@@ -2736,17 +2747,6 @@
 "Mercearia"
 ],
 [
-"146278",
-"Biscoito Bauducco Choco Biscuit Chocolate ao Leite 80g",
-8.99,
-0,
-"7891962056500",
-"https://www.hortifruti.com.br/biscoito-bauducco-choco-biscuit-chocolate-ao-leite-80g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178459-120-120/Biscoito Bauducco Choco Biscuit Chocolate ao Leite 80g.jpg",
-"",
-"Mercearia"
-],
-[
 "161290",
 "Biscoito Salgadinho Piraquê 100g",
 4.99,
@@ -2754,6 +2754,17 @@
 "7896024720115",
 "https://www.hortifruti.com.br/biscoito-salgadinho-piraque-100g-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177910-120-120/Biscoito Salgadinho Piraque 100g.jpg",
+"",
+"Mercearia"
+],
+[
+"146278",
+"Biscoito Bauducco Choco Biscuit Chocolate ao Leite 80g",
+8.99,
+0,
+"7891962056500",
+"https://www.hortifruti.com.br/biscoito-bauducco-choco-biscuit-chocolate-ao-leite-80g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178459-120-120/Biscoito Bauducco Choco Biscuit Chocolate ao Leite 80g.jpg",
 "",
 "Mercearia"
 ],
@@ -2769,17 +2780,6 @@
 "Mercearia"
 ],
 [
-"135570",
-"Biscoito Queijinho Piraquê 100g",
-4.99,
-0,
-"7896024720207",
-"https://www.hortifruti.com.br/biscoito-queijinho-piraque-100g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177911-120-120/Biscoito Queijinho Piraque 100g.jpg",
-"",
-"Mercearia"
-],
-[
 "162505",
 "Biscoito Leite Maltado Light Piraquê 132g",
 4.99,
@@ -2791,13 +2791,13 @@
 "Mercearia"
 ],
 [
-"165432",
-"Biscoito de Inhame Crac Realimentare 40g",
-10.99,
+"135570",
+"Biscoito Queijinho Piraquê 100g",
+4.99,
 0,
-"7898975356016",
-"https://www.hortifruti.com.br/biscoito-de-inhame-crac-realimentare-40g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174023-120-120/Biscoito de Inhame Crac Realimentare 40g.jpg.jpg",
+"7896024720207",
+"https://www.hortifruti.com.br/biscoito-queijinho-piraque-100g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177911-120-120/Biscoito Queijinho Piraque 100g.jpg",
 "",
 "Mercearia"
 ],
@@ -2820,6 +2820,17 @@
 "7891962071701",
 "https://www.hortifruti.com.br/biscoito-wafer-chocolate-com-avela-bauducco-92g-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/160028-120-120/Biscoito-Wafer-Chocolate-com-Avela-Bauducco-92g.png",
+"",
+"Mercearia"
+],
+[
+"165432",
+"Biscoito de Inhame Crac Realimentare 40g",
+10.99,
+0,
+"7898975356016",
+"https://www.hortifruti.com.br/biscoito-de-inhame-crac-realimentare-40g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/174023-120-120/Biscoito de Inhame Crac Realimentare 40g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -2857,17 +2868,6 @@
 "Mercearia"
 ],
 [
-"107181",
-"Biscoito De Coco Sem Glúten Aruba 100g",
-8.99,
-0,
-"7898940571017",
-"https://www.hortifruti.com.br/biscoito-de-coco-sem-gluten-aruba-100g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177645-120-120/Biscoito de Coco Sem Gluten Aruba 100g.jpg",
-"",
-"Mercearia"
-],
-[
 "152766",
 "Biscoito Oreo Recheado Original 90g",
 5.99,
@@ -2879,13 +2879,13 @@
 "Mercearia"
 ],
 [
-"110942",
-"Biscoito Sem Glúten Sabor Chocolate Aruba 100g",
+"107181",
+"Biscoito De Coco Sem Glúten Aruba 100g",
 8.99,
 0,
-"7898940571307",
-"https://www.hortifruti.com.br/biscoito-sem-gluten-sabor-chocolate-aruba-100g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177649-120-120/Biscoito Sem Gluten Sabor Chocolate Aruba 100g.jpg",
+"7898940571017",
+"https://www.hortifruti.com.br/biscoito-de-coco-sem-gluten-aruba-100g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177645-120-120/Biscoito de Coco Sem Gluten Aruba 100g.jpg",
 "",
 "Mercearia"
 ],
@@ -2897,6 +2897,28 @@
 "7896024761644",
 "https://www.hortifruti.com.br/biscoito-maizena-integral-piraque-175g-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178378-120-120/Biscoito Maizena Integral Piraque 175g.jpg",
+"",
+"Mercearia"
+],
+[
+"119211",
+"Biscoito Globo Doce 30g",
+6.99,
+0,
+"7898939265026",
+"https://www.hortifruti.com.br/biscoito-globo-doce-30g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/157775-120-120/Biscoito-Globo-Doce-30G.jpg",
+"",
+"Mercearia"
+],
+[
+"110942",
+"Biscoito Sem Glúten Sabor Chocolate Aruba 100g",
+8.99,
+0,
+"7898940571307",
+"https://www.hortifruti.com.br/biscoito-sem-gluten-sabor-chocolate-aruba-100g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177649-120-120/Biscoito Sem Gluten Sabor Chocolate Aruba 100g.jpg",
 "",
 "Mercearia"
 ],
@@ -2967,17 +2989,6 @@
 "Mercearia"
 ],
 [
-"121367",
-"Biscoito Champanhe Bauducco 150g",
-16.99,
-0,
-"7891962035451",
-"https://www.hortifruti.com.br/biscoito-champanhe-bauducco-150g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178361-120-120/Biscoito Champanhe Bauducco 150g.jpg",
-"",
-"Mercearia"
-],
-[
 "146279",
 "Biscoito Bauducco Choco Biscuit Meio Amargo 80g",
 8.99,
@@ -2985,6 +2996,17 @@
 "7891962056678",
 "https://www.hortifruti.com.br/biscoito-bauducco-choco-biscuit-meio-amargo-80g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178460-120-120/Biscoito Bauducco Choco Biscuit Meio Amargo 80g.jpg",
+"",
+"Mercearia"
+],
+[
+"121367",
+"Biscoito Champanhe Bauducco 150g",
+16.99,
+0,
+"7891962035451",
+"https://www.hortifruti.com.br/biscoito-champanhe-bauducco-150g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178361-120-120/Biscoito Champanhe Bauducco 150g.jpg",
 "",
 "Mercearia"
 ],
@@ -3145,7 +3167,7 @@
 [
 "104744",
 "Maionese Hellmann's 500g",
-12.99,
+13.49,
 0,
 "7894000050034",
 "https://www.hortifruti.com.br/maionese-hellmann-s-500g/p",
@@ -3167,7 +3189,7 @@
 [
 "146448",
 "Maionese Heinz Tradicional 390g",
-17.49,
+15.99,
 0,
 "7896102583182",
 "https://www.hortifruti.com.br/maionese-heinz-tradicional-390g/p",
@@ -3211,7 +3233,7 @@
 [
 "114412",
 "Ketchup Heinz Tradicional 397g",
-18.49,
+16.99,
 0,
 "7896102503708",
 "https://www.hortifruti.com.br/ketchup-heinz-tradicional-397g/p",
@@ -3506,17 +3528,6 @@
 "Mercearia"
 ],
 [
-"152783",
-"Pão de Forma Tradicional PlusVita 480g",
-10.99,
-0,
-"7896002306348",
-"https://www.hortifruti.com.br/pao-de-forma-tradicional-plusvita-480g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177543-120-120/Pao de Forma Original PlusVita 480g.jpg",
-"",
-"Mercearia"
-],
-[
 "157683",
 "Pão de Forma Grãos Bauducco 390g",
 14.29,
@@ -3546,17 +3557,6 @@
 "",
 "https://www.hortifruti.com.br/pao-de-forma-integral-plus-vita-480g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/164699-120-120/Pao-de-Forma-Integral-Plus-Vita-480g.png",
-"",
-"Mercearia"
-],
-[
-"139252",
-"Pão de Forma Original Wickbold do Forno Pacote 500g",
-14.69,
-0,
-"7896066301419",
-"https://www.hortifruti.com.br/pao-de-forma-original-wickbold-do-forno-pacote-500g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178944-120-120/Pao de Forma Original Wickbold do Forno Pacote 500g.jpg",
 "",
 "Mercearia"
 ],
@@ -3816,7 +3816,7 @@
 [
 "147711",
 "Papel Higiênico Folha Dupla Neve 16 Rolos",
-39.99,
+36.99,
 0,
 "7891172432026",
 "https://www.hortifruti.com.br/papel-higienico-folha-dupla-neve-16-rolos/p",
@@ -4100,17 +4100,6 @@
 "Mercearia"
 ],
 [
-"106810",
-"Chocolate Lindt Excellence Barra Dark Laranja 100g",
-43.99,
-0,
-"3046920028370",
-"https://www.hortifruti.com.br/chocolate-lindt-excellence-barra-dark-laranja-100g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174740-120-120/6686edfde6ec89001a5fc09e_1.jpg.jpg",
-"",
-"Mercearia"
-],
-[
 "156368",
 "Chocolate Laka e Oreo Lacta 80g",
 11.99,
@@ -4118,6 +4107,17 @@
 "7622210674357",
 "https://www.hortifruti.com.br/chocolate-laka-e-oreo-lacta-80g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178471-120-120/Chocolate Laka e Oreo Lacta 80g.jpg",
+"",
+"Mercearia"
+],
+[
+"106810",
+"Chocolate Lindt Excellence Barra Dark Laranja 100g",
+43.99,
+0,
+"3046920028370",
+"https://www.hortifruti.com.br/chocolate-lindt-excellence-barra-dark-laranja-100g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/174740-120-120/6686edfde6ec89001a5fc09e_1.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -4265,17 +4265,6 @@
 "Mercearia"
 ],
 [
-"153895",
-"Wafer de Chocolate Bis Black 100,8g",
-8.99,
-0,
-"7622210833389",
-"https://www.hortifruti.com.br/wafer-de-chocolate-bis-black-100-8g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178042-120-120/Wafer Chocolate Bis Black 100.8g.jpg",
-"",
-"Mercearia"
-],
-[
 "141185",
 "Bolinho Ana Maria Tradicional com Gotas de Chocolate 70g",
 5.99,
@@ -4283,6 +4272,17 @@
 "7896002363259",
 "https://www.hortifruti.com.br/bolinho-ana-maria-tradicional-com-gotas-de-chocolate-70g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178394-120-120/Bolinho Ana Maria Tradicional com Gotas de Chocolate 70g.jpg",
+"",
+"Mercearia"
+],
+[
+"153895",
+"Wafer de Chocolate Bis Black 100,8g",
+8.99,
+0,
+"7622210833389",
+"https://www.hortifruti.com.br/wafer-de-chocolate-bis-black-100-8g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178042-120-120/Wafer Chocolate Bis Black 100.8g.jpg",
 "",
 "Mercearia"
 ],
@@ -4309,6 +4309,17 @@
 "Mercearia"
 ],
 [
+"167842",
+"Bebida Láctea YOPRO UHT 23g Chocolate 250ml",
+13.99,
+0,
+"7891025125167",
+"https://www.hortifruti.com.br/bebida-lactea-yopro-uht-23g-chocolate-250ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176456-120-120/7891025125167_01.jpg",
+"",
+"Mercearia"
+],
+[
 "143905",
 "Madeleine Longa com Chocolate Paderrí Pacote 200g",
 16.99,
@@ -4316,17 +4327,6 @@
 "7899985000388",
 "https://www.hortifruti.com.br/madeleine-longa-com-chocolate-paderri-pacote-200g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177356-120-120/Madeleine Longa com Chocolate Paderri Pacote 200g.jpg",
-"",
-"Mercearia"
-],
-[
-"143906",
-"Crepe De Chocolate Paderrí 192G",
-19.99,
-0,
-"",
-"https://www.hortifruti.com.br/crepe-de-chocolate-paderri-192g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/169467-120-120/Crepe-De-Chocolate-Paderri-192G.jpg",
 "",
 "Mercearia"
 ],
@@ -4349,6 +4349,17 @@
 "7891962031170",
 "https://www.hortifruti.com.br/bolinho-sabor-duplo-chocolate-bauducco-40g-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178396-120-120/Bolinho sabor Duplo Chocolate Bauducco 40g.jpg",
+"",
+"Mercearia"
+],
+[
+"143906",
+"Crepe De Chocolate Paderrí 192G",
+19.99,
+0,
+"",
+"https://www.hortifruti.com.br/crepe-de-chocolate-paderri-192g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/169467-120-120/Crepe-De-Chocolate-Paderri-192G.jpg",
 "",
 "Mercearia"
 ],
@@ -4441,6 +4452,17 @@
 "Mercearia"
 ],
 [
+"158045",
+"Barra de Chocolate ao Leite Hershey's 82g",
+11.49,
+0,
+"7899970404023",
+"https://www.hortifruti.com.br/barra-de-chocolate-ao-leite-hershey-s-82g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176888-120-120/Barra de Chocolate ao Leite Hershey's 82g.jpg",
+"",
+"Mercearia"
+],
+[
 "167766",
 "Barra de Proteína Almond Chocolate Australia 70g",
 23.99,
@@ -4485,17 +4507,6 @@
 "Mercearia"
 ],
 [
-"158045",
-"Barra de Chocolate ao Leite Hershey's 82g",
-11.49,
-0,
-"7899970404023",
-"https://www.hortifruti.com.br/barra-de-chocolate-ao-leite-hershey-s-82g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176888-120-120/Barra de Chocolate ao Leite Hershey's 82g.jpg",
-"",
-"Mercearia"
-],
-[
 "164462",
 "Panetone Gotas de Chocolate Casa Suíça 400g",
 22.99,
@@ -4503,50 +4514,6 @@
 "7897173098605",
 "https://www.hortifruti.com.br/panetones-gotas-de-chocolate-casa-suica-400g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178763-120-120/Panetone Gotas de Chocolate Casa Suica 400g.jpg",
-"",
-"Mercearia"
-],
-[
-"161256",
-"Suplemento Whey Protein Concentrado Chocolate Dux 450g",
-189.9,
-0,
-"7898641073759",
-"https://www.hortifruti.com.br/suplemento-whey-protein-concentrado-chocolate-dux-450g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/175975-120-120/71obvttS8OL._UF10001000_QL80_--2-.jpg",
-"",
-"Mercearia"
-],
-[
-"167659",
-"Panettone Gotas de Chocolate Lindt 400g",
-109.99,
-0,
-"7908492701425",
-"https://www.hortifruti.com.br/panettone-gotas-de-chocolate-lindt-400g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178766-120-120/Panettone Gotas de Chocolate Lindt 400g.jpg",
-"",
-"Mercearia"
-],
-[
-"156892",
-"Sorvete 3 Chocolates Lacta 1,5l",
-35.99,
-0,
-"7899975800769",
-"https://www.hortifruti.com.br/sorvete-3-chocolates-lacta-1-5l/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/173630-120-120/Sorvete 3 chocolates Lacta 1,5l.jpg.jpg",
-"",
-"Mercearia"
-],
-[
-"123719",
-"Caixa de Bombons Chocolate Lindt Lindor ao Leite 200g com 16 unidades",
-89.99,
-0,
-"7610400068505",
-"https://www.hortifruti.com.br/caixa-de-bombons-chocolate-lindt-lindor-ao-leite-200g-com-16-unidades/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174575-120-120/Chocolate-ao-Leite-com-Recheio-Cremoso-Lindt-Lindor-200g.jpg.jpg",
 "",
 "Mercearia"
 ],
@@ -4606,6 +4573,50 @@
 "Mercearia"
 ],
 [
+"123719",
+"Caixa de Bombons Chocolate Lindt Lindor ao Leite 200g com 16 unidades",
+89.99,
+0,
+"7610400068505",
+"https://www.hortifruti.com.br/caixa-de-bombons-chocolate-lindt-lindor-ao-leite-200g-com-16-unidades/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/174575-120-120/Chocolate-ao-Leite-com-Recheio-Cremoso-Lindt-Lindor-200g.jpg.jpg",
+"",
+"Mercearia"
+],
+[
+"161256",
+"Suplemento Whey Protein Concentrado Chocolate Dux 450g",
+189.9,
+0,
+"7898641073759",
+"https://www.hortifruti.com.br/suplemento-whey-protein-concentrado-chocolate-dux-450g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/175975-120-120/71obvttS8OL._UF10001000_QL80_--2-.jpg",
+"",
+"Mercearia"
+],
+[
+"167659",
+"Panettone Gotas de Chocolate Lindt 400g",
+109.99,
+0,
+"7908492701425",
+"https://www.hortifruti.com.br/panettone-gotas-de-chocolate-lindt-400g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178766-120-120/Panettone Gotas de Chocolate Lindt 400g.jpg",
+"",
+"Mercearia"
+],
+[
+"156892",
+"Sorvete 3 Chocolates Lacta 1,5l",
+35.99,
+0,
+"7899975800769",
+"https://www.hortifruti.com.br/sorvete-3-chocolates-lacta-1-5l/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/173630-120-120/Sorvete 3 chocolates Lacta 1,5l.jpg.jpg",
+"",
+"Mercearia"
+],
+[
 "161258",
 "Suplemento Whey Protein Isolado Chocolate Dux 450g",
 259.9,
@@ -4626,6 +4637,17 @@
 "https://hortifrutibr.vtexassets.com/arquivos/ids/175184-120-120/225634_EMB_AGTAL-SALGADINHO_100G_FRENTE-Photoroom.jpg",
 "",
 "Mercearia"
+],
+[
+"121853",
+"Leite Integral Ninho 1L",
+8.89,
+0,
+"7898215157403",
+"https://www.hortifruti.com.br/leite-integral-ninho-1l/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178411-120-120/Leite Integral Ninho 1L.jpg",
+"",
+"Laticínios"
 ],
 [
 "132693",
@@ -4705,17 +4727,6 @@
 "Laticínios"
 ],
 [
-"117625",
-"Leite de Coco Sococo 200ml",
-8.99,
-0,
-"7896004400075",
-"https://www.hortifruti.com.br/leite-de-coco-sococo-200ml-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177209-120-120/Leite-de-Coco-Sococo-200ml.jpg",
-"",
-"Laticínios"
-],
-[
 "121855",
 "Leite Levinho Semi Desnatado Ninho 1L",
 8.89,
@@ -4727,13 +4738,13 @@
 "Laticínios"
 ],
 [
-"126776",
-"Leite em Pó Desnatado Molico 280g",
-24.99,
+"117625",
+"Leite de Coco Sococo 200ml",
+8.99,
 0,
-"7891000101506",
-"https://www.hortifruti.com.br/leite-em-po-desnatado-molico-280g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176933-120-120/Leite-em-Po-Desnatado-Molico-280g--1-.jpg",
+"7896004400075",
+"https://www.hortifruti.com.br/leite-de-coco-sococo-200ml-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177209-120-120/Leite-de-Coco-Sococo-200ml.jpg",
 "",
 "Laticínios"
 ],
@@ -4745,6 +4756,17 @@
 "7898215151760",
 "https://www.hortifruti.com.br/leite-uht-semidesnatado-piracanjuba-1l/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178122-120-120/Leite-UHT-Semidesnatado-Piracanjuba-1L.jpg",
+"",
+"Laticínios"
+],
+[
+"126776",
+"Leite em Pó Desnatado Molico 280g",
+23.99,
+0,
+"7891000101506",
+"https://www.hortifruti.com.br/leite-em-po-desnatado-molico-280g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176933-120-120/Leite-em-Po-Desnatado-Molico-280g--1-.jpg",
 "",
 "Laticínios"
 ],
@@ -4778,6 +4800,17 @@
 "7898080640611",
 "https://www.hortifruti.com.br/leite-integral-italac-1l/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177800-120-120/Leite Integral Italac 1L.jpg",
+"",
+"Laticínios"
+],
+[
+"132695",
+"Leite UHT Desnatado Piracanjuba 1L",
+7.99,
+0,
+"7898215151722",
+"https://www.hortifruti.com.br/leite-uht-desnatado-piracanjuba-1l-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178124-120-120/Leite UHT Desnatado Piracanjuba 1L.jpg",
 "",
 "Laticínios"
 ],
@@ -4837,6 +4870,17 @@
 "Laticínios"
 ],
 [
+"134173",
+"Leite Condensado Piracanjuba 395g",
+10.79,
+0,
+"7898215152002",
+"https://www.hortifruti.com.br/leite-condensado-piracanjuba-395g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178128-120-120/Foto 2 Leite Condensado Piracanjuba 395g.jpg",
+"",
+"Laticínios"
+],
+[
 "166206",
 "Leite de Coco Tradicional Brascoco 200ml",
 5.99,
@@ -4844,17 +4888,6 @@
 "7897574147506",
 "https://www.hortifruti.com.br/leite-de-coco-tradicional-brascoco-200ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/174967-120-120/Leite-de-Coco-Tradicional-Brascoco-200ml.jpg",
-"",
-"Laticínios"
-],
-[
-"134173",
-"Leite Condensado Piracanjuba 395g",
-10.49,
-0,
-"7898215152002",
-"https://www.hortifruti.com.br/leite-condensado-piracanjuba-395g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178128-120-120/Foto 2 Leite Condensado Piracanjuba 395g.jpg",
 "",
 "Laticínios"
 ],
@@ -4960,7 +4993,7 @@
 [
 "105267",
 "Creme de Leite Nestlé Tradicional 200g",
-6.49,
+5.99,
 0,
 "7891000126905",
 "https://www.hortifruti.com.br/creme-de-leite-nestle-tradicional-200g/p",
@@ -4982,11 +5015,22 @@
 [
 "134960",
 "Creme de Leite Italac 200g",
-4.49,
+4.29,
 0,
 "7898080640222",
 "https://www.hortifruti.com.br/creme-de-leite-italac-200g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/174936-120-120/Creme-de-Leite-Italac-Leve-200g.jpg.jpg",
+"",
+"Laticínios"
+],
+[
+"104692",
+"Creme de Leite Nestlé Tradicional 300g",
+10.69,
+0,
+"7891000120101",
+"https://www.hortifruti.com.br/creme-de-leite-nestle-tradicional-300g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177203-120-120/Creme-de-Leite-Nestle-Tradicional-300g.jpg",
 "",
 "Laticínios"
 ],
@@ -5002,17 +5046,6 @@
 "Laticínios"
 ],
 [
-"104692",
-"Creme de Leite Nestlé Tradicional 300g",
-11.99,
-0,
-"7891000120101",
-"https://www.hortifruti.com.br/creme-de-leite-nestle-tradicional-300g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177203-120-120/Creme-de-Leite-Nestle-Tradicional-300g.jpg",
-"",
-"Laticínios"
-],
-[
 "148466",
 "Creme de Leite Fresco Fiore 450g",
 39.99,
@@ -5024,6 +5057,17 @@
 "Laticínios"
 ],
 [
+"134172",
+"Creme de Leite Piracanjuba 200g",
+5.39,
+0,
+"7898215151784",
+"https://www.hortifruti.com.br/creme-de-leite-piracanjuba-200g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178131-120-120/Creme de Leite Piracanjuba 200g.jpg",
+"",
+"Laticínios"
+],
+[
 "104138",
 "Creme de Leite Verde Campo 500g",
 38.99,
@@ -5031,17 +5075,6 @@
 "7898205920222",
 "https://www.hortifruti.com.br/creme-de-leite-verde-campo-500g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/168961-120-120/Creme-de-Leite-Verde-Campo-500g.jpg",
-"",
-"Laticínios"
-],
-[
-"134172",
-"Creme de Leite Piracanjuba 200g",
-5.49,
-0,
-"7898215151784",
-"https://www.hortifruti.com.br/creme-de-leite-piracanjuba-200g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178131-120-120/Creme de Leite Piracanjuba 200g.jpg",
 "",
 "Laticínios"
 ],
@@ -5112,17 +5145,6 @@
 "Laticínios"
 ],
 [
-"104627",
-"Doce de Leite Viçosa 400g Doce De Leite Vicosa 400G",
-39.59,
-0,
-"7896706900422",
-"https://www.hortifruti.com.br/doce-de-leite-vicosa-400g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177776-120-120/Doce de Leite Vicosa 400g.jpg",
-"",
-"Laticínios"
-],
-[
 "168004",
 "Pavê de Doce de Leite (160g)",
 10.99,
@@ -5130,6 +5152,17 @@
 "",
 "https://www.hortifruti.com.br/pave-de-doce-de-leite--160g-/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177753-120-120/Pave de Doce de Leite.jpg",
+"",
+"Laticínios"
+],
+[
+"104627",
+"Doce de Leite Viçosa 400g Doce De Leite Vicosa 400G",
+39.59,
+0,
+"7896706900422",
+"https://www.hortifruti.com.br/doce-de-leite-vicosa-400g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177776-120-120/Doce de Leite Vicosa 400g.jpg",
 "",
 "Laticínios"
 ],
@@ -5145,17 +5178,6 @@
 "Laticínios"
 ],
 [
-"147103",
-"Pudim de Leite (900g)",
-46.9,
-0,
-"",
-"https://www.hortifruti.com.br/pudim-de-leite--900g-/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178514-120-120/Pudim-de-Leite--900g-.jpg",
-"",
-"Laticínios"
-],
-[
 "154476",
 "Doce Pastoso com Leite Reserva de Minas 400g",
 15.99,
@@ -5163,6 +5185,17 @@
 "7898125760021",
 "https://www.hortifruti.com.br/doce-pastoso-com-leite-reserva-de-minas-400g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/175312-120-120/doce-pastoso-com-leite.jpg",
+"",
+"Laticínios"
+],
+[
+"147103",
+"Pudim de Leite (900g)",
+46.9,
+0,
+"",
+"https://www.hortifruti.com.br/pudim-de-leite--900g-/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178514-120-120/Pudim-de-Leite--900g-.jpg",
 "",
 "Laticínios"
 ],
@@ -5497,17 +5530,6 @@
 "Laticínios"
 ],
 [
-"150017",
-"Frango Desossado Recheado de Presunto e Queijo Tomate Seco com Ameixa e Nozes Unidade",
-109.98,
-0,
-"",
-"https://www.hortifruti.com.br/frango-desossado-recheado-de-presunto-e-queijo-tomate-seco-com-ameixa-e-nozes-unidade/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/163795-120-120/Frango-Desossado-Recheado-de-Presunto-e-Queijo-Tomate-Seco-com-Ameixa-e-Nozes-Unidade.jpg",
-"",
-"Laticínios"
-],
-[
 "150016",
 "Frango Desossado Temperado Recheado com Presunto, Queijo e Nozes Unidade",
 109.98,
@@ -5515,6 +5537,17 @@
 "",
 "https://www.hortifruti.com.br/frango-desossado-temperado-recheado-com-presunto--queijo-e-nozes-unidade/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/162958-120-120/Frango-Desossado-Temperado-Recheado-com-Presunto-Queijo-e-Nozes-Unidade.jpg",
+"",
+"Laticínios"
+],
+[
+"150017",
+"Frango Desossado Recheado de Presunto e Queijo Tomate Seco com Ameixa e Nozes Unidade",
+109.98,
+0,
+"",
+"https://www.hortifruti.com.br/frango-desossado-recheado-de-presunto-e-queijo-tomate-seco-com-ameixa-e-nozes-unidade/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/163795-120-120/Frango-Desossado-Recheado-de-Presunto-e-Queijo-Tomate-Seco-com-Ameixa-e-Nozes-Unidade.jpg",
 "",
 "Laticínios"
 ],
@@ -5543,7 +5576,7 @@
 [
 "150185",
 "Iogurte Natural Integral Danone 160g",
-5.79,
+5.49,
 0,
 "7891025120230",
 "https://www.hortifruti.com.br/iogurte-natural-integral-danone-160g/p",
@@ -5554,7 +5587,7 @@
 [
 "150183",
 "Iogurte Natural Desnatado Danone 160g",
-5.79,
+5.69,
 0,
 "7891025120223",
 "https://www.hortifruti.com.br/iogurte-natural-desnatado-danone-160g/p",
@@ -5574,17 +5607,6 @@
 "Laticínios"
 ],
 [
-"132047",
-"Iogurte Grego 0% Gordura Natural sem Lactose Yorgus 130g",
-11.49,
-0,
-"7898571520330",
-"https://www.hortifruti.com.br/iogurte-grego-0--gordura-natural-sem-lactose-yorgus-130g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174638-120-120/Iogurte-Grego-0--Gordura-Natural-sem-Lactose-Yorgus-130g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
 "155690",
 "Iogurte Grego sabor Frutas Vermelhas Danone 90g",
 3.99,
@@ -5592,17 +5614,6 @@
 "7891025123057",
 "https://www.hortifruti.com.br/iogurte-grego-sabor-frutas-vermelhas-danone-90g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/174875-120-120/Iogurte Grego sabor Frutas Vermelhas Danone 90g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
-"142474",
-"Iogurte Natural sem Lactose Yorgus 500g",
-39.99,
-0,
-"7898571520675",
-"https://www.hortifruti.com.br/iogurte-natural-sem-lactose-yorgus-500g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174459-120-120/Iogurte-Natural-Sem-Lactose-Yorgus-500g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -5631,7 +5642,7 @@
 [
 "139892",
 "Iogurte Grego Integral Sabor Baunilha Yorgus 130g",
-11.49,
+10.99,
 0,
 "7898571520569",
 "https://www.hortifruti.com.br/iogurte-grego-integral-sabor-baunilha-yorgus-130g/p",
@@ -5675,7 +5686,7 @@
 [
 "119867",
 "Iogurte Zero Sabor Frutas Silvestres Yorgus 130g",
-11.49,
+10.99,
 0,
 "7898571520316",
 "https://www.hortifruti.com.br/iogurte-zero-sabor-frutas-silvestres-yorgus-130g/p",
@@ -5697,7 +5708,7 @@
 [
 "115835",
 "Iogurte de Banana, Mamão e Maçã Lacfree Verde Campo 500g",
-14.49,
+13.99,
 0,
 "7898205923940",
 "https://www.hortifruti.com.br/iogurte-de-banana--mamao-e-maca-lacfree-verde-campo-500g/p",
@@ -5708,7 +5719,7 @@
 [
 "134561",
 "Iogurte Zero Lactose Morango Yorgus 130g",
-11.49,
+10.99,
 0,
 "7898571520439",
 "https://www.hortifruti.com.br/iogurte-zero-lactose-morango-yorgus-130g/p",
@@ -5730,22 +5741,11 @@
 [
 "139891",
 "Iogurte Grego Integral Coco Yorgus 130g",
-11.49,
+10.99,
 0,
 "7898571520552",
 "https://www.hortifruti.com.br/iogurte-grego-integral-coco-yorgus-130g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/174635-120-120/Iogurte-Grego-Integral-Sabor-Coco-Yorgus-130g.jpg.jpg",
-"",
-"Laticínios"
-],
-[
-"157028",
-"Iogurte de Morango Corpus Danone 800g",
-20.99,
-0,
-"7891025124177",
-"https://www.hortifruti.com.br/iogurte-de-morango-corpus-danone-800g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178767-120-120/Iogurte de Morango Corpus Danone 800g.jpg",
 "",
 "Laticínios"
 ],
@@ -5761,13 +5761,13 @@
 "Laticínios"
 ],
 [
-"157027",
-"Iogurte de Ameixa Zero Lactose Activia 800g",
-24.99,
+"157028",
+"Iogurte de Morango Corpus Danone 800g",
+20.99,
 0,
-"7891025124023",
-"https://www.hortifruti.com.br/iogurte-de-ameixa-zero-lactose-activia-800g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/163386-120-120/Iogurte-de-Ameixa-Zero-Lactose-Activia-800g.jpg",
+"7891025124177",
+"https://www.hortifruti.com.br/iogurte-de-morango-corpus-danone-800g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178767-120-120/Iogurte de Morango Corpus Danone 800g.jpg",
 "",
 "Laticínios"
 ],
@@ -5785,7 +5785,7 @@
 [
 "119866",
 "Iogurte Zero com Mel Yorgus 130g",
-11.49,
+10.99,
 0,
 "7898571520125",
 "https://www.hortifruti.com.br/iogurte-zero-com-mel-yorgus-130g/p",
@@ -5794,13 +5794,13 @@
 "Laticínios"
 ],
 [
-"163515",
-"Iogurte com Proteína Original Danone 160g",
-6.99,
+"157027",
+"Iogurte de Ameixa Zero Lactose Activia 800g",
+24.99,
 0,
-"7891025124603",
-"https://www.hortifruti.com.br/iogurte-com-proteina-original-danone-160g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174110-120-120/Iogurte-com-Proteina-original-Danone-160g.jpg.jpg",
+"7891025124023",
+"https://www.hortifruti.com.br/iogurte-de-ameixa-zero-lactose-activia-800g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/163386-120-120/Iogurte-de-Ameixa-Zero-Lactose-Activia-800g.jpg",
 "",
 "Laticínios"
 ],
@@ -5816,13 +5816,13 @@
 "Laticínios"
 ],
 [
-"157725",
-"Iogurte Natural Whey Tradicional Verde Campo 140g",
-12.49,
+"163515",
+"Iogurte com Proteína Original Danone 160g",
+6.99,
 0,
-"7898205925388",
-"https://www.hortifruti.com.br/iogurte-natural-whey-tradicional-verde-campo-140g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/164336-120-120/Iogurte-Natural-Whey-Tradicional-Verde-Campo-140g.jpg",
+"7891025124603",
+"https://www.hortifruti.com.br/iogurte-com-proteina-original-danone-160g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/174110-120-120/Iogurte-com-Proteina-original-Danone-160g.jpg.jpg",
 "",
 "Laticínios"
 ],
@@ -5849,6 +5849,17 @@
 "Laticínios"
 ],
 [
+"157725",
+"Iogurte Natural Whey Tradicional Verde Campo 140g",
+12.49,
+0,
+"7898205925388",
+"https://www.hortifruti.com.br/iogurte-natural-whey-tradicional-verde-campo-140g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/164336-120-120/Iogurte-Natural-Whey-Tradicional-Verde-Campo-140g.jpg",
+"",
+"Laticínios"
+],
+[
 "121850",
 "Iogurte Líquido Danone Morango 170g",
 5.49,
@@ -5871,17 +5882,6 @@
 "Laticínios"
 ],
 [
-"168002",
-"Iogurte Whey 21 Fibras Açaí Verde Campo 250g",
-16.99,
-0,
-"7898205925845",
-"https://www.hortifruti.com.br/iogurte-whey-21-fibras-acai-verde-campo-250g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176818-120-120/Iogurte-Whey-21-Fibras-Acai-Verde-Campo-250g.jpg",
-"",
-"Laticínios"
-],
-[
 "157025",
 "Iogurte de Morango Zero Lactose Activia 800g",
 24.99,
@@ -5889,6 +5889,17 @@
 "7891025124030",
 "https://www.hortifruti.com.br/iogurte-de-morango-zero-lactose-activia-800g-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/163966-120-120/Iogurte-de-Morango-Zero-Lactose-Activia-800g.jpg",
+"",
+"Laticínios"
+],
+[
+"168002",
+"Iogurte Whey 21 Fibras Açaí Verde Campo 250g",
+16.99,
+0,
+"7898205925845",
+"https://www.hortifruti.com.br/iogurte-whey-21-fibras-acai-verde-campo-250g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176818-120-120/Iogurte-Whey-21-Fibras-Acai-Verde-Campo-250g.jpg",
 "",
 "Laticínios"
 ],
@@ -5981,13 +5992,13 @@
 "Laticínios"
 ],
 [
-"153906",
-"Iogurte Morango Polpa Kids Danone 510g",
-10.99,
+"157726",
+"Iogurte Natural Desnatado Verde Campo 140g",
+5.99,
 0,
-"7891025121640",
-"https://www.hortifruti.com.br/iogurte-morango-polpa-kids-danone-510g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/162732-120-120/Iogurte-Morango-Polpa-Kids-Danone-510g.jpg",
+"7898205925449",
+"https://www.hortifruti.com.br/iogurte-natural-desnatado-verde-campo-140g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178782-120-120/Iogurte Natural Desnatado Verde Campo 140g.jpg",
 "",
 "Laticínios"
 ],
@@ -6003,13 +6014,13 @@
 "Laticínios"
 ],
 [
-"157726",
-"Iogurte Natural Desnatado Verde Campo 140g",
-5.99,
+"153906",
+"Iogurte Morango Polpa Kids Danone 510g",
+10.99,
 0,
-"7898205925449",
-"https://www.hortifruti.com.br/iogurte-natural-desnatado-verde-campo-140g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178782-120-120/Iogurte Natural Desnatado Verde Campo 140g.jpg",
+"7891025121640",
+"https://www.hortifruti.com.br/iogurte-morango-polpa-kids-danone-510g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/162732-120-120/Iogurte-Morango-Polpa-Kids-Danone-510g.jpg",
 "",
 "Laticínios"
 ],
@@ -6082,7 +6093,7 @@
 [
 "139894",
 "Iogurte Yorgus Ultra sem Lactose Sabor Frutas Silvestres 300g",
-17.99,
+16.99,
 0,
 "7898571520583",
 "https://www.hortifruti.com.br/iogurte-yorgus-ultra-sem-lactose-sabor-frutas-silvestres-300g/p",
@@ -6148,7 +6159,7 @@
 [
 "139893",
 "Iogurte Yorgus Ultra sem Lactose Sabor Morango e Banana 300g",
-17.99,
+16.99,
 0,
 "7898571520576",
 "https://www.hortifruti.com.br/iogurte-yorgus-ultra-sem-lactose-sabor-morango-e-banana-300g/p",
@@ -6247,7 +6258,7 @@
 [
 "138673",
 "Requeijão Cremoso Lacfree Verde Campo 180g",
-15.49,
+14.79,
 0,
 "7898205923858",
 "https://www.hortifruti.com.br/requeijao-cremoso-lacfree-verde-campo-180g/p",
@@ -6346,7 +6357,7 @@
 [
 "123240",
 "Requeijao Catupiry Light Copo 200G",
-14.99,
+13.99,
 0,
 "",
 "https://www.hortifruti.com.br/requeijao-catupiry-light-copo-200g/p",
@@ -6379,7 +6390,7 @@
 [
 "138386",
 "Ovos Brancos Embalados com 30 unidades",
-23.99,
+19.99,
 0,
 "7898060040325",
 "https://www.hortifruti.com.br/ovos-brancos-embalados-com-30-unidades/p",
@@ -6390,7 +6401,7 @@
 [
 "100864",
 "Ovos Caipiras Country Ito 10 Unidades",
-17.99,
+15.99,
 0,
 "7898937805064",
 "https://www.hortifruti.com.br/ovos-caipiras-country-ito-10-unidades/p",
@@ -6406,6 +6417,17 @@
 "",
 "https://www.hortifruti.com.br/ovos-organicos--caipira-grandes-fazenda-da-toca-com-10-unidades/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/175558-120-120/fazendadatoca-caipira-10-Photoroom.jpg",
+"",
+"Laticínios"
+],
+[
+"156653",
+"Ovo Caipira Orgânico Raiar com 20 unidades",
+39.99,
+0,
+"7898725610139",
+"https://www.hortifruti.com.br/ovo-caipira-organico-raiar-com-20-unidades/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176174-120-120/ovo_caipira_raiar_c_20_org_grande_1a3d15f3-c146-4ad5-919c-41364f686a7f--1-.jpg",
 "",
 "Laticínios"
 ],
@@ -6522,7 +6544,7 @@
 [
 "124115",
 "Picanha Bovina Maturatta Peça",
-195.86,
+181.86,
 0,
 "",
 "https://www.hortifruti.com.br/picanha-bovina-maturatta-peca/p",
@@ -6720,7 +6742,7 @@
 [
 "102490",
 "Patinho Pedaço",
-38.94,
+39.59,
 0,
 "",
 "https://www.hortifruti.com.br/patinho-pedaco/p",
@@ -6850,6 +6872,17 @@
 "Açougue"
 ],
 [
+"100558",
+"Farinha Branca Alemão 1kg",
+11.99,
+0,
+"7898954007083",
+"https://www.hortifruti.com.br/farinha-branca-alemao-1kg-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178645-120-120/Farinha Branca Alemao 1kg.jpg",
+"",
+"Açougue"
+],
+[
 "120873",
 "Farinha sem Glúten Aminna 500g",
 20.99,
@@ -6868,6 +6901,17 @@
 "7896256081428",
 "https://www.hortifruti.com.br/farinha-de-amendoas-low-carb-natural-life-150g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/164058-120-120/Farinha-De-Amendoas-Natural-Life-150G.jpg",
+"",
+"Açougue"
+],
+[
+"102850",
+"Frango Defumado Perdigão",
+62.98,
+70.78,
+"",
+"https://www.hortifruti.com.br/frango-defumado-perdigao/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176290-120-120/YDRAY-687111-FRANGO-DEFUMADO-PERDIGAO-KG.-Photoroom--1-.jpg",
 "",
 "Açougue"
 ],
@@ -6982,17 +7026,6 @@
 "Açougue"
 ],
 [
-"102423",
-"Filé de Peito de Frango Resfriado",
-13.16,
-0,
-"",
-"https://www.hortifruti.com.br/file-de-peito-de-frango-resfriado/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/175485-120-120/ba003e98e509933e96ad2ea8495d54e5bc506f-Photoroom--1-.jpg",
-"",
-"Açougue"
-],
-[
 "138030",
 "Sobrecoxas Congeladas de Frango Sadia 1kg",
 20.99,
@@ -7000,6 +7033,17 @@
 "7893000005976",
 "https://www.hortifruti.com.br/sobrecoxas-congeladas-de-frango-sadia-1kg/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/174306-120-120/Sobrecoxas-Congeladas-de-Frango-Sadia-1kg.jpg.jpg",
+"",
+"Açougue"
+],
+[
+"102423",
+"Filé de Peito de Frango Resfriado",
+13.16,
+0,
+"",
+"https://www.hortifruti.com.br/file-de-peito-de-frango-resfriado/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/175485-120-120/ba003e98e509933e96ad2ea8495d54e5bc506f-Photoroom--1-.jpg",
 "",
 "Açougue"
 ],
@@ -7059,6 +7103,17 @@
 "Açougue"
 ],
 [
+"105407",
+"Coxa de Frango Congelada Korin 600g",
+13.99,
+0,
+"7893753602422",
+"https://www.hortifruti.com.br/coxa-de-frango-congelada-korin-600g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/175334-120-120/Frango-Bandeja-Congelado_Coxas-Photoroom -1-.jpg",
+"",
+"Açougue"
+],
+[
 "163963",
 "Peito de Frango Desfiado Congelado Nat 400g",
 27.99,
@@ -7092,17 +7147,6 @@
 "Açougue"
 ],
 [
-"162173",
-"Filé de Peito de Frango Orgânico Congelado Korin 700g",
-59.99,
-0,
-"7893753000235",
-"https://www.hortifruti.com.br/file-de-peito-de-frango-organico-congelado-korin-700g-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178670-120-120/File de Peito de Frango Organico Congelado Korin 700g.jpg",
-"",
-"Açougue"
-],
-[
 "102442",
 "Moela de Frango",
 9.6,
@@ -7110,6 +7154,17 @@
 "",
 "https://www.hortifruti.com.br/moela-de-frango/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/162308-120-120/Moela-de-Frango.jpg",
+"",
+"Açougue"
+],
+[
+"162173",
+"Filé de Peito de Frango Orgânico Congelado Korin 700g",
+59.99,
+0,
+"7893753000235",
+"https://www.hortifruti.com.br/file-de-peito-de-frango-organico-congelado-korin-700g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178670-120-120/File de Peito de Frango Organico Congelado Korin 700g.jpg",
 "",
 "Açougue"
 ],
@@ -7158,17 +7213,6 @@
 "Açougue"
 ],
 [
-"163960",
-"Filé de Peito de Frango Congelado Nat 1Kg",
-27.99,
-0,
-"7898506323715",
-"https://www.hortifruti.com.br/file-de-peito-de-frango-congelado-nat-1kg/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/165070-120-120/File-de-Peito-de-Frango-Congelado-Nat-1Kg.jpg",
-"",
-"Açougue"
-],
-[
 "102440",
 "Coxinha da Asa de Frango",
 14.39,
@@ -7187,6 +7231,17 @@
 "",
 "https://www.hortifruti.com.br/sobrecoxa-de-frango-resfriada/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/175506-120-120/b9624d25001e6a44ef8f079ec33dae0ccb5e59-Photoroom--1-.jpg",
+"",
+"Açougue"
+],
+[
+"163960",
+"Filé de Peito de Frango Congelado Nat 1Kg",
+27.99,
+0,
+"7898506323715",
+"https://www.hortifruti.com.br/file-de-peito-de-frango-congelado-nat-1kg/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/165070-120-120/File-de-Peito-de-Frango-Congelado-Nat-1Kg.jpg",
 "",
 "Açougue"
 ],
@@ -7532,6 +7587,17 @@
 "Açougue"
 ],
 [
+"102807",
+"Linguiça tipo Calabresa Enroladinha Perdigão 500g",
+21.99,
+0,
+"7891515631024",
+"https://www.hortifruti.com.br/linguica-tipo-calabresa-enroladinha-perdigao-500g-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177976-120-120/Linguica tipo Calabresa Enroladinha Perdigao 500g.jpg",
+"",
+"Açougue"
+],
+[
 "147463",
 "Linguiça Congelada Fazenda Futuro 250g",
 34.99,
@@ -7631,17 +7697,6 @@
 "Açougue"
 ],
 [
-"169352",
-"Pernil Temperado com Vinho e Espumante Sadia Speciale",
-107.48,
-0,
-"",
-"https://www.hortifruti.com.br/pernil-temperado-com-vinho-e-espumante-sadia-speciale/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178357-120-120/Pernil-Temperado-com-Vinho-e-Espumante-Sadia-Speciale.jpg",
-"",
-"Açougue"
-],
-[
 "106769",
 "Pernil Suíno sem Osso Temperado Congelado Sadia",
 116.97,
@@ -7653,13 +7708,13 @@
 "Açougue"
 ],
 [
-"110028",
-"PERNIL SUINO TEMPERADO PRIETO KG",
-55.19,
+"169352",
+"Pernil Temperado com Vinho e Espumante Sadia Speciale",
+107.48,
 0,
 "",
-"https://www.hortifruti.com.br/pernil-suino-temperado-prieto-kg/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/164983-120-120/Pernil-Suino-Temperado-Prieto-12kg.jpg",
+"https://www.hortifruti.com.br/pernil-temperado-com-vinho-e-espumante-sadia-speciale/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178357-120-120/Pernil-Temperado-com-Vinho-e-Espumante-Sadia-Speciale.jpg",
 "",
 "Açougue"
 ],
@@ -7671,6 +7726,17 @@
 "",
 "https://www.hortifruti.com.br/pernil-de-cordeiro/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/166800-120-120/PERNIL-DE-CORDEIRO-KG.jpg",
+"",
+"Açougue"
+],
+[
+"110028",
+"PERNIL SUINO TEMPERADO PRIETO KG",
+55.19,
+0,
+"",
+"https://www.hortifruti.com.br/pernil-suino-temperado-prieto-kg/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/164983-120-120/Pernil-Suino-Temperado-Prieto-12kg.jpg",
 "",
 "Açougue"
 ],
@@ -7880,17 +7946,6 @@
 "7896601114962",
 "https://www.hortifruti.com.br/lombinho-de-tilapia-chico-bento-frescatto-300g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177795-120-120/Lombinho de Tilapia Chico Bento Frescatto 300g.jpg",
-"",
-"Peixaria"
-],
-[
-"156937",
-"Salmão Defumado Fatiado Natural da Terra 80g",
-37.99,
-0,
-"7908573100024",
-"https://www.hortifruti.com.br/salmao-defumado-fatiado-natural-da-terra-80g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176175-120-120/MKP_DEFUMADO-SALMAO_NEW-1-Photoroom--1---1-.jpg",
 "",
 "Peixaria"
 ],
@@ -8293,7 +8348,7 @@
 [
 "100073",
 "Batata Inglesa Unidade",
-2.08,
+1.6,
 0,
 "",
 "https://www.hortifruti.com.br/batata-inglesa-unidade/p",
@@ -8304,7 +8359,7 @@
 [
 "100072",
 "Batata Doce Unidade",
-2.61,
+2.03,
 0,
 "",
 "https://www.hortifruti.com.br/batata-doce-unidade/p",
@@ -8315,7 +8370,7 @@
 [
 "100070",
 "Batata Baroa Amarela Unidade",
-3.6,
+3.24,
 0,
 "",
 "https://www.hortifruti.com.br/batata-baroa-amarela-unidade/p",
@@ -8379,17 +8434,6 @@
 "Hortifruti"
 ],
 [
-"100074",
-"Batata Calabresa Unidade",
-6.99,
-0,
-"",
-"https://www.hortifruti.com.br/batata-calabresa-unidade/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/156161-120-120/Batata-Calabresa-Unidade.jpg",
-"",
-"Hortifruti"
-],
-[
 "157687",
 "Batata Pringles Original 104g",
 16.99,
@@ -8397,6 +8441,17 @@
 "7896004006277",
 "https://www.hortifruti.com.br/batata-pringles-original-104g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/166109-120-120/Batata-Pringles-Original-104g.jpg",
+"",
+"Hortifruti"
+],
+[
+"100074",
+"Batata Calabresa Unidade",
+6.99,
+0,
+"",
+"https://www.hortifruti.com.br/batata-calabresa-unidade/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/156161-120-120/Batata-Calabresa-Unidade.jpg",
 "",
 "Hortifruti"
 ],
@@ -8590,7 +8645,7 @@
 [
 "100107",
 "Cebola Nacional Unidade",
-3.75,
+3.25,
 0,
 "",
 "https://www.hortifruti.com.br/cebola-nacional-unidade/p",
@@ -8601,7 +8656,7 @@
 [
 "100108",
 "Cebola Roxa Unidade",
-2.8,
+2.38,
 0,
 "",
 "https://www.hortifruti.com.br/cebola-roxa-unidade-1/p",
@@ -8676,17 +8731,6 @@
 "Hortifruti"
 ],
 [
-"128785",
-"Alho e Cebola Garlic Foods 200g",
-12.99,
-0,
-"7898924579145",
-"https://www.hortifruti.com.br/alho-e-cebola-garlic-foods-200g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178203-120-120/Alho e Cebola Garlic Foods 200g.jpg",
-"",
-"Hortifruti"
-],
-[
 "164048",
 "Farofa Tradicional de Cebola Sekiama 245g",
 23.99,
@@ -8698,13 +8742,13 @@
 "Hortifruti"
 ],
 [
-"101723",
-"Polpa de Tomate com Cebola e Manjericão Paganini 690g",
-31.99,
+"128785",
+"Alho e Cebola Garlic Foods 200g",
+12.99,
 0,
-"7898152990057",
-"https://www.hortifruti.com.br/polpa-de-tomate-cebola-e-manjericao-paganini-vidro-690g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/175803-120-120/site_paganini_polpa_di_pomodorocipollabasilico-668ea0ae772d5-md-Photoroom--1-.jpg",
+"7898924579145",
+"https://www.hortifruti.com.br/alho-e-cebola-garlic-foods-200g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178203-120-120/Alho e Cebola Garlic Foods 200g.jpg",
 "",
 "Hortifruti"
 ],
@@ -8716,6 +8760,17 @@
 "",
 "https://www.hortifruti.com.br/amendoim-oriental-com-cebola-e-salsa-250g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/157267-120-120/Amendoim-Oriental-com-Cebola-e-Salsa-250g.jpg",
+"",
+"Hortifruti"
+],
+[
+"101723",
+"Polpa de Tomate com Cebola e Manjericão Paganini 690g",
+31.99,
+0,
+"7898152990057",
+"https://www.hortifruti.com.br/polpa-de-tomate-cebola-e-manjericao-paganini-vidro-690g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/175803-120-120/site_paganini_polpa_di_pomodorocipollabasilico-668ea0ae772d5-md-Photoroom--1-.jpg",
 "",
 "Hortifruti"
 ],
@@ -8744,7 +8799,7 @@
 [
 "100313",
 "Tomate Unidade",
-4.4,
+3.8,
 0,
 "",
 "https://www.hortifruti.com.br/tomate-unidade/p",
@@ -8755,7 +8810,7 @@
 [
 "109194",
 "Tomate Grape Fiorello 300g",
-15.99,
+13.99,
 0,
 "7898940844098",
 "https://www.hortifruti.com.br/tomate-grape-fiorello-300g/p",
@@ -8876,7 +8931,7 @@
 [
 "100047",
 "Alho Nacional Unidade",
-2.1,
+1.79,
 0,
 "",
 "https://www.hortifruti.com.br/alho-nacional-unidade/p",
@@ -8964,7 +9019,7 @@
 [
 "100111",
 "Cenoura Unidade",
-1.44,
+1.12,
 0,
 "",
 "https://www.hortifruti.com.br/cenoura-unidade/p",
@@ -9118,7 +9173,7 @@
 [
 "101030",
 "Chuchu Unidade",
-3.29,
+2.19,
 0,
 "",
 "https://www.hortifruti.com.br/chuchu-unidade/p",
@@ -9140,7 +9195,7 @@
 [
 "100250",
 "Pimentão Amarelo Unidade",
-7.8,
+6.5,
 0,
 "",
 "https://www.hortifruti.com.br/pimentao-amarelo-unidade/p",
@@ -9151,7 +9206,7 @@
 [
 "100254",
 "Pimentão Vermelho Unidade",
-10.95,
+9.12,
 0,
 "",
 "https://www.hortifruti.com.br/pimentao-vermelho-unidade-1/p",
@@ -9162,7 +9217,7 @@
 [
 "100249",
 "Pimentão Verde Unidade",
-2.8,
+2.4,
 0,
 "",
 "https://www.hortifruti.com.br/pimentao-verde-unidade/p",
@@ -9217,8 +9272,8 @@
 [
 "140302",
 "Alface Americana Unidade",
+3.99,
 6.99,
-0,
 "7898068150606",
 "https://www.hortifruti.com.br/alface-americana-unidade/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/173584-120-120/Alface-Americana-unidade.jpg.jpg",
@@ -9228,7 +9283,7 @@
 [
 "100036",
 "Alface Crespa Unidade",
-5.99,
+4.99,
 0,
 "7898068150040",
 "https://www.hortifruti.com.br/alface-crespa-unidade/p",
@@ -9283,7 +9338,7 @@
 [
 "100117",
 "Couve Mineira Unidade",
-5.99,
+4.99,
 0,
 "7898120110135",
 "https://www.hortifruti.com.br/couve-mineira-unidade/p",
@@ -9349,7 +9404,7 @@
 [
 "100065",
 "Banana Prata Unidade",
-2.6,
+2.2,
 0,
 "",
 "https://www.hortifruti.com.br/banana-prata-unidade/p",
@@ -9382,7 +9437,7 @@
 [
 "100438",
 "Banana Prata Orgânica",
-16.79,
+11.99,
 0,
 "",
 "https://www.hortifruti.com.br/banana-prata-organica/p",
@@ -9437,7 +9492,7 @@
 [
 "100160",
 "Laranja Lima Unidade",
-2.2,
+1.98,
 0,
 "",
 "https://www.hortifruti.com.br/laranja-lima-unidade/p",
@@ -9530,6 +9585,17 @@
 "7894900087048",
 "https://www.hortifruti.com.br/bebida-a-base-de-soja-laranja-ades-1l/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178306-120-120/Bebida a Base de Soja Laranja Ades 1L.jpg",
+"",
+"Hortifruti"
+],
+[
+"121345",
+"Refrigerante Fanta Laranja 2l",
+7.19,
+7.99,
+"",
+"https://www.hortifruti.com.br/refrigerante-fanta-laranja-2l/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/171332-120-120/Refrigerante-Fanta-Laranja-2l.png",
 "",
 "Hortifruti"
 ],
@@ -9635,8 +9701,8 @@
 [
 "100172",
 "Maçã Fuji Unidade",
-3.06,
-0,
+2.16,
+2.7,
 "",
 "https://www.hortifruti.com.br/maca-fuji-unidade/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/171620-120-120/Maca-Fuji-Unidade.jpg",
@@ -9646,7 +9712,7 @@
 [
 "100173",
 "Maçã Gala Importada Unidade",
-3.23,
+3.04,
 0,
 "",
 "https://www.hortifruti.com.br/maca-gala-importada-unidade/p",
@@ -9657,7 +9723,7 @@
 [
 "100770",
 "Maçã Turma da Mônica - Pacote 1kg",
-19.99,
+18.99,
 0,
 "7896304000012",
 "https://www.hortifruti.com.br/maca-turma-da-monica---pacote-1kg-1/p",
@@ -9679,7 +9745,7 @@
 [
 "100176",
 "Maçã Granny Smith Unidade",
-6.37,
+5.86,
 0,
 "",
 "https://www.hortifruti.com.br/maca-granny-smith-unidade/p",
@@ -9787,17 +9853,6 @@
 "Hortifruti"
 ],
 [
-"142193",
-"Matte Leão Limão 300ml MATTE LIMAO LEAO 300ML",
-3.69,
-3.99,
-"7891098040732",
-"https://www.hortifruti.com.br/matte-leao-limao-300ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176471-120-120/id-VF4qT-qqCUAAAAAAAAHBCw--1-.jpg",
-"",
-"Hortifruti"
-],
-[
 "142194",
 "Matte Leão Limão Zero 300ml MATTE LIMAO ZERO LEAO 300ML",
 3.69,
@@ -9809,9 +9864,20 @@
 "Hortifruti"
 ],
 [
+"142193",
+"Matte Leão Limão 300ml MATTE LIMAO LEAO 300ML",
+3.69,
+3.99,
+"7891098040732",
+"https://www.hortifruti.com.br/matte-leao-limao-300ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176471-120-120/id-VF4qT-qqCUAAAAAAAAHBCw--1-.jpg",
+"",
+"Hortifruti"
+],
+[
 "100167",
 "Limão Tahity Unidade",
-1.2,
+0.9,
 0,
 "",
 "https://www.hortifruti.com.br/limao-tahity-unidade/p",
@@ -9822,7 +9888,7 @@
 [
 "100168",
 "Limão Siciliano Unidade",
-2.75,
+2.46,
 0,
 "",
 "https://www.hortifruti.com.br/limao-siciliano-unidade/p",
@@ -9838,17 +9904,6 @@
 "7891098041647",
 "https://www.hortifruti.com.br/matte-leao-limao-com-gas-lata-290ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178133-120-120/Matte Leao Limao com Gas Lata 290ml.jpg",
-"",
-"Hortifruti"
-],
-[
-"165759",
-"Chá Matte Leão Limão 1,5L Gelada",
-9.99,
-0,
-"",
-"https://www.hortifruti.com.br/cha-matte-leao-limao-1-5l-gelada/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/173823-120-120/Cha-Matte-Leao-Limao-gelada-15l.jpg.jpg",
 "",
 "Hortifruti"
 ],
@@ -9919,17 +9974,6 @@
 "Hortifruti"
 ],
 [
-"147727",
-"Desengordurante Limão Veja 500ml 20% de Desconto",
-15.49,
-0,
-"7891035800245",
-"https://www.hortifruti.com.br/desengordurante-limao-veja-500ml-20--de-desconto/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/177443-120-120/Desengordurante Limao Veja 500ml 20- de Desconto.jpg",
-"",
-"Hortifruti"
-],
-[
 "152302",
 "Chá Verde Sabor Limão Siciliano Yaí 1L",
 9.99,
@@ -9937,6 +9981,17 @@
 "7898651400408",
 "https://www.hortifruti.com.br/cha-verde-sabor-limao-siciliano-yai-1l/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/159611-120-120/CHA-VERDE-LIMAO-SCILIANO-YAI-CX-1L.jpg",
+"",
+"Hortifruti"
+],
+[
+"147727",
+"Desengordurante Limão Veja 500ml 20% de Desconto",
+15.49,
+0,
+"7891035800245",
+"https://www.hortifruti.com.br/desengordurante-limao-veja-500ml-20--de-desconto/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177443-120-120/Desengordurante Limao Veja 500ml 20- de Desconto.jpg",
 "",
 "Hortifruti"
 ],
@@ -9981,17 +10036,6 @@
 "7898199080056",
 "https://www.hortifruti.com.br/detergente-organico-capim-limao-biowash-650ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177469-120-120/Detergente Organico Capim Limao Biowash 650ml.jpg",
-"",
-"Hortifruti"
-],
-[
-"124781",
-"Chá Lipton De Limão Pet 1,5L",
-7.49,
-0,
-"7891042000201",
-"https://www.hortifruti.com.br/cha-lipton-de-limao-pet-1-5l/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174322-120-120/Cha Lipton Ice Tea Limao Zero 1,5l.jpg.jpg",
 "",
 "Hortifruti"
 ],
@@ -10064,7 +10108,7 @@
 [
 "100178",
 "Mamão Papaia Unidade",
-9.09,
+7.14,
 0,
 "",
 "https://www.hortifruti.com.br/mamao-papaia-unidade/p",
@@ -10075,7 +10119,7 @@
 [
 "100177",
 "Mamão Formosa Unidade",
-29.38,
+23.08,
 0,
 "",
 "https://www.hortifruti.com.br/mamao-formosa-unidade/p",
@@ -10139,17 +10183,6 @@
 "Hortifruti"
 ],
 [
-"100635",
-"Suco de Abacaxi com Hortelã Processado 300ml",
-6.99,
-0,
-"",
-"https://www.hortifruti.com.br/suco-de-abacaxi-com-hortela-processado-300ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/170890-120-120/Suco-de-Abacaxi-com-Hortela-Processado-300ml.jpg",
-"",
-"Hortifruti"
-],
-[
 "100636",
 "Suco De Abacaxi Com Hortelã Processado 500Ml",
 10.99,
@@ -10157,6 +10190,17 @@
 "",
 "https://www.hortifruti.com.br/suco-de-abacaxi-com-hortela-processado-500ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/171646-120-120/Suco-De-Abacaxi-Com-Hortela-Processado-500Ml.png",
+"",
+"Hortifruti"
+],
+[
+"100635",
+"Suco de Abacaxi com Hortelã Processado 300ml",
+6.99,
+0,
+"",
+"https://www.hortifruti.com.br/suco-de-abacaxi-com-hortela-processado-300ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/170890-120-120/Suco-de-Abacaxi-com-Hortela-Processado-300ml.jpg",
 "",
 "Hortifruti"
 ],
@@ -10174,7 +10218,7 @@
 [
 "100195",
 "Melancia Pedaço",
-17.97,
+16.47,
 0,
 "",
 "https://www.hortifruti.com.br/melancia-pedaco/p",
@@ -10436,17 +10480,6 @@
 "Hortifruti"
 ],
 [
-"150286",
-"SUCO KAPO UVA 200ML",
-2.49,
-0,
-"",
-"https://www.hortifruti.com.br/suco-kapo-uva-200ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/168887-120-120/SUCO-KAPO-UVA-200ML.jpg",
-"",
-"Hortifruti"
-],
-[
 "147013",
 "Kombucha Uva Basic Tao 275ml",
 21.99,
@@ -10454,6 +10487,17 @@
 "7898965094003",
 "https://www.hortifruti.com.br/kombucha-uva-basic-tao-275ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/162844-120-120/Kombucha-Basic-Uva-Tao-275Ml.jpg",
+"",
+"Hortifruti"
+],
+[
+"150286",
+"SUCO KAPO UVA 200ML",
+2.49,
+0,
+"",
+"https://www.hortifruti.com.br/suco-kapo-uva-200ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/168887-120-120/SUCO-KAPO-UVA-200ML.jpg",
 "",
 "Hortifruti"
 ],
@@ -10658,7 +10702,7 @@
 [
 "133439",
 "Cerveja Heineken Long Neck 330ml",
-7.19,
+6.99,
 0,
 "78936683",
 "https://www.hortifruti.com.br/cerveja-heineken-long-neck-330ml/p",
@@ -10678,17 +10722,6 @@
 "Bebidas"
 ],
 [
-"158383",
-"Cerveja sem Álcool Corona Cero Sunbrew Long Neck 330ml",
-8.49,
-0,
-"7891991304184",
-"https://www.hortifruti.com.br/cerveja-sem-alcool-corona-cero-sunbrew-long-neck-330ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/157594-120-120/Cerveja-Cero-Sunbrew-Zero-Long-Neck-Corona-330ml.jpg",
-"",
-"Bebidas"
-],
-[
 "156910",
 "Cerveja Stella Artois 473ml CERV STELLA ARTOIS LT 473ML",
 5.99,
@@ -10700,13 +10733,13 @@
 "Bebidas"
 ],
 [
-"148580",
-"Cerveja Heineken 0.0 Long Neck 330ml",
-6.99,
+"158383",
+"Cerveja sem Álcool Corona Cero Sunbrew Long Neck 330ml",
+8.49,
 0,
-"7896045506040",
-"https://www.hortifruti.com.br/cerveja-heineken-0-0-long-neck-330ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/173080-120-120/160361-1600-auto.png",
+"7891991304184",
+"https://www.hortifruti.com.br/cerveja-sem-alcool-corona-cero-sunbrew-long-neck-330ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/157594-120-120/Cerveja-Cero-Sunbrew-Zero-Long-Neck-Corona-330ml.jpg",
 "",
 "Bebidas"
 ],
@@ -10718,6 +10751,17 @@
 "7896045505340",
 "https://www.hortifruti.com.br/cerveja-lager-premium-amstel-473ml-1/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/160964-120-120/Cerveja-Lager-Premium-Amstel-473ml.jpg",
+"",
+"Bebidas"
+],
+[
+"148580",
+"Cerveja Heineken 0.0 Long Neck 330ml",
+6.99,
+0,
+"7896045506040",
+"https://www.hortifruti.com.br/cerveja-heineken-0-0-long-neck-330ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/173080-120-120/160361-1600-auto.png",
 "",
 "Bebidas"
 ],
@@ -10799,6 +10843,17 @@
 "Bebidas"
 ],
 [
+"139278",
+"Cerveja Heineken Long Neck 250ml",
+5.49,
+0,
+"78935495",
+"https://www.hortifruti.com.br/cerveja-heineken-long-neck-250ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/156385-120-120/Cerveja-Heineken-Long-Neck-250ml.jpg",
+"",
+"Bebidas"
+],
+[
 "155854",
 "Cerveja Ipa Lagunitas Lata 350ml",
 9.49,
@@ -10832,17 +10887,6 @@
 "Bebidas"
 ],
 [
-"137786",
-"Cerveja Hocus Pocus Magic Trap 500ml",
-19.99,
-0,
-"7898961748016",
-"https://www.hortifruti.com.br/cerveja-hocus-pocus-magic-trap-500ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174593-120-120/Cerveja-Hocus-Pocus-Magic-Trap-500ml.jpg.jpg",
-"",
-"Bebidas"
-],
-[
 "155033",
 "Cerveja American Ipa Puro Malte Baden Baden Garrafa 600ml",
 14.99,
@@ -10865,13 +10909,13 @@
 "Bebidas"
 ],
 [
-"155852",
-"Cerveja Belgian White Blue Moon 350ml",
-11.69,
+"137786",
+"Cerveja Hocus Pocus Magic Trap 500ml",
+19.99,
 0,
-"7896045506514",
-"https://www.hortifruti.com.br/cerveja-belgian-white-blue-moon-350ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/159845-120-120/Cerveja-Belgian-White-Blue-Moon-350ml.png",
+"7898961748016",
+"https://www.hortifruti.com.br/cerveja-hocus-pocus-magic-trap-500ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/174593-120-120/Cerveja-Hocus-Pocus-Magic-Trap-500ml.jpg.jpg",
 "",
 "Bebidas"
 ],
@@ -10883,6 +10927,17 @@
 "7891991298827",
 "https://www.hortifruti.com.br/cerveja-duplo-malte-brahma-473ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/157893-120-120/Cerveja-Duplo-Malte-Brahma-473ml.jpg",
+"",
+"Bebidas"
+],
+[
+"155852",
+"Cerveja Belgian White Blue Moon 350ml",
+11.69,
+0,
+"7896045506514",
+"https://www.hortifruti.com.br/cerveja-belgian-white-blue-moon-350ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/159845-120-120/Cerveja-Belgian-White-Blue-Moon-350ml.png",
 "",
 "Bebidas"
 ],
@@ -10942,17 +10997,6 @@
 "Bebidas"
 ],
 [
-"137030",
-"Suco Néctar De Tangerina Orgânico Native Caixa 1L",
-24.99,
-0,
-"",
-"https://www.hortifruti.com.br/suco-nectar-de-tangerina-organico-native-caixa-1l/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/169621-120-120/Suco-Nectar-De-Tangerina-Organico-Native-Caixa-1L.jpg",
-"",
-"Bebidas"
-],
-[
 "156957",
 "Suco de Manga 100% Integral Tial 1L",
 15.99,
@@ -10986,17 +11030,6 @@
 "Bebidas"
 ],
 [
-"137034",
-"Suco Néctar De Tangerina Orgânico Native Caixa 200Ml",
-7.99,
-0,
-"",
-"https://www.hortifruti.com.br/suco-nectar-de-tangerina-organico-native-caixa-200ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/169673-120-120/Suco-Nectar-De-Tangerina-Organico-Native-Caixa-200Ml.jpg",
-"",
-"Bebidas"
-],
-[
 "156958",
 "Suco de Pêssego 100% Integral Tial 1L",
 15.99,
@@ -11004,6 +11037,17 @@
 "7896005310373",
 "https://www.hortifruti.com.br/suco-de-pessego-100--integral-tial-1l/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/170230-120-120/Suco-de-Pessego-100--Integral-Tial-1L.png",
+"",
+"Bebidas"
+],
+[
+"137034",
+"Suco Néctar De Tangerina Orgânico Native Caixa 200Ml",
+7.99,
+0,
+"",
+"https://www.hortifruti.com.br/suco-nectar-de-tangerina-organico-native-caixa-200ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/169673-120-120/Suco-Nectar-De-Tangerina-Organico-Native-Caixa-200Ml.jpg",
 "",
 "Bebidas"
 ],
@@ -11184,6 +11228,17 @@
 "Bebidas"
 ],
 [
+"135770",
+"Água Mineral Minalba Com Gás Garrafa 510Ml",
+2.89,
+0,
+"7896065870497",
+"https://www.hortifruti.com.br/agua-mineral-minalba-com-gas-garrafa-510ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/174470-120-120/Agua Mineral Minalba Com Gas Garrafa 510ml.jpg.jpg",
+"",
+"Bebidas"
+],
+[
 "121474",
 "Água Mineral Crystal Sem Gás 1,5L",
 3.09,
@@ -11202,17 +11257,6 @@
 "7894900530001",
 "https://www.hortifruti.com.br/agua-mineral-crystal-sem-gas-500ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178189-120-120/Agua Mineral Crystal sem Gas 500ml.jpg",
-"",
-"Bebidas"
-],
-[
-"135770",
-"Água Mineral Minalba Com Gás Garrafa 510Ml",
-2.89,
-0,
-"7896065870497",
-"https://www.hortifruti.com.br/agua-mineral-minalba-com-gas-garrafa-510ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174470-120-120/Agua Mineral Minalba Com Gas Garrafa 510ml.jpg.jpg",
 "",
 "Bebidas"
 ],
@@ -11239,17 +11283,6 @@
 "Bebidas"
 ],
 [
-"165481",
-"Água mineral natural com gás Pouso Alto 510ml",
-2.69,
-0,
-"7898904409042",
-"https://www.hortifruti.com.br/agua-mineral-natural-com-gas-pouso-alto-510ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/173970-120-120/Agua mineral natural com gas Pouso Alto 510ml.jpg.jpg",
-"",
-"Bebidas"
-],
-[
 "154010",
 "Água Mineral Prata Pilfer com Gás 300ml",
 8.29,
@@ -11257,6 +11290,17 @@
 "7897123881240",
 "https://www.hortifruti.com.br/agua-mineral-prata-pilfer-com-gas-300ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/178191-120-120/Agua Mineral Prata Pilfer com Gas 300ml.jpg",
+"",
+"Bebidas"
+],
+[
+"165481",
+"Água mineral natural com gás Pouso Alto 510ml",
+2.69,
+0,
+"7898904409042",
+"https://www.hortifruti.com.br/agua-mineral-natural-com-gas-pouso-alto-510ml/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/173970-120-120/Agua mineral natural com gas Pouso Alto 510ml.jpg.jpg",
 "",
 "Bebidas"
 ],
@@ -11296,7 +11340,7 @@
 [
 "125620",
 "Detergente Líquido Limpol Cristal 500ml",
-3.49,
+2.69,
 0,
 "7891022100372",
 "https://www.hortifruti.com.br/detergente-liquido-limpol-cristal-500ml-1/p",
@@ -11307,7 +11351,7 @@
 [
 "126078",
 "Detergente Líquido Limpol Coco 500ml",
-3.49,
+2.69,
 0,
 "7891022640007",
 "https://www.hortifruti.com.br/detergente-liquido-limpol-coco-500ml-1/p",
@@ -11318,7 +11362,7 @@
 [
 "125626",
 "Detergente Líquido Limpol Neutro 500ml",
-3.49,
+2.69,
 0,
 "7891022638004",
 "https://www.hortifruti.com.br/detergente-liquido-limpol-neutro-500ml-1/p",
@@ -11360,17 +11404,6 @@
 "Limpeza"
 ],
 [
-"148727",
-"Lava Roupa Líquido Ola Coco 1L LAVA ROUPA LIQ COCO OLA 1L",
-34.99,
-0,
-"7891024026281",
-"https://www.hortifruti.com.br/lava-roupa-liquido-ola-coco-1l/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176734-120-120/Lava-Roupa-Liquido-Ola-Coco-1L.jpg",
-"",
-"Limpeza"
-],
-[
 "120975",
 "Detergente Líquido Ypê Coco 500ml",
 3.29,
@@ -11378,6 +11411,17 @@
 "7896098900239",
 "https://www.hortifruti.com.br/detergente-liquido-ype-coco-500ml/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/177472-120-120/Detergente Liquido Ype Coco 500ml.jpg",
+"",
+"Limpeza"
+],
+[
+"148727",
+"Lava Roupa Líquido Ola Coco 1L LAVA ROUPA LIQ COCO OLA 1L",
+34.99,
+0,
+"7891024026281",
+"https://www.hortifruti.com.br/lava-roupa-liquido-ola-coco-1l/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/176734-120-120/Lava-Roupa-Liquido-Ola-Coco-1L.jpg",
 "",
 "Limpeza"
 ],
@@ -11437,6 +11481,17 @@
 "Limpeza"
 ],
 [
+"148667",
+"Amaciante Comfort Concentrado Original 1L",
+25.99,
+0,
+"7891150028944",
+"https://www.hortifruti.com.br/amaciante-concentrado-comfort-original-1l/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177398-120-120/Amaciante Comfort Concentrado Original 1L.jpg",
+"",
+"Limpeza"
+],
+[
 "128611",
 "Amaciante Downy Brisa de Verão 1L",
 32.99,
@@ -11448,145 +11503,24 @@
 "Limpeza"
 ],
 [
-"154305",
-"Limpador Sanitário Lavanda Pato 750ml",
-23.99,
+"148669",
+"Amaciante Comfort Concentrado Puro Cuidado 1L",
+25.99,
 0,
-"7894650013588",
-"https://www.hortifruti.com.br/limpador-sanitario-lavanda-pato-750ml-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/171600-120-120/Limpador-Sanitario-Lavanda-Pato-750ml.jpg",
+"7891150042131",
+"https://www.hortifruti.com.br/amaciante-comfort-concentrado-puro-cuidado-1l/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177415-120-120/Amaciante Comfort Concentrado Puro Cuidado 1L.jpg",
 "",
 "Limpeza"
 ],
 [
-"141251",
-"Água de Coco Natural da Terra 1L",
-17.99,
+"125790",
+"Água Sanitária Ypê 2L",
+11.79,
 0,
-"7898960761061",
-"https://www.hortifruti.com.br/agua-de-coco-natural-da-terra-1l/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178095-120-120/Agua-de-Coco-Natural-da-Terra-1L.jpg",
-"",
-"Limpeza"
-],
-[
-"155747",
-"Água de Coco Natural da Terra 1L",
-15.99,
-0,
-"7908573100086",
-"https://www.hortifruti.com.br/agua-de-coco-natural-da-terra-1l-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/174920-120-120/MKP_AGUA-DE-COCO_NEW--1-.jpg.jpg",
-"",
-"Limpeza"
-],
-[
-"100628",
-"Água de Coco Natural 1L",
-17.99,
-0,
-"",
-"https://www.hortifruti.com.br/agua-de-coco-natural-1l/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/176565-120-120/Agua-de-coco---100628.jpg",
-"",
-"Limpeza"
-],
-[
-"109493",
-"Água de Coco 100% Natural 500ml",
-12.99,
-0,
-"0735201083025",
-"https://www.hortifruti.com.br/agua-de-coco-100--natural-500ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/155450-120-120/Agua-de-Coco-100--Natural-500ml.jpg",
-"",
-"Limpeza"
-],
-[
-"152087",
-"Água de Coco Integral 300ml",
-7.99,
-0,
-"7898267254990",
-"https://www.hortifruti.com.br/agua-de-coco-integral-300ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/155500-120-120/Agua-de-coco-Integral-300ml.jpg",
-"",
-"Limpeza"
-],
-[
-"138882",
-"Água Tônica Schweppes 350ml",
-3.79,
-0,
-"7894900300017",
-"https://www.hortifruti.com.br/agua-tonica-schweppes-350ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/159791-120-120/AGUA-TONICA-SCHWEPPES-LATA-350ML.jpg",
-"",
-"Limpeza"
-],
-[
-"121633",
-"Água Tônica Antarctica Zero Lata 350ml",
-3.99,
-0,
-"7891991000888",
-"https://www.hortifruti.com.br/agua-tonica-antarctica-zero-lata-350ml-1/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/173234-120-120/Agua-Tonica-Antarctica-Zero-Lata-350Ml.jpg",
-"",
-"Limpeza"
-],
-[
-"144193",
-"Água sem Gás Teresopolis 1,5L AGUA SEM GAS TERESOPOLIS 1,5L",
-3.29,
-0,
-"7898925201472",
-"https://www.hortifruti.com.br/agua-sem-gas-teresopolis-1-5l/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/155418-120-120/Agua-sem-Gas-Teresopolis-15L.jpg",
-"",
-"Limpeza"
-],
-[
-"166790",
-"Água de Coco do Bem 1L",
-20.99,
-0,
-"7896005312551",
-"https://www.hortifruti.com.br/agua-de-coco-do-bem-1l/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/175838-120-120/3457716-1200-auto.jpg",
-"",
-"Limpeza"
-],
-[
-"166791",
-"Água de Coco do Bem 200ml",
-5.49,
-0,
-"7896005312599",
-"https://www.hortifruti.com.br/agua-de-coco-do-bem-200ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/175839-120-120/image.jpg",
-"",
-"Limpeza"
-],
-[
-"145662",
-"Água De Coco Orgânico Native 330Ml",
-12.99,
-0,
-"",
-"https://www.hortifruti.com.br/agua-de-coco-organico-native-330ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/155846-120-120/Agua-De-Coco-Organico-Native-330Ml.jpg",
-"",
-"Limpeza"
-],
-[
-"141250",
-"Água de Coco Natural 300ml",
-7.99,
-0,
-"7898960761078",
-"https://www.hortifruti.com.br/agua-de-coco-natural-300ml/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/175457-120-120/WhatsApp-Image-2025-07-29-at-10.34.56-Photoroom--1-.jpg",
+"7896098904688",
+"https://www.hortifruti.com.br/agua-sanitaria-ype-2l/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/177400-120-120/Agua Sanitaria Ype 2L.jpg",
 "",
 "Limpeza"
 ],
@@ -11723,17 +11657,6 @@
 "Limpeza"
 ],
 [
-"154826",
-"Barra de Proteína Mukebar Cookies'n Cream Mais Mu",
-17.99,
-0,
-"0602883464506",
-"https://www.hortifruti.com.br/barra-de-proteina-mukebar-cookies-n-cream-mais-mu/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/165116-120-120/Barra-De-Proteina-Cookies-Cream--Mu-60g.png",
-"",
-"Limpeza"
-],
-[
 "167764",
 "Barra de Proteína Coco e Vanilla Australia 70g",
 23.99,
@@ -11741,6 +11664,17 @@
 "7898952041522",
 "https://www.hortifruti.com.br/barra-de-proteina-coco-e-vanilla-australia-70g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/176496-120-120/Australia-Fotos-Site_0021_Australia-Protein-Max-Vanilla-com-Coco-Photoroom--1-.jpg",
+"",
+"Limpeza"
+],
+[
+"154826",
+"Barra de Proteína Mukebar Cookies'n Cream Mais Mu",
+17.99,
+0,
+"0602883464506",
+"https://www.hortifruti.com.br/barra-de-proteina-mukebar-cookies-n-cream-mais-mu/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/165116-120-120/Barra-De-Proteina-Cookies-Cream--Mu-60g.png",
 "",
 "Limpeza"
 ],
@@ -12154,7 +12088,7 @@
 [
 "143471",
 "Creme de Ricota Light Tirolez 200g",
-11.99,
+11.49,
 0,
 "7896030519611",
 "https://www.hortifruti.com.br/creme-de-ricota-light-tirolez-200g/p",
@@ -12165,7 +12099,7 @@
 [
 "143470",
 "Creme de Ricota Tirolez 200g",
-11.99,
+11.49,
 0,
 "7896030519628",
 "https://www.hortifruti.com.br/creme-de-ricota-tirolez-200g/p",
@@ -12284,13 +12218,13 @@
 "Pet"
 ],
 [
-"102460",
-"Coxa e Sobrecoxa de Pato Congelado Villa Germania 480g",
-59.99,
+"154305",
+"Limpador Sanitário Lavanda Pato 750ml",
+23.99,
 0,
-"7898014940169",
-"https://www.hortifruti.com.br/coxa-e-sobrecoxa-de-pato-congelado-villa-germania-480g/p",
-"https://hortifrutibr.vtexassets.com/arquivos/ids/178591-120-120/Coxa e Sobrecoxa de Pato Congelado Villa Germania 480g.jpg",
+"7894650013588",
+"https://www.hortifruti.com.br/limpador-sanitario-lavanda-pato-750ml-1/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/171600-120-120/Limpador-Sanitario-Lavanda-Pato-750ml.jpg",
 "",
 "Pet"
 ],
@@ -12302,6 +12236,17 @@
 "",
 "https://www.hortifruti.com.br/peito-de-pato-congelado-villa-germania---480g/p",
 "https://hortifrutibr.vtexassets.com/arquivos/ids/163484-120-120/Peito-De-Pato-Congelado-Villa-Germania---480G.jpg",
+"",
+"Pet"
+],
+[
+"102460",
+"Coxa e Sobrecoxa de Pato Congelado Villa Germania 480g",
+59.99,
+0,
+"7898014940169",
+"https://www.hortifruti.com.br/coxa-e-sobrecoxa-de-pato-congelado-villa-germania-480g/p",
+"https://hortifrutibr.vtexassets.com/arquivos/ids/178591-120-120/Coxa e Sobrecoxa de Pato Congelado Villa Germania 480g.jpg",
 "",
 "Pet"
 ]
